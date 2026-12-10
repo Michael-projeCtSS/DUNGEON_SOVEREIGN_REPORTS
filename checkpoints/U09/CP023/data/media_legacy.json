@@ -1,0 +1,1367 @@
+{
+ "note": "LATEST ONLY: materiały historyczne poza bieżącym raportem; pełna historia w repozytorium raportów (checkpoints/, Releases)",
+ "items": [
+  {
+   "file": "reports/U08/review/HeroTank/sheet.png",
+   "title": "Atlas: HeroTank · arkusz modelu",
+   "cp": null,
+   "reason": "drużyna U08 zastąpiona drużyną Meshy (U09)"
+  },
+  {
+   "file": "reports/U08/review/HeroGuard/sheet.png",
+   "title": "Atlas: HeroGuard · arkusz modelu",
+   "cp": null,
+   "reason": "drużyna U08 zastąpiona drużyną Meshy (U09)"
+  },
+  {
+   "file": "reports/U08/review/HeroHealer/sheet.png",
+   "title": "Atlas: HeroHealer · arkusz modelu",
+   "cp": null,
+   "reason": "drużyna U08 zastąpiona drużyną Meshy (U09)"
+  },
+  {
+   "file": "reports/U08/review/HeroHunter/sheet.png",
+   "title": "Atlas: HeroHunter · arkusz modelu",
+   "cp": null,
+   "reason": "drużyna U08 zastąpiona drużyną Meshy (U09)"
+  },
+  {
+   "file": "reports/U08/review/HeroMage/sheet.png",
+   "title": "Atlas: HeroMage · arkusz modelu",
+   "cp": null,
+   "reason": "drużyna U08 zastąpiona drużyną Meshy (U09)"
+  },
+  {
+   "file": "reports/U08/review/HeroRogue/sheet.png",
+   "title": "Atlas: HeroRogue · arkusz modelu",
+   "cp": null,
+   "reason": "drużyna U08 zastąpiona drużyną Meshy (U09)"
+  },
+  {
+   "file": "reports/U09/unity/ds_rig/ds_rig_v1_playmode_combat.mp4",
+   "title": "BEFORE · DS v1 w Play Mode: peleryna rozciągnięta w smugi, miecz bez IK",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_v2/ds_v2_playmode_combat.mp4",
+   "title": "AFTER · DS v2 w Play Mode: peleryna na kościach, miecz z IK dwóch rąk",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/throne_demo/ds_throne_demo_EN_voice.mp4",
+   "title": "Demo tronu (EN): siedzi → wstaje → kwestia → aktywacja mocy → przywołanie",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/throne_demo/ds_throne_demo_PL_voice.mp4",
+   "title": "Demo tronu (PL): siedzi → wstaje → kwestia → aktywacja mocy → przywołanie",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/ds_boss_reel_playmode.mp4",
+   "title": "DS · 16 dedykowanych animacji bossa (Play Mode)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/hm_play/hm_tank_playmode_locomotion.mp4",
+   "title": "HumanMale · idle / walk / run (Play Mode)",
+   "cp": null,
+   "reason": "test HumanMale z U03: zastąpiony audytem pozy CP022"
+  },
+  {
+   "file": "reports/U09/unity/cape_v3/cape_v3_ab_board.png",
+   "title": "Peleryna V3 · plansza A/B (przód, tył, bok, obrót)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/cape_v3/cape_ab_back.mp4",
+   "title": "Peleryna V3 · A/B · widok z tyłu (Play Mode)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/cape_v3/cape_ab_side.mp4",
+   "title": "Peleryna V3 · A/B · widok z boku (Play Mode)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/cape_v3/cape_ab_front.mp4",
+   "title": "Peleryna V3 · A/B · widok z przodu (Play Mode)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/cape_v3/leg_block_before_after.png",
+   "title": "DS · blok między nogami · przed/po",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/anim_audit/ba_avatar_Boss_March.png",
+   "title": "DS · Avatar przed/po (Boss_March)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/anim_audit/ba_avatar_Boss_Idle.png",
+   "title": "DS · Avatar przed/po (Boss_Idle)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/anim_audit/ba_avatar_Boss_CombatStance.png",
+   "title": "DS · Avatar przed/po (Boss_CombatStance)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/CMP_A_no_cape_before_after.mp4",
+   "title": "DS · Test A bez peleryny · BEFORE (góra) / AFTER (dół)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/CMP_B_cape_only_before_after.mp4",
+   "title": "DS · Test B sama peleryna · V3-B / V4",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/CMP_CD_full_before_after.mp4",
+   "title": "DS · Testy C+D kompletny model · V3-B / V4",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/BOARD_before_after_v3_v4.png",
+   "title": "DS · plansza BEFORE/AFTER (v3 / v4)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/blender_body_v3_vs_v4.png",
+   "title": "DS · ciało bez peleryny w Blenderze: v3 / v4 (pierwszy przebieg V4)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/blender_audit_v4_classes.png",
+   "title": "DS · audyt geometrii: klasy ścian",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/A_no_cape_AFTER_v4.mp4",
+   "title": "DS V4 · Test A (bez peleryny)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/B_cape_only_AFTER_v4.mp4",
+   "title": "DS V4 · Test B (sama peleryna, ograniczenia Cloth)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/CD_full_AFTER_v4.mp4",
+   "title": "DS V4 · Testy C+D (kompletny model)",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/review/dsn/refs/DSN_refs_board.png",
+   "title": "DSN · referencje ciała bez wyposażenia (próby nieudane i kandydaci)",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/DSN_candidates_board.png",
+   "title": "DSN · 12 kandydatów 3D (A–L) i bramka geometrii",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/gate/DSN-I-TR-W8s1-s7_board.png",
+   "title": "DSN v1 (kandydat I) · bramka geometrii: tekstura, bryła, normalne, składowe, zbliżenia",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/gate/DSN-I-TR-W8s1-s7_turntable.mp4",
+   "title": "DSN v1 · obrót 360° (tekstura | bryła | siatka), bez peleryny i broni",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/gate/DSN-C-TR-D8_board.png",
+   "title": "DSN kandydat C · odrzucony (ręce zrośnięte z tułowiem)",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/pose/DSN-C_rejected_poses_solid.png",
+   "title": "DSN kandydat C · test póz: kurtyna przy uniesionych rękach",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/pose/DSN_v1_rig_joints.png",
+   "title": "DSN v1 · stawy riga (52 kości, palce)",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/pose/DSN_v1_extreme_poses.mp4",
+   "title": "DSN v1 · ekstremalne pozy bez peleryny i broni (Blender)",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/pose/DSN_v1_poses_solid.png",
+   "title": "DSN v1 · ekstremalne pozy (bryła)",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/unity/DSN_v1_body_anim_no_equipment.mp4",
+   "title": "DSN v1 · Unity Play Mode, animacje bez wyposażenia",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/unity/body_v1_contact.png",
+   "title": "DSN v1 · pierwsze nagranie: kręgosłup wygięty przez prostowanie referencji",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/unity/body_v2_contact.png",
+   "title": "DSN v1 · animacje bez wyposażenia (klatki)",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/compare/DS_V4_vs_DSN_v1_all.png",
+   "title": "DS V4 (archiwum) vs DSN v1 · ta sama scena i kamera",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/compare/DSN_v1_palette_A_B_V4_q_front.png",
+   "title": "DS V4 | DSN v1 paleta A | paleta B",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/unity/DSN_v1_anim_with_sword.mp4",
+   "title": "DSN v1 · Unity Play Mode z mieczem (bez peleryny)",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/unity/sword_v1_contact.png",
+   "title": "DSN v1 · test z mieczem (klatki)",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/dsn/cape/DSN_cape_concepts_board.png",
+   "title": "DSN · 12 koncepcji peleryny (granat, grafit, fiolet), ID N0F–V1B",
+   "cp": null,
+   "reason": "DSN v1 zarchiwizowany decyzją właściciela (checkpoint 16)"
+  },
+  {
+   "file": "reports/U09/review/meshy/leaders/LEADERS_playmode.mp4",
+   "title": "NIGHT · Play Mode · przywódcy (idle/chód/bieg/atak/czar/trafienie/śmierć)",
+   "cp": null,
+   "reason": "stary kontroler (klipy orka) i zła skala; zastąpione nagraniem CP022/CP023"
+  },
+  {
+   "file": "reports/U09/review/meshy/leaders/LEADERS_playmode_contact.jpg",
+   "title": "NIGHT · arkusz kontaktowy wideo przywódców",
+   "cp": null,
+   "reason": "stary kontroler (klipy orka) i zła skala; zastąpione nagraniem CP022/CP023"
+  },
+  {
+   "file": "reports/U09/review/meshy/leaders/CREATURES_playmode.mp4",
+   "title": "NIGHT · Play Mode · stwory nekropolii",
+   "cp": null,
+   "reason": "stary kontroler (klipy orka) i zła skala; zastąpione nagraniem CP022/CP023"
+  },
+  {
+   "file": "reports/U09/review/meshy/leaders/CREATURES_playmode_contact.jpg",
+   "title": "NIGHT · arkusz kontaktowy wideo stworów",
+   "cp": null,
+   "reason": "stary kontroler (klipy orka) i zła skala; zastąpione nagraniem CP022/CP023"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_body_playmode.mp4",
+   "title": "NIGHT · Death Sovereign (ciało Meshy) · Play Mode na AC_U09_DS_V2",
+   "cp": null,
+   "reason": "zastąpione reelem przeglądu animacji DSM (CP020)"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_body_playmode_contact.jpg",
+   "title": "NIGHT · arkusz kontaktowy Death Sovereign Meshy",
+   "cp": null,
+   "reason": "zastąpione reelem przeglądu animacji DSM (CP020)"
+  },
+  {
+   "file": "reports/U09/review/meshy/leaders/HEROES_playmode.mp4",
+   "title": "NIGHT · Play Mode · drużyna (idle/chód/bieg/atak/czar/trafienie/śmierć)",
+   "cp": null,
+   "reason": "stary kontroler (klipy orka) i zła skala; zastąpione nagraniem CP022/CP023"
+  },
+  {
+   "file": "reports/U09/review/meshy/leaders/HEROES_playmode_contact.jpg",
+   "title": "NIGHT · arkusz kontaktowy wideo drużyny",
+   "cp": null,
+   "reason": "stary kontroler (klipy orka) i zła skala; zastąpione nagraniem CP022/CP023"
+  },
+  {
+   "file": "reports/U09/review/meshy/leaders/heroes_light_before_after.jpg",
+   "title": "NIGHT · QA światła: zimny rim (przed) vs neutralny (po)",
+   "cp": null,
+   "reason": "porównanie / próba z wcześniejszego checkpointu"
+  },
+  {
+   "file": ".local/meshy/heroes/refs/HERO-TANK_front_v1_FAIL4ARMS.png",
+   "title": "NIGHT · nieudana próba: ref tanka v1 (cztery ręce)",
+   "cp": null,
+   "reason": "porównanie / próba z wcześniejszego checkpointu"
+  },
+  {
+   "file": ".local/meshy/refs/armory/REF_crypt_shield.png",
+   "title": "NIGHT · nieudana próba: ref tarczy Krypty v1 (nie jest tarczą)",
+   "cp": null,
+   "reason": "porównanie / próba z wcześniejszego checkpointu"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_v3_armed_playmode.mp4",
+   "title": "DSM v3 · Play Mode: chód, bieg, ataki, cast, przywołanie, śmierć",
+   "cp": null,
+   "reason": "zastąpione reelem przeglądu animacji DSM (CP020)"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_throne_intro_PL.mp4",
+   "title": "DSM · intro bossa w Sali Tronowej (dubbing PL, muzyka OST-003)",
+   "cp": null,
+   "reason": "intro DSM zastąpione przez v5"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_throne_intro_EN.mp4",
+   "title": "DSM · boss intro in the Throne Room (EN dub)",
+   "cp": null,
+   "reason": "intro DSM zastąpione przez v5"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_throne_intro_v4_PL.mp4",
+   "title": "DSM · intro v4 w Sali Tronowej (PL) · zastąpione przez v5",
+   "cp": null,
+   "reason": "intro DSM zastąpione przez v5"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_throne_intro_v4_EN.mp4",
+   "title": "DSM · throne intro v4 (EN) · zastąpione przez v5",
+   "cp": null,
+   "reason": "intro DSM zastąpione przez v5"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_throne_v2_v4_AB.jpg",
+   "title": "DSM intro BEFORE v2 / AFTER v4",
+   "cp": null,
+   "reason": "porównanie / próba z wcześniejszego checkpointu"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_cape_v2_v4_AB.jpg",
+   "title": "DSM peleryna BEFORE v2 / AFTER v4 (kolor, tkanina)",
+   "cp": null,
+   "reason": "porównanie / próba z wcześniejszego checkpointu"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_stand_v3_v4_AB.jpg",
+   "title": "DSM wstawanie 2,9–3,9 s BEFORE v3 / AFTER v4",
+   "cp": null,
+   "reason": "porównanie / próba z wcześniejszego checkpointu"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_cape_fit_AB.jpg",
+   "title": "DSM peleryna BEFORE v4 / AFTER refit r3 (dopasowanie)",
+   "cp": "CP020",
+   "reason": "porównanie / próba z CP020"
+  },
+  {
+   "file": "reports/U09/review/meshy/ds/DSM_stand_v4_v5_AB.jpg",
+   "title": "DSM wstawanie BEFORE v4 / AFTER v5",
+   "cp": null,
+   "reason": "porównanie / próba z wcześniejszego checkpointu"
+  },
+  {
+   "file": "reports/U09/review/equipment/EQ_HERO-TANK_BEFORE_AFTER_rest.jpg",
+   "title": "HERO-TANK BEFORE/AFTER · spoczynek (hełm wtopiony | hełm RIGID | bez hełmu)",
+   "cp": "CP021",
+   "reason": "porównanie / próba z CP021"
+  },
+  {
+   "file": "reports/U09/review/equipment/EQ_HERO-TANK_BEFORE_AFTER_headturn.jpg",
+   "title": "HERO-TANK BEFORE/AFTER · obrót głowy 40° / pochylenie 20° / przechył 10°",
+   "cp": "CP021",
+   "reason": "porównanie / próba z CP021"
+  },
+  {
+   "file": "reports/U09/review/equipment/attempts/HERO-TANK_blender_helmet_cut_FAIL.jpg",
+   "title": "FAIL · wycięcie hełmu w Blenderze",
+   "cp": "CP021",
+   "reason": "porównanie / próba z CP021"
+  },
+  {
+   "file": "reports/U09/review/equipment/attempts/HERO-TANK-B_v1_back_shell_FAIL.jpg",
+   "title": "FAIL · ciało bez hełmu v1 (multi-image)",
+   "cp": "CP021",
+   "reason": "porównanie / próba z CP021"
+  },
+  {
+   "file": "reports/U09/review/equipment/EQ_HERO-TANK_gate.mp4",
+   "title": "EQ-GATE HERO-TANK · BEFORE (lewo) / AFTER (prawo)",
+   "cp": "CP021",
+   "reason": "porównanie / próba z CP021"
+  },
+  {
+   "file": "reports/U09/review/rigrepair/CP022_BEFORE_AFTER_rig_head_scale.mp4",
+   "title": "CP022 · BEFORE (góra) / AFTER (dół): kontroler, postawa głowy, naprawa sztywnych stref, skala",
+   "cp": "CP022",
+   "reason": "status superseded: zastąpione wideo CP023 (ta sama kamera, kadr głowa i barki)"
+  },
+  {
+   "file": "reports/U09/review/rigrepair/RIG_REPAIR_closeups_BEFORE_AFTER.jpg",
+   "title": "Naprawa sztywnych stref · zbliżenia BEFORE/AFTER (ta sama poza i kamera)",
+   "cp": "CP022",
+   "reason": "status superseded: naprawa głowy CP022 wycofana w CP023 (twarz gorsza w 31/35); zastąpione przez bramkę v3"
+  },
+  {
+   "file": "reports/U09/review/rigrepair/RIG_REPAIR_heads_1of3.jpg",
+   "title": "Obrót głowy BEFORE/AFTER · 1/3",
+   "cp": "CP022",
+   "reason": "status superseded: naprawa głowy CP022 wycofana w CP023 (twarz gorsza w 31/35); zastąpione przez bramkę v3"
+  },
+  {
+   "file": "reports/U09/review/rigrepair/RIG_REPAIR_heads_2of3.jpg",
+   "title": "Obrót głowy BEFORE/AFTER · 2/3",
+   "cp": "CP022",
+   "reason": "status superseded: naprawa głowy CP022 wycofana w CP023 (twarz gorsza w 31/35); zastąpione przez bramkę v3"
+  },
+  {
+   "file": "reports/U09/review/rigrepair/RIG_REPAIR_heads_3of3.jpg",
+   "title": "Obrót głowy BEFORE/AFTER · 3/3",
+   "cp": "CP022",
+   "reason": "status superseded: naprawa głowy CP022 wycofana w CP023 (twarz gorsza w 31/35); zastąpione przez bramkę v3"
+  },
+  {
+   "file": "reports/U09/review/rigrepair/RIG_REPAIR_shoulders_1of2.jpg",
+   "title": "Płyty barków BEFORE/AFTER · 1/2",
+   "cp": "CP022",
+   "reason": "status superseded: naprawa głowy CP022 wycofana w CP023 (twarz gorsza w 31/35); zastąpione przez bramkę v3"
+  },
+  {
+   "file": "reports/U09/review/rigrepair/RIG_REPAIR_shoulders_2of2.jpg",
+   "title": "Płyty barków BEFORE/AFTER · 2/2",
+   "cp": "CP022",
+   "reason": "status superseded: naprawa głowy CP022 wycofana w CP023 (twarz gorsza w 31/35); zastąpione przez bramkę v3"
+  },
+  {
+   "file": "reports/U09/review/rigrepair/attempts/HERO-TANK_LDR-DWARF_head_repair_beard_FAIL.jpg",
+   "title": "FAIL · sztywna czaszka przy zrośniętej brodzie (HERO_TANK) i stawie głowy na wysokości szyi (LDR_DWARF)",
+   "cp": "CP022",
+   "reason": "status superseded: naprawa głowy CP022 wycofana w CP023 (twarz gorsza w 31/35); zastąpione przez bramkę v3"
+  },
+  {
+   "file": "reports/U09/review/scale/SCALE_races_BEFORE.jpg",
+   "title": "Skala ras BEFORE (bounds renderera) · siatka metrowa",
+   "cp": "CP022",
+   "reason": "status superseded: tabela wysokości CP022 zastąpiona kanoniczną tabelą GD (CP023)"
+  },
+  {
+   "file": "reports/U09/review/scale/SCALE_races_AFTER.jpg",
+   "title": "Skala ras AFTER (wypalona siatka) · siatka metrowa",
+   "cp": "CP022",
+   "reason": "status superseded: tabela wysokości CP022 zastąpiona kanoniczną tabelą GD (CP023)"
+  },
+  {
+   "file": "reports/U09/review/scale/SCALE_heroes_crypt_creatures_BEFORE.jpg",
+   "title": "Bohaterowie, Crypt Lords, stwory · skala BEFORE",
+   "cp": "CP022",
+   "reason": "status superseded: tabela wysokości CP022 zastąpiona kanoniczną tabelą GD (CP023)"
+  },
+  {
+   "file": "reports/U09/review/scale/SCALE_heroes_crypt_creatures_AFTER.jpg",
+   "title": "Bohaterowie, Crypt Lords, stwory · skala AFTER",
+   "cp": "CP022",
+   "reason": "status superseded: tabela wysokości CP022 zastąpiona kanoniczną tabelą GD (CP023)"
+  },
+  {
+   "file": "reports/U09/unity/anim_audit/before_avatar_fix/Boss_CombatStance_sheet.png",
+   "title": "before_avatar_fix · Boss_CombatStance_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/anim_audit/before_avatar_fix/Boss_Idle_sheet.png",
+   "title": "before_avatar_fix · Boss_Idle_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/anim_audit/before_avatar_fix/Boss_March_sheet.png",
+   "title": "before_avatar_fix · Boss_March_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/anim_audit/before_avatar_fix/Boss_Speech_sheet.png",
+   "title": "before_avatar_fix · Boss_Speech_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/anim_audit/before_avatar_fix/Boss_ThroneStand_sheet.png",
+   "title": "before_avatar_fix · Boss_ThroneStand_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_cine_colossus.png",
+   "title": "bridge · bridge_cine_colossus",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_cine_mourner.png",
+   "title": "bridge · bridge_cine_mourner",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_exterior_wide.png",
+   "title": "bridge · bridge_exterior_wide",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_far_gate.png",
+   "title": "bridge · bridge_far_gate",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_hero_arena.png",
+   "title": "bridge · bridge_hero_arena",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_hero_start.png",
+   "title": "bridge · bridge_hero_start",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_party_close.png",
+   "title": "bridge · bridge_party_close",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_side_wide.png",
+   "title": "bridge · bridge_side_wide",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_strategy_130.png",
+   "title": "bridge · bridge_strategy_130",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_strategy_200.png",
+   "title": "bridge · bridge_strategy_200",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_strategy_70.png",
+   "title": "bridge · bridge_strategy_70",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/bridge/bridge_top.png",
+   "title": "bridge · bridge_top",
+   "cp": null,
+   "reason": "zastąpione przez bridge_v2"
+  },
+  {
+   "file": "reports/U09/unity/compare/bridge_v1_v2.png",
+   "title": "compare · bridge_v1_v2",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/compare/gate_v1_v2.png",
+   "title": "compare · gate_v1_v2",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/compare/rotunda_v1_v2.png",
+   "title": "compare · rotunda_v1_v2",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/compare/throne_v2_v3.png",
+   "title": "compare · throne_v2_v3",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_anim_v2/ds_v2_reel_contact.png",
+   "title": "ds_anim_v2 · ds_v2_reel_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_anim_v2/failed/failed_remnant_rule_deleted_feet.png",
+   "title": "failed · failed_remnant_rule_deleted_feet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_anim_v2/failed/partial_heel_rule_too_wide.png",
+   "title": "failed · partial_heel_rule_too_wide",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_anim_v2/feet_after_heel_ornament_removed.png",
+   "title": "ds_anim_v2 · feet_after_heel_ornament_removed",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_anim_v2/feet_before_heel_ornament.png",
+   "title": "ds_anim_v2 · feet_before_heel_ornament",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_Attack2H_Overhead_sheet.png",
+   "title": "ds_boss_anim · Boss_Attack2H_Overhead_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_Attack2H_Sweep_sheet.png",
+   "title": "ds_boss_anim · Boss_Attack2H_Sweep_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_Aura_sheet.png",
+   "title": "ds_boss_anim · Boss_Aura_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_CastIce_sheet.png",
+   "title": "ds_boss_anim · Boss_CastIce_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_CastSoul_sheet.png",
+   "title": "ds_boss_anim · Boss_CastSoul_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_CombatStance_sheet.png",
+   "title": "ds_boss_anim · Boss_CombatStance_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_Defeat_sheet.png",
+   "title": "ds_boss_anim · Boss_Defeat_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_Idle_sheet.png",
+   "title": "ds_boss_anim · Boss_Idle_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_March_sheet.png",
+   "title": "ds_boss_anim · Boss_March_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_RaiseSword_sheet.png",
+   "title": "ds_boss_anim · Boss_RaiseSword_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_RestSword_sheet.png",
+   "title": "ds_boss_anim · Boss_RestSword_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_Speech_sheet.png",
+   "title": "ds_boss_anim · Boss_Speech_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_Summon_sheet.png",
+   "title": "ds_boss_anim · Boss_Summon_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_ThroneSit_sheet.png",
+   "title": "ds_boss_anim · Boss_ThroneSit_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_ThroneStand_sheet.png",
+   "title": "ds_boss_anim · Boss_ThroneStand_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/Boss_Victory_sheet.png",
+   "title": "ds_boss_anim · Boss_Victory_sheet",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/ds_boss_reel_contact.png",
+   "title": "ds_boss_anim · ds_boss_reel_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/review_a.png",
+   "title": "ds_boss_anim · review_a",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/review_b.png",
+   "title": "ds_boss_anim · review_b",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/review_c.png",
+   "title": "ds_boss_anim · review_c",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/review_d.png",
+   "title": "ds_boss_anim · review_d",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/review_e.png",
+   "title": "ds_boss_anim · review_e",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_boss_anim/review_f.png",
+   "title": "ds_boss_anim · review_f",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/A_no_cape_AFTER_v4_contact.png",
+   "title": "ds_mesh_fix · A_no_cape_AFTER_v4_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/A_no_cape_BEFORE_contact.png",
+   "title": "ds_mesh_fix · A_no_cape_BEFORE_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/B_cape_only_AFTER_v4_contact.png",
+   "title": "ds_mesh_fix · B_cape_only_AFTER_v4_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/B_cape_only_BEFORE_v3_contact.png",
+   "title": "ds_mesh_fix · B_cape_only_BEFORE_v3_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/CD_full_AFTER_v4_contact.png",
+   "title": "ds_mesh_fix · CD_full_AFTER_v4_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/CD_full_BEFORE_v3_contact.png",
+   "title": "ds_mesh_fix · CD_full_BEFORE_v3_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_rig/ds_playmode_contact.png",
+   "title": "ds_rig · ds_playmode_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_rig/ds_rig_sheet_q34.png",
+   "title": "ds_rig · ds_rig_sheet_q34",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_rig/ds_rig_sheet_side.png",
+   "title": "ds_rig · ds_rig_sheet_side",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_rig/failed_side_cape_rule.png",
+   "title": "ds_rig · failed_side_cape_rule",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_v2/ds_v2_playmode_contact.png",
+   "title": "ds_v2 · ds_v2_playmode_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_weapon/after_back_side.png",
+   "title": "ds_weapon · after_back_side",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_weapon/ba_back.png",
+   "title": "ds_weapon · ba_back",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_weapon/ba_check.png",
+   "title": "ds_weapon · ba_check",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_weapon/ds_weapon_after.png",
+   "title": "ds_weapon · ds_weapon_after",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_weapon/ds_weapon_before.png",
+   "title": "ds_weapon · ds_weapon_before",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_approach_bridge.png",
+   "title": "gate · gate_approach_bridge",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_cine_statue.png",
+   "title": "gate · gate_cine_statue",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_exterior_wide.png",
+   "title": "gate · gate_exterior_wide",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_hero_plaza.png",
+   "title": "gate · gate_hero_plaza",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_party_close.png",
+   "title": "gate · gate_party_close",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_portal_close.png",
+   "title": "gate · gate_portal_close",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_portal_front.png",
+   "title": "gate · gate_portal_front",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_side_elevation.png",
+   "title": "gate · gate_side_elevation",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_stair.png",
+   "title": "gate · gate_stair",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_strategy_130.png",
+   "title": "gate · gate_strategy_130",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_strategy_200.png",
+   "title": "gate · gate_strategy_200",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_strategy_70.png",
+   "title": "gate · gate_strategy_70",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/gate/gate_top.png",
+   "title": "gate · gate_top",
+   "cp": null,
+   "reason": "zastąpione przez gate_v2"
+  },
+  {
+   "file": "reports/U09/unity/hm_play/hm_contact_side_front.png",
+   "title": "hm_play · hm_contact_side_front",
+   "cp": null,
+   "reason": "test HumanMale z U03: zastąpiony audytem pozy CP022"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_cine_altar.png",
+   "title": "rotunda · rotunda_cine_altar",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_cine_crystal.png",
+   "title": "rotunda · rotunda_cine_crystal",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_dome_up.png",
+   "title": "rotunda · rotunda_dome_up",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_gallery.png",
+   "title": "rotunda · rotunda_gallery",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_hero_entrance.png",
+   "title": "rotunda · rotunda_hero_entrance",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_hero_ring.png",
+   "title": "rotunda · rotunda_hero_ring",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_party_close.png",
+   "title": "rotunda · rotunda_party_close",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_sarcophagus_close.png",
+   "title": "rotunda · rotunda_sarcophagus_close",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_strategy_130.png",
+   "title": "rotunda · rotunda_strategy_130",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_strategy_70.png",
+   "title": "rotunda · rotunda_strategy_70",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/rotunda/rotunda_top.png",
+   "title": "rotunda · rotunda_top",
+   "cp": null,
+   "reason": "zastąpione przez rotunda_v2"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_cine_throne.png",
+   "title": "throne · throne_A_cine_throne",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_dais_back.png",
+   "title": "throne · throne_A_dais_back",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_exterior_roof.png",
+   "title": "throne · throne_A_exterior_roof",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_gallery.png",
+   "title": "throne · throne_A_gallery",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_hero_arena.png",
+   "title": "throne · throne_A_hero_arena",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_hero_nave.png",
+   "title": "throne · throne_A_hero_nave",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_party_close.png",
+   "title": "throne · throne_A_party_close",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_strategy_130.png",
+   "title": "throne · throne_A_strategy_130",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_strategy_200.png",
+   "title": "throne · throne_A_strategy_200",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_strategy_70.png",
+   "title": "throne · throne_A_strategy_70",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_top.png",
+   "title": "throne · throne_A_top",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_A_transept.png",
+   "title": "throne · throne_A_transept",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_B_cine_throne.png",
+   "title": "throne · throne_B_cine_throne",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_B_hero_arena.png",
+   "title": "throne · throne_B_hero_arena",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_B_hero_nave.png",
+   "title": "throne · throne_B_hero_nave",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_C_cine_throne.png",
+   "title": "throne · throne_C_cine_throne",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_C_hero_arena.png",
+   "title": "throne · throne_C_hero_arena",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne/throne_C_hero_nave.png",
+   "title": "throne · throne_C_hero_nave",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_demo/ds_throne_demo_contact.png",
+   "title": "throne_demo · ds_throne_demo_contact",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_cine_throne.png",
+   "title": "throne_v2 · throne_A_cine_throne",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_dais_back.png",
+   "title": "throne_v2 · throne_A_dais_back",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_exterior_roof.png",
+   "title": "throne_v2 · throne_A_exterior_roof",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_gallery.png",
+   "title": "throne_v2 · throne_A_gallery",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_hero_arena.png",
+   "title": "throne_v2 · throne_A_hero_arena",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_hero_nave.png",
+   "title": "throne_v2 · throne_A_hero_nave",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_party_close.png",
+   "title": "throne_v2 · throne_A_party_close",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_strategy_130.png",
+   "title": "throne_v2 · throne_A_strategy_130",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_strategy_200.png",
+   "title": "throne_v2 · throne_A_strategy_200",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_strategy_70.png",
+   "title": "throne_v2 · throne_A_strategy_70",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_top.png",
+   "title": "throne_v2 · throne_A_top",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_A_transept.png",
+   "title": "throne_v2 · throne_A_transept",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_B_cine_throne.png",
+   "title": "throne_v2 · throne_B_cine_throne",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_B_hero_arena.png",
+   "title": "throne_v2 · throne_B_hero_arena",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_B_hero_nave.png",
+   "title": "throne_v2 · throne_B_hero_nave",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_C_cine_throne.png",
+   "title": "throne_v2 · throne_C_cine_throne",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_C_hero_arena.png",
+   "title": "throne_v2 · throne_C_hero_arena",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/throne_v2/throne_C_hero_nave.png",
+   "title": "throne_v2 · throne_C_hero_nave",
+   "cp": null,
+   "reason": "zastąpione przez throne_v3"
+  },
+  {
+   "file": "reports/U09/unity/ds_anim_v2/ds_v2_reel_4view.mp4",
+   "title": "ds_anim_v2 · ds_v2_reel_4view",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/A_no_cape_BEFORE.mp4",
+   "title": "ds_mesh_fix · A_no_cape_BEFORE",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/B_cape_only_BEFORE_v3.mp4",
+   "title": "ds_mesh_fix · B_cape_only_BEFORE_v3",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_mesh_fix/CD_full_BEFORE_v3.mp4",
+   "title": "ds_mesh_fix · CD_full_BEFORE_v3",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/unity/ds_rig/ds_rig_v1_anim.mp4",
+   "title": "ds_rig · ds_rig_v1_anim",
+   "cp": null,
+   "reason": "DS V1–V4 (TRELLIS) zarchiwizowany decyzją właściciela; aktualny boss: DSM"
+  },
+  {
+   "file": "reports/U09/review/DS_anim/muscle_probe.png",
+   "title": "DS_anim · muscle_probe",
+   "cp": null,
+   "reason": "DS V1–V4 zarchiwizowany decyzją właściciela"
+  },
+  {
+   "file": "reports/U09/review/DS_rig/ds_pose_vs_body.png",
+   "title": "DS_rig · ds_pose_vs_body",
+   "cp": null,
+   "reason": "DS V1–V4 zarchiwizowany decyzją właściciela"
+  },
+  {
+   "file": "reports/U09/review/DS_rig/joints.png",
+   "title": "DS_rig · joints",
+   "cp": null,
+   "reason": "DS V1–V4 zarchiwizowany decyzją właściciela"
+  },
+  {
+   "file": "reports/U09/review/DS_rig/joints_front.png",
+   "title": "DS_rig · joints_front",
+   "cp": null,
+   "reason": "DS V1–V4 zarchiwizowany decyzją właściciela"
+  },
+  {
+   "file": "reports/U09/review/DS_rig/joints_side.png",
+   "title": "DS_rig · joints_side",
+   "cp": null,
+   "reason": "DS V1–V4 zarchiwizowany decyzją właściciela"
+  },
+  {
+   "file": "reports/U09/review/DS_rig/layers_Attack_0,40.png",
+   "title": "DS_rig · layers_Attack_0,40",
+   "cp": null,
+   "reason": "DS V1–V4 zarchiwizowany decyzją właściciela"
+  },
+  {
+   "file": "reports/U09/review/DS_rig/layers_Cast_0,50.png",
+   "title": "DS_rig · layers_Cast_0,50",
+   "cp": null,
+   "reason": "DS V1–V4 zarchiwizowany decyzją właściciela"
+  },
+  {
+   "file": "reports/U09/review/DS_rig/layers_check.png",
+   "title": "DS_rig · layers_check",
+   "cp": null,
+   "reason": "DS V1–V4 zarchiwizowany decyzją właściciela"
+  },
+  {
+   "file": "reports/U09/review/DS_rig/layers_Hit_0,50.png",
+   "title": "DS_rig · layers_Hit_0,50",
+   "cp": null,
+   "reason": "DS V1–V4 zarchiwizowany decyzją właściciela"
+  },
+  {
+   "file": "reports/U09/review/_failed/GD1CrownBrazier/sheet.png",
+   "title": "GD1CrownBrazier · odrzucona próba",
+   "cp": null,
+   "reason": "nieudane próby wcześniejszych checkpointów"
+  },
+  {
+   "file": "reports/U09/review/_failed/GD3Mourner_u9b_wisp/sheet.png",
+   "title": "GD3Mourner_u9b_wisp · odrzucona próba",
+   "cp": null,
+   "reason": "nieudane próby wcześniejszych checkpointów"
+  }
+ ]
+}

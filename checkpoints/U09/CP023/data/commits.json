@@ -1,0 +1,187 @@
+[
+ {
+  "hash": "f465b4f",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 23: GD review CP022 (rig gate v3 rollback, TANK-B helmet, head joints, height SSOT, head posture profiles, LATEST ONLY reports)"
+ },
+ {
+  "hash": "e716383",
+  "date": "2026-12-10",
+  "subject": "U09 CP022: handoff and publication record"
+ },
+ {
+  "hash": "eb90caf",
+  "date": "2026-12-10",
+  "subject": "U09 CP022: report data (rig/head/scale intel, tests, costs, history)"
+ },
+ {
+  "hash": "e00a050",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 22: GD review CP021 (shared hero controller, HeadPosture, scale fix, rigid region repair)"
+ },
+ {
+  "hash": "4c01c5c",
+  "date": "2026-12-10",
+  "subject": "U09 CP021: handoff and publication record"
+ },
+ {
+  "hash": "a9f9477",
+  "date": "2026-12-10",
+  "subject": "U09 CP021: report data (equipment standard intel, audit, tests, costs, history)"
+ },
+ {
+  "hash": "973e0ab",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 21: global character equipment standard (independent equipment geometry)"
+ },
+ {
+  "hash": "aa6c854",
+  "date": "2026-12-10",
+  "subject": "U09 CP020: handoff and publish key videos (intro v5, animation review reel)"
+ },
+ {
+  "hash": "cbf511a",
+  "date": "2026-12-10",
+  "subject": "U09 CP020: report data (DSM cape fit + animation gate intel, tests, costs, history)"
+ },
+ {
+  "hash": "ee241f4",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 20: DSM cape fit and animation quality gate (GD critical fix)"
+ },
+ {
+  "hash": "8d74f22",
+  "date": "2026-12-10",
+  "subject": "U09 CP019: report data after package rebuild (history, cumulative, package consistency)"
+ },
+ {
+  "hash": "ef4b8f3",
+  "date": "2026-12-10",
+  "subject": "U09: GitHub Reports publishing, archive-level consistency checks, report source fixes after GD review of CP19"
+ },
+ {
+  "hash": "31da5fa",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 19: DSM integration - Death grounded, cape floor collision, throne room boss intro"
+ },
+ {
+  "hash": "8c340a1",
+  "date": "2026-12-10",
+  "subject": "U09: report history after checkpoint 18 package rebuild"
+ },
+ {
+  "hash": "d58e6f4",
+  "date": "2026-12-10",
+  "subject": "U09 night checkpoint 18: Void Lord (CRYPT-007) via Meshy, standalone night production report, REVIEW package hook"
+ },
+ {
+  "hash": "cc61a86",
+  "date": "2026-12-10",
+  "subject": "U09 night checkpoint 17: Armory/Weapon Factory (17 props) and Hero Factory (U08 party, 5 heroes) via Meshy, neutral-light QA"
+ },
+ {
+  "hash": "028d7d3",
+  "date": "2026-12-10",
+  "subject": "U09 night checkpoint 16: Meshy factory - 13 leaders/Crypt Lords rigged and in Unity, 12 creatures generated"
+ },
+ {
+  "hash": "f63bb80",
+  "date": "2026-12-09",
+  "subject": "U09: interim report data after checkpoint 15 (costs, history, cumulative)"
+ },
+ {
+  "hash": "e89d9fe",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 15: Character Factory V2, new Death Sovereign body (DSN v1) with finger rig, sword test, cape concepts"
+ },
+ {
+  "hash": "663b327",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 14: Death Sovereign mesh correction, body v4 cleaned, independent cape V4 on Unity Cloth"
+ },
+ {
+  "hash": "89e6f79",
+  "date": "2026-12-09",
+  "subject": "U09: handoff after checkpoint 13, Quality Gate builder (Warrior/Mage, in progress)"
+ },
+ {
+  "hash": "7bcb92a",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 13: Animation Factory, Death Sovereign V2 animations, solved sword grip"
+ },
+ {
+  "hash": "9fe9c3a",
+  "date": "2026-12-09",
+  "subject": "U09 animation audit report data: audit doc, owner decisions, cape A/B media, interim report"
+ },
+ {
+  "hash": "5184af7",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 12: Death Sovereign cape V3 (A/B), leg block removed, upright avatar in the v3 rig"
+ },
+ {
+  "hash": "f141b52",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 11: animation audit, root cause of the crouched pose, upright avatar for DS"
+ },
+ {
+  "hash": "0c3d673",
+  "date": "2026-12-09",
+  "subject": "U09 reporting fix: Mr. Mak integration, one generator, interim REVIEW.zip"
+ },
+ {
+  "hash": "41c9eed",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 10: Death Sovereign seated on the throne, scripted entrance with voice B"
+ },
+ {
+  "hash": "cdefa3f",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 9: character regression tests and planted-sword IK fix"
+ },
+ {
+  "hash": "8f106b3",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 8: dedicated Death Sovereign boss animations"
+ },
+ {
+  "hash": "897e7e9",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 7: DS cape rework, greatsword v2 and weapon grip IK"
+ },
+ {
+  "hash": "4e7335e",
+  "date": "2026-12-09",
+  "subject": "U09: interim handoff (sprint in progress)"
+ },
+ {
+  "hash": "3fd9bdc",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 6: Play Mode videos (HumanMale leg verified correct, DS combat reel)"
+ },
+ {
+  "hash": "493fd8d",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 5: Death Sovereign Humanoid rig, armed prefab, animated boss on the throne"
+ },
+ {
+  "hash": "2d7e865",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 4: atmosphere pass on the four GD scenes, ice-glass fix, same-camera before/after"
+ },
+ {
+  "hash": "8ca461a",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 3: Production Intelligence reporting standard and shared generator"
+ },
+ {
+  "hash": "b91da2e",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 2: nine TRELLIS monuments, Throne v2, Gate of Fallen Kings, Bridge of Mourners, Royal Ossuary Rotunda"
+ },
+ {
+  "hash": "dae784f",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 1: Necropolis Kit, CC0 stone library, Throne of Eternal Winter first build, isolated monument references"
+ }
+]

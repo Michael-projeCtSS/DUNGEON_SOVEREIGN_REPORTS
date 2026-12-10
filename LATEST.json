@@ -1,14 +1,14 @@
 {
   "sprint": "U09",
-  "checkpoint": "CP022",
+  "checkpoint": "CP023",
   "stage": "INTERIM / IN PROGRESS",
-  "published_utc": "2026-12-10T15:09:01+00:00",
-  "package_generated_utc": "2026-12-10T15:06:14+00:00",
-  "production_commit": "e00a050d14392f030c42a8858239f252a51cf5f4",
-  "production_commit_subject": "U09 checkpoint 22: GD review CP021 (shared hero controller, HeadPosture, scale fix, rigid region repair)",
+  "published_utc": "2026-12-10T19:32:52+00:00",
+  "package_generated_utc": "2026-12-10T19:27:44+00:00",
+  "production_commit": "f465b4f91828bc2a028bec52c10e139b959653cc",
+  "production_commit_subject": "U09 checkpoint 23: GD review CP022 (rig gate v3 rollback, TANK-B helmet, head joints, height SSOT, head posture profiles, LATEST ONLY reports)",
   "game_repo": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN",
   "tests": {
-    "utc": "2026-12-10T15:02:27.1266436Z",
+    "utc": "2026-12-10T19:11:00.7140840Z",
     "steps": {
       "editor": {
         "status": "PASS",
@@ -20,7 +20,7 @@
       },
       "tests-editmode": {
         "status": "PASS",
-        "evidence": "106 passed, 0 failed"
+        "evidence": "125 passed, 0 failed"
       },
       "tests-playmode": {
         "status": "PASS",
@@ -36,11 +36,58 @@
     "intel_errors": 0,
     "intel_warn": 0,
     "package_errors": 0,
-    "package_warn": 1
+    "package_warn": 0
+  },
+  "whats_new": {
+    "checkpoint": "CP023",
+    "previous": "CP022",
+    "date": "2026-12-10",
+    "done": [
+      "Weryfikacja rig_repair.json: wadliwa naprawa głowy CP022 wycofana, poprawny RigidRegionRepair i bramka v3 (0/35 modeli z gorszą twarzą lub koroną; 19 napraw głowy, 10 napraw płyt)",
+      "HERO-TANK-B: hełm bez przebić przy obrocie, pochyleniu −35° i uniesieniu +30° (36/47/30/36 → 0)",
+      "Stawy głowy LDR-DWARF, CRE-GARGOYLE, CRE-ICE-CONSTRUCT przeniesione w Blenderze; dwugłowy ogr z MultiHeadRig",
+      "Jedno źródło prawdy wysokości (tabela GD, race_heights.json) w Unity, builderach, generatorze Blender i raportach; prefaby ±2 %",
+      "HeadPostureProfile ×5 na 36 prefabach: głowa wolna w Attack/Cast/Hit/Death, API Hold/Release dla dialogu",
+      "Mr. Mak LATEST ONLY: Co nowego, jeden aktualny raport, galerie bez duplikatów"
+    ],
+    "new_media": [
+      "CP023_BEFORE_AFTER_helmet_heads_posture.mp4 (Play Mode, ta sama kamera i światło)",
+      "Bramka v3: źródło | CP022 | CP023 (3 plansze)",
+      "Stawy głowy BEFORE/AFTER",
+      "Hełm HERO-TANK-B BEFORE/AFTER",
+      "Skala ras i jednostek CP023"
+    ],
+    "fixed": [
+      "Regresja twarzy z CP022 (31/35)",
+      "Martwy link ART-005",
+      "Różnica 0,02 PLN (suma z zaokrąglonych wierszy 2130,22 vs total 2130,20 – teraz suma brana z total)",
+      "Dwie niespójne tabele wysokości"
+    ],
+    "new_problems": [
+      "TANK-B: rąbek naramiennika i fałdy napierśnika podążają za głową w skrajnych pozach (zrośnięta geometria → osobne siatki)",
+      "Krasnolud: twarz nadal pęka na nosie (broda zrośnięta), naprawa głowy odrzucona przez bramkę",
+      "13 głów odrzuconych przez bramkę v3 zostaje na wagach źródłowych"
+    ],
+    "regressions": [
+      "CP022: naprawa głowy pogorszyła twarz w 31/35 modeli – wycofana (pokazana w kolumnie CP022 plansz bramki v3)"
+    ],
+    "owner_decisions": [
+      "DS 3 m: wzrost anatomiczny czy wizualny",
+      "Ocena hełmu HERO-TANK-B i wyników bramki v3 (ART REVIEW REQUIRED)",
+      "ACCEPT_ART należy wyłącznie do właściciela"
+    ],
+    "next": [
+      "P0-4: osobne siatki naramienników/napierśnika TANK-B, brody, koron",
+      "Wagi żuchwy w Blenderze dla 13 odrzuconych głów",
+      "Kontrolery animacji per archetyp",
+      "Audyt baz ras (obie płcie)"
+    ],
+    "cost_note": "CP023 ≈ 91,89 PLN hipotetycznej wartości tokenów (2222,09 − 2130,20); faktyczny dodatkowy koszt API 0 PLN; Meshy: 0 kredytów (saldo 587)",
+    "checkpoint_cost_pln": 91.89
   },
   "costs_pln": {
-    "hypothetical_api_value_sprint": 969.92,
-    "hypothetical_api_value_total": 2130.22,
+    "hypothetical_api_value_sprint": 1061.81,
+    "hypothetical_api_value_total": 2222.09,
     "actual_extra_api_cost": 0.0,
     "note": "wartość hipotetyczna wg publicznego cennika API; faktyczny koszt: abonament, 0 PLN dodatkowo"
   },
@@ -50,11 +97,11 @@
   },
   "links": {
     "latest_md": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/LATEST.md",
-    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP022",
+    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP023",
     "gallery": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09/README.md",
-    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP022"
+    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP023"
   },
-  "files_text": 58,
-  "gallery_images": 303,
-  "video_sheets": 38
+  "files_text": 61,
+  "gallery_images": 118,
+  "video_sheets": 4
 }
