@@ -2,7 +2,7 @@
 
 _Stan bieżący (LATEST ONLY): najpierw „Co nowego”, potem aktualny stan. Historia: [checkpoints/U09](checkpoints/U09) i Releases._
 
-- **Opublikowano:** 2026-12-10T22:42:04+00:00
+- **Opublikowano:** 2026-12-10T22:44:32+00:00
 - **Commit produkcyjny:** `7f8d25b5a29830bb679c95d16f06830c4570009c` — U09 checkpoint 24: GD review CP023 (modular HERO-TANK-B pattern, ModularOutfit, DS 3 m, heights re-measured, leader sexes, honest gate v3 audit)
 - **Testy Unity:** 2026-12-10T22:26:35.7452315Z — editor PASS, csharp-compile PASS, tests-editmode PASS, tests-playmode PASS, console PASS
 - **Spójność:** intel 0 ERROR / 0 WARN; archiwa 0 ERROR / 0 WARN
