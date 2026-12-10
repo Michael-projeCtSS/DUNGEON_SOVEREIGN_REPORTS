@@ -1,6 +1,6 @@
-# Galeria U09 (aktualna po CP021)
+# Galeria U09 (aktualna po CP022)
 
-Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP021](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP021).
+Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP022](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP022).
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -159,6 +159,12 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP021
 `media/unity/gate_DSN-I-TR-W8s1-s7_turntable.mp4`
 
 ![DSN v1 · obrót 360° (tekstura | bryła | siatka), bez peleryny i broni](video_sheets/gate_DSN-I-TR-W8s1-s7_turntable.jpg)
+
+### CP022 · BEFORE (góra) / AFTER (dół): kontroler, postawa głowy, naprawa sztywnych stref, skala
+
+`media/unity/rigrepair_CP022_BEFORE_AFTER_rig_head_scale.mp4`
+
+![CP022 · BEFORE (góra) / AFTER (dół): kontroler, postawa głowy, naprawa sztywnych stref, skala](video_sheets/rigrepair_CP022_BEFORE_AFTER_rig_head_scale.jpg)
 
 ### ds_anim_v2_ds_v2_reel_4view
 
@@ -542,7 +548,7 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP021
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (35)
+### comparisons (45)
 
 **DS · Avatar przed/po (Boss_CombatStance)** — ten sam klip
 
@@ -683,6 +689,46 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP021
 **NIGHT · QA światła: zimny rim (przed) vs neutralny (po)** — ta sama kamera; niebieski rim U08 zniekształcał kolory assetów Meshy
 
 ![NIGHT · QA światła: zimny rim (przed) vs neutralny (po)](comparisons/leaders_heroes_light_before_after.jpg)
+
+**Naprawa sztywnych stref · zbliżenia BEFORE/AFTER (ta sama poza i kamera)** — HERO_TANK i LDR_DWARF: naprawa głowy odrzucona w QA
+
+![Naprawa sztywnych stref · zbliżenia BEFORE/AFTER (ta sama poza i kamera)](comparisons/rigrepair_RIG_REPAIR_closeups_BEFORE_AFTER.jpg)
+
+**Obrót głowy BEFORE/AFTER · 1/3** — głowa: yaw 40°, pochylenie 25°, szyja 15°
+
+![Obrót głowy BEFORE/AFTER · 1/3](comparisons/rigrepair_RIG_REPAIR_heads_1of3.jpg)
+
+**Obrót głowy BEFORE/AFTER · 2/3**
+
+![Obrót głowy BEFORE/AFTER · 2/3](comparisons/rigrepair_RIG_REPAIR_heads_2of3.jpg)
+
+**Obrót głowy BEFORE/AFTER · 3/3**
+
+![Obrót głowy BEFORE/AFTER · 3/3](comparisons/rigrepair_RIG_REPAIR_heads_3of3.jpg)
+
+**Płyty barków BEFORE/AFTER · 1/2** — ramię ±50°
+
+![Płyty barków BEFORE/AFTER · 1/2](comparisons/rigrepair_RIG_REPAIR_shoulders_1of2.jpg)
+
+**Płyty barków BEFORE/AFTER · 2/2**
+
+![Płyty barków BEFORE/AFTER · 2/2](comparisons/rigrepair_RIG_REPAIR_shoulders_2of2.jpg)
+
+**Bohaterowie, Crypt Lords, stwory · skala AFTER**
+
+![Bohaterowie, Crypt Lords, stwory · skala AFTER](comparisons/scale_SCALE_heroes_crypt_creatures_AFTER.jpg)
+
+**Bohaterowie, Crypt Lords, stwory · skala BEFORE**
+
+![Bohaterowie, Crypt Lords, stwory · skala BEFORE](comparisons/scale_SCALE_heroes_crypt_creatures_BEFORE.jpg)
+
+**Skala ras AFTER (wypalona siatka) · siatka metrowa**
+
+![Skala ras AFTER (wypalona siatka) · siatka metrowa](comparisons/scale_SCALE_races_AFTER.jpg)
+
+**Skala ras BEFORE (bounds renderera) · siatka metrowa** — przywódcy Meshy za niscy względem baz U03F
+
+![Skala ras BEFORE (bounds renderera) · siatka metrowa](comparisons/scale_SCALE_races_BEFORE.jpg)
 
 ### concepts (9)
 
@@ -1254,7 +1300,7 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP021
 
 ![throne_v3_throne_C_hero_nave](environments/throne_v3_throne_C_hero_nave.jpg)
 
-### failed_attempts (8)
+### failed_attempts (9)
 
 **NIGHT · nieudana próba: ref tarczy Krypty v1 (nie jest tarczą)** — odrzucony, ponowiony z referencji tarczy Królestw
 
@@ -1267,6 +1313,10 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP021
 **FAIL · wycięcie hełmu w Blenderze** — pod skorupą hełmu nie ma czaszki - pusta, postrzępiona głowa; dlatego niezależna głowa + hełm
 
 ![FAIL · wycięcie hełmu w Blenderze](failed_attempts/attempts_HERO-TANK_blender_helmet_cut_FAIL.jpg)
+
+**FAIL · sztywna czaszka przy zrośniętej brodzie (HERO_TANK) i stawie głowy na wysokości szyi (LDR_DWARF)** — naprawa głowy odrzucona; broda jako osobna siatka / re-rig w Blenderze
+
+![FAIL · sztywna czaszka przy zrośniętej brodzie (HERO_TANK) i stawie głowy na wysokości szyi (LDR_DWARF)](failed_attempts/attempts_HERO-TANK_LDR-DWARF_head_repair_beard_FAIL.jpg)
 
 **ds_rig_failed_side_cape_rule**
 

@@ -1,0 +1,82 @@
+{
+ "tracked_files": 6103,
+ "by_area": [
+  {
+   "area": "Unity Runtime C#",
+   "files": 76,
+   "lines": 7813
+  },
+  {
+   "area": "Unity Editor C#",
+   "files": 22,
+   "lines": 4469
+  },
+  {
+   "area": "Unity Tests C#",
+   "files": 18,
+   "lines": 2053
+  },
+  {
+   "area": "Unity builders (copied AgentScripts)",
+   "files": 64,
+   "lines": 7201
+  },
+  {
+   "area": "Python tools",
+   "files": 171,
+   "lines": 26390
+  },
+  {
+   "area": "Blender Python",
+   "files": 54,
+   "lines": 12827
+  },
+  {
+   "area": "Shell/PowerShell",
+   "files": 20,
+   "lines": 497
+  },
+  {
+   "area": "Godot archive (GDScript)",
+   "files": 64,
+   "lines": 20732
+  },
+  {
+   "area": "Docs (md)",
+   "files": 159,
+   "lines": 9454
+  }
+ ],
+ "by_extension": {
+  ".meta": 2376,
+  ".png": 742,
+  ".webp": 449,
+  ".mat": 441,
+  ".json": 395,
+  ".prefab": 235,
+  ".fbx": 214,
+  ".cs": 182,
+  ".py": 175,
+  ".md": 159,
+  ".asset": 153,
+  ".mp3": 144,
+  ".uid": 65,
+  ".gd": 64,
+  ".controller": 44,
+  ".import": 34,
+  ".glb": 32,
+  ".unity": 24,
+  ".html": 24,
+  ".txt": 23,
+  ".anim": 23,
+  ".mp4": 17,
+  ".jpg": 16,
+  ".jsonl": 14,
+  "(none)": 12
+ },
+ "agent_scripts_local": {
+  "files": 105,
+  "note": "AgentScripts/ jest gitignorowany; kopie builderów sprintu w tools/unity/<sprint>/"
+ },
+ "note": "Liczba linii nie jest miarą jakości ani postępu funkcjonalnego."
+}

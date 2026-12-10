@@ -1,14 +1,14 @@
 {
   "sprint": "U09",
-  "checkpoint": "CP021",
+  "checkpoint": "CP022",
   "stage": "INTERIM / IN PROGRESS",
-  "published_utc": "2026-12-10T14:13:58+00:00",
-  "package_generated_utc": "2026-12-10T14:11:06+00:00",
-  "production_commit": "973e0ab7acdc26b869f30837d1becd3bf09e3379",
-  "production_commit_subject": "U09 checkpoint 21: global character equipment standard (independent equipment geometry)",
+  "published_utc": "2026-12-10T15:09:01+00:00",
+  "package_generated_utc": "2026-12-10T15:06:14+00:00",
+  "production_commit": "e00a050d14392f030c42a8858239f252a51cf5f4",
+  "production_commit_subject": "U09 checkpoint 22: GD review CP021 (shared hero controller, HeadPosture, scale fix, rigid region repair)",
   "game_repo": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN",
   "tests": {
-    "utc": "2026-12-10T14:09:31.3154270Z",
+    "utc": "2026-12-10T15:02:27.1266436Z",
     "steps": {
       "editor": {
         "status": "PASS",
@@ -20,7 +20,7 @@
       },
       "tests-editmode": {
         "status": "PASS",
-        "evidence": "102 passed, 0 failed"
+        "evidence": "106 passed, 0 failed"
       },
       "tests-playmode": {
         "status": "PASS",
@@ -39,22 +39,22 @@
     "package_warn": 1
   },
   "costs_pln": {
-    "hypothetical_api_value_sprint": 919.24,
-    "hypothetical_api_value_total": 2079.54,
+    "hypothetical_api_value_sprint": 969.92,
+    "hypothetical_api_value_total": 2130.22,
     "actual_extra_api_cost": 0.0,
     "note": "wartość hipotetyczna wg publicznego cennika API; faktyczny koszt: abonament, 0 PLN dodatkowo"
   },
   "meshy": {
-    "balance_credits": 723,
+    "balance_credits": 587,
     "assets": 55
   },
   "links": {
     "latest_md": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/LATEST.md",
-    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP021",
+    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP022",
     "gallery": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09/README.md",
-    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP021"
+    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP022"
   },
   "files_text": 58,
-  "gallery_images": 292,
-  "video_sheets": 37
+  "gallery_images": 303,
+  "video_sheets": 38
 }
