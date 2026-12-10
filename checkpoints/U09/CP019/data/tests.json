@@ -1,0 +1,35 @@
+{
+ "steps": [
+  {
+   "name": "editor",
+   "status": "PASS",
+   "evidence": "playMode: stopped\r; unityVersion: 6000.6.12f1",
+   "utc": "2026-12-10T08:30:14.4257323Z"
+  },
+  {
+   "name": "csharp-compile",
+   "status": "PASS",
+   "evidence": "recompile_status completed, failed=false",
+   "utc": "2026-12-10T08:30:14.4257323Z"
+  },
+  {
+   "name": "tests-editmode",
+   "status": "PASS",
+   "evidence": "98 passed, 0 failed",
+   "utc": "2026-12-10T08:30:14.4257323Z"
+  },
+  {
+   "name": "tests-playmode",
+   "status": "PASS",
+   "evidence": "summary: {\"total\":7,\"passed\":7,\"failed\":0,\"skipped\":0,\"inconclusive\":0}",
+   "utc": "2026-12-10T08:30:14.4257323Z"
+  },
+  {
+   "name": "console",
+   "status": "PASS",
+   "evidence": "consoleErrors=0, compilationFailed=false",
+   "utc": "2026-12-10T08:30:14.4257323Z"
+  }
+ ],
+ "raw": {}
+}

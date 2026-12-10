@@ -1,0 +1,60 @@
+{
+  "sprint": "U09",
+  "checkpoint": "CP019",
+  "stage": "INTERIM / IN PROGRESS",
+  "published_utc": "2026-12-10T09:00:43+00:00",
+  "package_generated_utc": "2026-12-10T08:57:35+00:00",
+  "production_commit": "ef4b8f3f0b31b51f651671b69152d71b667953f4",
+  "production_commit_subject": "U09: GitHub Reports publishing, archive-level consistency checks, report source fixes after GD review of CP19",
+  "game_repo": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN",
+  "tests": {
+    "utc": "2026-12-10T08:30:14.4257323Z",
+    "steps": {
+      "editor": {
+        "status": "PASS",
+        "evidence": "playMode: stopped\r; unityVersion: 6000.6.12f1"
+      },
+      "csharp-compile": {
+        "status": "PASS",
+        "evidence": "recompile_status completed, failed=false"
+      },
+      "tests-editmode": {
+        "status": "PASS",
+        "evidence": "98 passed, 0 failed"
+      },
+      "tests-playmode": {
+        "status": "PASS",
+        "evidence": "summary: {\"total\":7,\"passed\":7,\"failed\":0,\"skipped\":0,\"inconclusive\":0}"
+      },
+      "console": {
+        "status": "PASS",
+        "evidence": "consoleErrors=0, compilationFailed=false"
+      }
+    }
+  },
+  "consistency": {
+    "intel_errors": 0,
+    "intel_warn": 0,
+    "package_errors": 0,
+    "package_warn": 1
+  },
+  "costs_pln": {
+    "hypothetical_api_value_sprint": 744.26,
+    "hypothetical_api_value_total": 1904.56,
+    "actual_extra_api_cost": 0.0,
+    "note": "wartość hipotetyczna wg publicznego cennika API; faktyczny koszt: abonament, 0 PLN dodatkowo"
+  },
+  "meshy": {
+    "balance_credits": 723,
+    "assets": 55
+  },
+  "links": {
+    "latest_md": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/LATEST.md",
+    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP019",
+    "gallery": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09/README.md",
+    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP019"
+  },
+  "files_text": 58,
+  "gallery_images": 279,
+  "video_sheets": 31
+}

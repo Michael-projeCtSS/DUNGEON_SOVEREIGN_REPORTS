@@ -1,0 +1,49 @@
+# Decision Log · U09
+
+_Wygenerowano 2026-12-10T08:57:35+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+
+| ID | Data | Sprint | Opis | Autor | Status | Uzasadnienie |
+|---|---|---|---|---|---|---|
+| U09-D1 | 2026-12-09 | U09 | Plansze GD-ENV-001…004 nadrzędnym kierunkiem artystycznym | Game Director + właściciel | zatwierdzona | brief U09 |
+| U09-D2 | 2026-12-09 | U09 | Autonomiczne wznawianie zadań produkcyjnych U09 z kontrolą zasobów | właściciel | zatwierdzona | ciągłość produkcji |
+| U09-D3 | 2026-12-09 | U09 | Czyszczenie lokalnych ścieżek w bieżących i przyszłych plikach; bez przepisywania historii | właściciel | zatwierdzona | prywatność |
+| U09-D4 | 2026-12-09 | U09 | Stały standard raportowania Production Intelligence | właściciel | zatwierdzona | transparentność |
+| U09-T1 | 2026-12-09 | U09 | Odrzucenie TRELLIS tronu i kosza-korony, zastąpienie kitem proceduralnym | wykonawca | techniczna, odwracalna | płaska karta / tło w siatce |
+| U09-T2 | 2026-12-09 | U09 | Godło posadzki DS w GD3/GD4 jako placeholder | wykonawca | propozycja | brak wiernej referencji |
+| U09-D-INT | 2026-12-09 | U09 | Przegląd pośredni GD: DS-RIG ACCEPT_TECH, HUMANMALE ACCEPT_TECH, GD-ENV-001/002/003 REVISE, GD-ENV-004 ACCEPT_DIRECTION/POLISH, MONUMENTS ACCEPT_DIRECTION, REPORTING REVISE_DATA_CONSISTENCY | Game Director + właściciel | zatwierdzona | przegląd pośredni U09 |
+| U09-D-ANIM | 2026-12-09 | U09 | Korekta krytyczna: DS-CAPE-V2 REJECT_ART/REWORK, DS-ANIMATION REJECT_ART, DS-SWORD REVISE, CHARACTER-ANIMATIONS GLOBAL_REVIEW, ANIMATION_PIPELINE REWORK; Quality Gate DS/Warrior/Mage | Game Director + właściciel | zatwierdzona | jakość animacji i peleryny niewystarczająca |
+| U09-D-DSV4-CAUSE | 2026-12-09 | U09 | Peleryna V4 jako osobna siatka + usunięcie tkaniny z ciała zamiast dalszego strojenia Cloth | Claude Code (wykonawczo, odwracalne) | IMPLEMENTED · ART REVIEW REQUIRED | Test A (bez peleryny) pokazał, że „przyklejona tkanina” pochodzi z ciała, nie z Cloth |
+| U09-D-DSV4-RUN | 2026-12-09 | U09 | Bieg DS: Pro Magic „Standing Run Forward” (5,74 m/s) zamiast „great sword run (2)” | Claude Code (wykonawczo, odwracalne) | IMPLEMENTED · ART REVIEW REQUIRED | zmierzone pochylenie tułowia 17,7° vs 30,1° (chód 14,8°) |
+| U09-D-RESET | 2026-12-09 | U09 | Reset produkcji postaci: DS-BODY-V4 i DS-CAPE-V4 REJECT_ART; nowy DS od podstaw w Character Factory V2; Animation Factory RETAIN, Unity Cloth RETAIN_TECH, miecz RETAIN_AND_POLISH, koncepcja DS RETAIN_DIRECTION | Właściciel i Game Director | APPROVED (właściciel) | fundamentalne wady geometrii po wielu godzinach napraw (narty pod butami, nogi, tył pancerza, dłonie bez palców, peleryna-koc) |
+| U09-D-DSN-REFS | 2026-12-09 | U09 | Spójne referencje sześciu widoków z JEDNEJ generacji FLUX na przewodniku pozy (manekin w pozie A, 3×2) z nośnikami tożsamości DS; 8 kroków Schnell zamiast 4 | Claude Code (wykonawczo, odwracalne) | IMPLEMENTED · ART REVIEW REQUIRED | lokalny FLUX nie ma ControlNet; osobne generacje widoków dają różne projekty; przy 4 krokach odszumianie działa skokowo (0,78 manekin / 0,82 utrata układu) |
+| U09-D-DSN-I | 2026-12-09 | U09 | Nowy DS v1 = kandydat I (TRELLIS.2 seed 7, arkusz W8 szersza poza A); rig z palcami, wagi geodezyjne; paleta B jako wariant | Claude Code (wykonawczo, odwracalne) | IMPLEMENTED · ART REVIEW REQUIRED | jedyny kandydat z PASS automatu i wizualnie bez szponów, nart i zrośniętych rąk |
+
+## Pytania do Game Directora
+### GDQ-U09-1 · Emblematy posadzek Mostu i Ossuarium
+| Wariant | Opis | Zalety | Wady |
+|---|---|---|---|
+| A | wierne godła z plansz GD3/GD4 (nowe referencje) | zgodność z planszą | +2 zadania GPU |
+| B | wspólny płatek DS | spójna marka | odchylenie od planszy |
+| C | osobne godło każdej lokacji z kitu | kontrola | czas modelowania |
+
+Rekomendacja: A
+Odłożenie: placeholder zostaje w scenach
+
+### GDQ-U09-2 · Historia Git z lokalnymi ścieżkami
+| Wariant | Opis | Zalety | Wady |
+|---|---|---|---|
+| A | zostawić historię | bez ryzyka | ścieżka profilu w historii |
+| B | git filter-repo + force-push | czysta historia | nieodwracalne, zmiana hashy |
+
+Rekomendacja: A do czasu decyzji właściciela
+Odłożenie: brak
+
+### GDQ-U09-3 · Priorytet po U09: polerowanie scen czy vertical slice
+| Wariant | Opis | Zalety | Wady |
+|---|---|---|---|
+| A | vertical slice z 2–3 lokacji | weryfikacja wizji gry | sceny mniej dopracowane |
+| B | dalsze polerowanie scen | jakość wizualna | brak rozgrywki |
+
+Rekomendacja: A
+Odłożenie: rosnące ryzyko R-01
+
