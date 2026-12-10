@@ -1,6 +1,6 @@
-# Galeria U09 (aktualna po CP019)
+# Galeria U09 (aktualna po CP020)
 
-Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP019](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP019).
+Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP020](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP020).
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -100,6 +100,12 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP019
 
 ![BEFORE · DS v1 w Play Mode: peleryna rozciągnięta w smugi, miecz bez IK](video_sheets/ds_rig_ds_rig_v1_playmode_combat.jpg)
 
+### DSM · reel przeglądu wybranych animacji
+
+`media/unity/ds_DSM_anim_review_reel.mp4`
+
+![DSM · reel przeglądu wybranych animacji](video_sheets/ds_DSM_anim_review_reel.jpg)
+
 ### DSM · boss intro in the Throne Room (EN dub)
 
 `media/unity/ds_DSM_throne_intro_EN.mp4`
@@ -111,6 +117,30 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP019
 `media/unity/ds_DSM_throne_intro_PL.mp4`
 
 ![DSM · intro bossa w Sali Tronowej (dubbing PL, muzyka OST-003)](video_sheets/ds_DSM_throne_intro_PL.jpg)
+
+### DSM · throne intro v4 (EN) · zastąpione przez v5
+
+`media/unity/ds_DSM_throne_intro_v4_EN.mp4`
+
+![DSM · throne intro v4 (EN) · zastąpione przez v5](video_sheets/ds_DSM_throne_intro_v4_EN.jpg)
+
+### DSM · intro v4 w Sali Tronowej (PL) · zastąpione przez v5
+
+`media/unity/ds_DSM_throne_intro_v4_PL.mp4`
+
+![DSM · intro v4 w Sali Tronowej (PL) · zastąpione przez v5](video_sheets/ds_DSM_throne_intro_v4_PL.jpg)
+
+### DSM · intro v5 w Sali Tronowej (EN)
+
+`media/unity/ds_DSM_throne_intro_v5_EN.mp4`
+
+![DSM · intro v5 w Sali Tronowej (EN)](video_sheets/ds_DSM_throne_intro_v5_EN.jpg)
+
+### DSM · intro v5 w Sali Tronowej (PL)
+
+`media/unity/ds_DSM_throne_intro_v5_PL.mp4`
+
+![DSM · intro v5 w Sali Tronowej (PL)](video_sheets/ds_DSM_throne_intro_v5_PL.jpg)
 
 ### DSM v3 · Play Mode: chód, bieg, ataki, cast, przywołanie, śmierć
 
@@ -356,7 +386,7 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP019
 
 ![NIGHT · Armory / Weapon Factory · 17 przedmiotów w Unity obok bazy człowieka](armor/armory_armory_v1_front.jpg)
 
-### characters (35)
+### characters (37)
 
 **bridge_bridge_party_close**
 
@@ -365,6 +395,14 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP019
 **bridge_v2_bridge_party_close**
 
 ![bridge_v2_bridge_party_close](characters/bridge_v2_bridge_party_close.jpg)
+
+**DSM · ujęcia 3/4 na tronie: siedząc i stojąc** — światło sceny, post-processing sceny
+
+![DSM · ujęcia 3/4 na tronie: siedząc i stojąc](characters/ds_DSM_beauty_seated_standing.jpg)
+
+**DSM peleryna · zbliżenia przód / 3/4 / bok / tył + całe ujęcia** — Play Mode, Cloth ustabilizowany, poza Boss_Idle
+
+![DSM peleryna · zbliżenia przód / 3/4 / bok / tył + całe ujęcia](characters/ds_DSM_cape_fit_closeups.jpg)
 
 **DSM · Sala Tronowa: tron → wstanie (miecz wbity) → mowa → aura lodu → przywołanie → postawa bojowa** — scena lokalna U09_ThroneOfEternalWinter_DSM; ART REVIEW REQUIRED
 
@@ -1306,7 +1344,27 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP019
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (5)
+### unity (10)
+
+**DSM peleryna BEFORE v4 / AFTER refit r3 (dopasowanie)** — ta sama kamera i klatka; refit lokalny w Blenderze ze źródła Meshy (bez generowania od nowa): kołnierz na barkach, peleryna pod naramiennikami, klamry z przodu, mapa swobody Cloth
+
+![DSM peleryna BEFORE v4 / AFTER refit r3 (dopasowanie)](unity/ds_DSM_cape_fit_AB.jpg)
+
+**DSM peleryna BEFORE v2 / AFTER v4 (kolor, tkanina)** — ta sama kamera i klipy; peleryna nadal NIE jest dopasowana do sylwetki: refit w toku
+
+![DSM peleryna BEFORE v2 / AFTER v4 (kolor, tkanina)](unity/ds_DSM_cape_v2_v4_AB.jpg)
+
+**DSM wstawanie 2,9–3,9 s BEFORE v3 / AFTER v4** — FootPlant planeStates; GD: wstawanie nadal do wymiany w quality gate
+
+![DSM wstawanie 2,9–3,9 s BEFORE v3 / AFTER v4](unity/ds_DSM_stand_v3_v4_AB.jpg)
+
+**DSM wstawanie BEFORE v4 / AFTER v5** — v4: kolana rozchodzą się, stopy suną; v5: kolana równoległe, stopy stoją, miecz wbity przy kolanach
+
+![DSM wstawanie BEFORE v4 / AFTER v5](unity/ds_DSM_stand_v4_v5_AB.jpg)
+
+**DSM intro BEFORE v2 / AFTER v4** — t=6,5 i 11 s: kamera celowo zmieniona (twarz/korona/broń wg GD); pozostałe ujęcia te same
+
+![DSM intro BEFORE v2 / AFTER v4](unity/ds_DSM_throne_v2_v4_AB.jpg)
 
 **DSN kandydat C · odrzucony (ręce zrośnięte z tułowiem)**
 

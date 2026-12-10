@@ -13,3 +13,4 @@ U09-VO,Głosy i dialogi PL/EN,PARTIAL,Kontynuacja głosów legend i ras PL/EN; o
 U09-REP,Standard raportowania Production Intelligence,IN PROGRESS,"integracja z export-review, wideo, wydajność; automatyczna kontrola spójności statusów (tools/consistency_check.py) działa w report_intel",
 U09-PERF,Wydajność scenariuszy,NOT STARTED,całość,postacie w scenach
 U09-QA,Testy i paczka,PARTIAL,Pełny tools/test-unity.ps1 na koniec sprintu; build standalone; wydajność 5/40 jednostek.,
+U09-DSM-GATE,KRYTYCZNA POPRAWKA GD: dopasowanie peleryny DSM + bramka jakości animacji,ART REVIEW REQUIRED,"ACCEPT_ART właściciela: peleryna, wybrane animacje, intro v5",U09-CHR-DS

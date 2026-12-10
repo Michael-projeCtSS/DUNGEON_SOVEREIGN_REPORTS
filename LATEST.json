@@ -1,14 +1,14 @@
 {
   "sprint": "U09",
-  "checkpoint": "CP019",
+  "checkpoint": "CP020",
   "stage": "INTERIM / IN PROGRESS",
-  "published_utc": "2026-12-10T09:00:43+00:00",
-  "package_generated_utc": "2026-12-10T08:57:35+00:00",
-  "production_commit": "ef4b8f3f0b31b51f651671b69152d71b667953f4",
-  "production_commit_subject": "U09: GitHub Reports publishing, archive-level consistency checks, report source fixes after GD review of CP19",
+  "published_utc": "2026-12-10T12:43:55+00:00",
+  "package_generated_utc": "2026-12-10T12:41:06+00:00",
+  "production_commit": "ee241f44b943971b60ae6ed1ec23cd3ae5e2f81d",
+  "production_commit_subject": "U09 checkpoint 20: DSM cape fit and animation quality gate (GD critical fix)",
   "game_repo": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN",
   "tests": {
-    "utc": "2026-12-10T08:30:14.4257323Z",
+    "utc": "2026-12-10T10:12:32.8263279Z",
     "steps": {
       "editor": {
         "status": "PASS",
@@ -39,8 +39,8 @@
     "package_warn": 1
   },
   "costs_pln": {
-    "hypothetical_api_value_sprint": 744.26,
-    "hypothetical_api_value_total": 1904.56,
+    "hypothetical_api_value_sprint": 845.06,
+    "hypothetical_api_value_total": 2005.36,
     "actual_extra_api_cost": 0.0,
     "note": "wartość hipotetyczna wg publicznego cennika API; faktyczny koszt: abonament, 0 PLN dodatkowo"
   },
@@ -50,11 +50,11 @@
   },
   "links": {
     "latest_md": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/LATEST.md",
-    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP019",
+    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP020",
     "gallery": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09/README.md",
-    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP019"
+    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP020"
   },
   "files_text": 58,
-  "gallery_images": 279,
-  "video_sheets": 31
+  "gallery_images": 286,
+  "video_sheets": 36
 }

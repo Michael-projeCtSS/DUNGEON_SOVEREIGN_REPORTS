@@ -351,5 +351,34 @@
   "limits": "Decyzja właściciela: DSN v1 = ARCHIVE (zastąpiony przez DSM).",
   "remaining": "",
   "deps": ""
+ },
+ {
+  "id": "U09-DSM-GATE",
+  "goal": "KRYTYCZNA POPRAWKA GD: dopasowanie peleryny DSM + bramka jakości animacji",
+  "scope": "refit peleryny (barki, szyja, plecy, klamry, przejście zbroja→tkanina, długość, fałdy); ocena każdego klipu DSM (artystycznie / technicznie / prezentacyjnie), wymiana odrzuconych; sekwencja tronu",
+  "priority": "P0",
+  "status": "ART REVIEW REQUIRED",
+  "work": "Peleryna: lokalny refit w Blenderze ze źródła Meshy (tools/blender/u09_dsm_cape_refit.py: mapowanie biegunowe wokół tułowia, powierzchnia wewnętrzna z obwiedni tułowia pod naramiennikami, kołnierz z klamrami z przodu, panele dolne odchylone do tyłu, reguła zwisu, 14k tri, mapa swobody w kolorze wierzchołków); Unity Cloth: tablica swobody wypiekana per unikalna pozycja (6798 cząstek, błąd kolejności 0,0000, 1068 przypiętych), kapsuły ramion dopasowane. Animacje: kontroler AC_U09_DSM (kopia; DS V4/DSN bez zmian), bramka g1→g4 z metrykami (chwyt, poślizg miecza, kolana/stopy, poślizg stóp, skok bioder), Meshy Animation Library (3 akcje, 9 kredytów) dla siadu/wstawania; WeaponGrip: PlantedOneHand, plantHandLock (dłoń niesie miecz przy wbijaniu i podnoszeniu), plantFollowKnees + osobne przesunięcia dla dwóch rąk i jednej ręki, Snap przy cięciu; BossIntroSequence: poprawiona nazwa stanu przemowy (Speech).",
+  "files": [
+   "tools/blender/u09_dsm_cape_refit.py",
+   "tools/blender/u09_anim_strip.py",
+   "tools/anim_gate_sheet.py",
+   "Scripts/Runtime/Characters/WeaponGrip.cs",
+   "Scripts/Runtime/Characters/CapeClothRig.cs",
+   "Scripts/Runtime/Characters/BossIntroSequence.cs",
+   "Animation/U09/AC_U09_DSM.controller",
+   "tools/unity/u09/U09AnimGate.cs",
+   "tools/unity/u09/U09DSMAnim.cs",
+   "tools/unity/u09/U09CapeRefit.cs",
+   "tools/unity/u09/U09DSMReel.cs",
+   "tools/unity/u09/U09DSMShots.cs"
+  ],
+  "commits": [],
+  "evidence": "reports/U09/review/meshy/ds/DSM_cape_fit_AB.jpg; reports/U09/review/meshy/ds/DSM_stand_v4_v5_AB.jpg; reports/U09/review/meshy/ds/DSM_anim_review_reel.mp4; reports/U09/review/meshy/ds/DSM_throne_intro_v5_PL.mp4",
+  "tests": "bramka g4: 25 segmentów / 2462 klatki — stany walki i ruchu: chwyt maks. 0,04–0,14 m, poślizg miecza 0; stany z wbitym mieczem: chwyt śr. ≤0,094 m (poślizg = obrót nadgarstka na głowicy, nie teleport); sonda tronu co 0,5 s: dłoń główna 0,04–0,10 m przez cały siad/wstanie/przemowę/podniesienie, stopy dryf <0,1 m",
+  "limits": "metryka knee_over_feet nie odróżnia stóp złączonych od kolan rozchodzących się (oceniono wzrokowo, plansza AB); skoki w harnessie na granicach segmentów (Boss_Idle po biegu, Boss_Block po HeavyStrike, SitDown po Death) — artefakt resetu pozycji; Speech: krótkie obniżenie bioder ~7 cm przy przejściu ze wstawania",
+  "remaining": "ACCEPT_ART właściciela: peleryna, wybrane animacje, intro v5",
+  "deps": "U09-CHR-DS",
+  "gd_decision": "oczekuje"
  }
 ]
