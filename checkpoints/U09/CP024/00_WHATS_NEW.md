@@ -1,0 +1,53 @@
+# Co nowego · CP024 · U09
+
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+
+Aktualizacja 2026-12-10T22:35:37+00:00; poprzedni checkpoint CP023. LATEST ONLY: stan bieżący, historia w repozytorium raportów.
+
+## Wykonano od poprzedniego checkpointu
+- HERO-TANK-B MOD – wzorzec modularnego bohatera: kompletne ciało (skóra, koszula, spodnie, buty) + 15 osobnych części pancerza na wspólnym szkielecie (napierśnik, 2 naramienniki, 2 rękawy kolczugi, 2 karwasze, 2 rękawice, fartuch z taszkami, nogawice, 2 nagolenniki, 2 trzewiki), broda jako osobna siatka
+- Komponent ModularOutfit: Equip / Unequip / Swap / SetSlot / SetLoadout w trakcie gry; zakryte regiony ciała ukrywane per część (maska erodowana), widoczne ciało jako jeden submesh
+- Kości Jaw, LeftEye, RightEye w awatarze Humanoid (przygotowanie mimiki i lip-sync); dolna twarz ważona na Jaw
+- Trzy stany w Unity tą samą kamerą i światłem: bez zbroi | częściowy | pełny z młotem i tarczą; wideo Play Mode: chód, bieg, atak, czar, trafienie, śmierć + zmiana części na żywo
+- Death Sovereign: 3,00 m anatomicznie (wizualnie 3,027 m); tron, IK dłoni, peleryna, intro sprawdzone po przeskalowaniu
+- Wysokości zmierzone z zapisanych prefabów (31 PASS, 15 PASS ESTIMATE, 7 ESTIMATE, 4 LOCKED); płeć 5 przywódczyń poprawiona
+- Uczciwy audyt bramki v3: 0/35 ponad tolerancję, ale surowy wzrost w strefie sztywnej w 18/35 (maks. +0,036), szersza metryka twarzy wyższa w 9/35
+
+## Naprawione błędy
+- Raport CP023: „0 regresji” bez zastrzeżenia tolerancji
+- heights_ssot_cp023.csv mierzony przed zastosowaniem skali
+- Płeć LDR-GOBLIN, LDR-HELF, LDR-TROLL, LDR-UNDEAD, LDR-WELF (były oznaczone jako mężczyźni)
+- W trakcie CP024: kolce po decymacji (spaw szwów UV przed decymacją), dziury w ciele przy ruchu barków (erozja maski, zasięg 6 cm), zła kolejność submeshy w Unity (dopasowanie po liczbie trójkątów), brak głowy w stanie pełnym
+
+## Tymczasowe (do wymiany)
+- Młot i tarcza osadzone statycznie w pozie T (dopasowanie ESTIMATE) – docelowo WeaponGrip
+- Hełm SM_HERO_TANK_HELM nie jest jeszcze dopasowany do nowej głowy ciała bazowego (prefab MOD bez hełmu)
+- Postać 116k trójkątów (ciało 60k) – brak LOD
+
+## Nowo wykryte problemy
+- Broda MOD: poszarpany brzeg (wycięta z siatki ciała) – wymaga właściwej siatki włosów
+- Szczelina między naramiennikiem a kołnierzem przy opuszczonym ramieniu; małe nacięcie maski pod pachą w stanie częściowym
+- Cienkie płetwy na końcach kołnierza napierśnika (cienka geometria źródła po decymacji)
+
+## Regresje i odrzucone próby
+NOT AVAILABLE
+
+## Wymaga decyzji właściciela
+- Ocena wzorca modularnego HERO-TANK-B (ART REVIEW REQUIRED) – czy kierunek podziału części i proporcje ciała bazowego są akceptowalne przed powieleniem na 9 klas
+- ACCEPT_ART należy wyłącznie do właściciela
+
+## Koszt ostatniego checkpointu
+98.17 PLN (hipotetyczna wartość tokenów, od CP023). CP024 ≈ 98,18 PLN hipotetycznej wartości tokenów (2320,27 − 2222,09); faktyczny dodatkowy koszt API 0 PLN; Meshy: 45 kredytów (ciało bazowe HERO-TANK-B-BASE: obraz 9, model 30, sprawdzenie rigu 1, rig 5), saldo 542
+
+## Następne zadania
+- Dopasowanie hełmu i brody do MOD, poprawa szczeliny naramiennik–kołnierz, LOD
+- 13 odrzuconych głów w Blenderze (szczęki, brody, krasnolud), lip-sync na Jaw
+- Biblioteki animacji per archetyp/broń; chwyt broni przez WeaponGrip
+- Pipeline modularny dla kolejnych bohaterów i przywódców
+
+## Nowe modele, grafiki i nagrania (5)
+- [CP024 · HERO-TANK-B MOD w Play Mode: pełny | częściowy | bez zbroi](media/videos/modular_CP024_MODULAR_TANK_B_states.mp4) — videos
+- [HERO-TANK-B MOD · trzy stany (przód, 3/4, tył), ta sama kamera i światło](media/comparisons/modular_CP024_MODULAR_TANK_B_three_states.webp) — comparisons
+- [HERO-TANK-B MOD · zbliżenia w animacji Idle](media/comparisons/modular_CP024_MODULAR_TANK_B_closeups.webp) — comparisons
+- [Segmentacja pancerza w Blenderze (15 części)](media/comparisons/modular_CP024_MODULAR_TANK_B_segmentation.webp) — comparisons
+- [Death Sovereign 3,00 m na tronie BEFORE/AFTER](media/comparisons/ds3m_DS_3m_throne_BEFORE_AFTER.webp) — comparisons

@@ -1,77 +1,87 @@
-# Dungeon Sovereign · U09 · CP023 · INTERIM / IN PROGRESS · LATEST
+# Dungeon Sovereign · U09 · CP024 · INTERIM / IN PROGRESS · LATEST
 
 _Stan bieżący (LATEST ONLY): najpierw „Co nowego”, potem aktualny stan. Historia: [checkpoints/U09](checkpoints/U09) i Releases._
 
-- **Opublikowano:** 2026-12-10T19:32:52+00:00
-- **Commit produkcyjny:** `f465b4f91828bc2a028bec52c10e139b959653cc` — U09 checkpoint 23: GD review CP022 (rig gate v3 rollback, TANK-B helmet, head joints, height SSOT, head posture profiles, LATEST ONLY reports)
-- **Testy Unity:** 2026-12-10T19:11:00.7140840Z — editor PASS, csharp-compile PASS, tests-editmode PASS, tests-playmode PASS, console PASS
+- **Opublikowano:** 2026-12-10T22:42:04+00:00
+- **Commit produkcyjny:** `7f8d25b5a29830bb679c95d16f06830c4570009c` — U09 checkpoint 24: GD review CP023 (modular HERO-TANK-B pattern, ModularOutfit, DS 3 m, heights re-measured, leader sexes, honest gate v3 audit)
+- **Testy Unity:** 2026-12-10T22:26:35.7452315Z — editor PASS, csharp-compile PASS, tests-editmode PASS, tests-playmode PASS, console PASS
 - **Spójność:** intel 0 ERROR / 0 WARN; archiwa 0 ERROR / 0 WARN
-- **Koszty (PLN):** U09 1061.81 (hipotetyczna wartość tokenów), projekt 2222.09; faktyczny dodatkowy koszt API 0
+- **Koszty (PLN):** U09 1159.98 (hipotetyczna wartość tokenów), projekt 2320.27; faktyczny dodatkowy koszt API 0
 - **Meshy:** saldo 587 kredytów
-- **Checkpoint:** [checkpoints/U09/CP023](checkpoints/U09/CP023) · **Galeria:** [galleries/U09](galleries/U09/README.md) · **Release:** https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP023
+- **Checkpoint:** [checkpoints/U09/CP024](checkpoints/U09/CP024) · **Galeria:** [galleries/U09](galleries/U09/README.md) · **Release:** https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP024
 
 ---
-# Co nowego · CP023 · U09
+# Co nowego · CP024 · U09
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
-Aktualizacja 2026-12-10T19:27:44+00:00; poprzedni checkpoint CP022. LATEST ONLY: stan bieżący, historia w repozytorium raportów.
+Aktualizacja 2026-12-10T22:35:37+00:00; poprzedni checkpoint CP023. LATEST ONLY: stan bieżący, historia w repozytorium raportów.
 
 
 
 ## Wykonano od poprzedniego checkpointu
 
-- Weryfikacja rig_repair.json: wadliwa naprawa głowy CP022 wycofana, poprawny RigidRegionRepair i bramka v3 (0/35 modeli z gorszą twarzą lub koroną; 19 napraw głowy, 10 napraw płyt)
+- HERO-TANK-B MOD – wzorzec modularnego bohatera: kompletne ciało (skóra, koszula, spodnie, buty) + 15 osobnych części pancerza na wspólnym szkielecie (napierśnik, 2 naramienniki, 2 rękawy kolczugi, 2 karwasze, 2 rękawice, fartuch z taszkami, nogawice, 2 nagolenniki, 2 trzewiki), broda jako osobna siatka
 
-- HERO-TANK-B: hełm bez przebić przy obrocie, pochyleniu −35° i uniesieniu +30° (36/47/30/36 → 0)
+- Komponent ModularOutfit: Equip / Unequip / Swap / SetSlot / SetLoadout w trakcie gry; zakryte regiony ciała ukrywane per część (maska erodowana), widoczne ciało jako jeden submesh
 
-- Stawy głowy LDR-DWARF, CRE-GARGOYLE, CRE-ICE-CONSTRUCT przeniesione w Blenderze; dwugłowy ogr z MultiHeadRig
+- Kości Jaw, LeftEye, RightEye w awatarze Humanoid (przygotowanie mimiki i lip-sync); dolna twarz ważona na Jaw
 
-- Jedno źródło prawdy wysokości (tabela GD, race_heights.json) w Unity, builderach, generatorze Blender i raportach; prefaby ±2 %
+- Trzy stany w Unity tą samą kamerą i światłem: bez zbroi | częściowy | pełny z młotem i tarczą; wideo Play Mode: chód, bieg, atak, czar, trafienie, śmierć + zmiana części na żywo
 
-- HeadPostureProfile ×5 na 36 prefabach: głowa wolna w Attack/Cast/Hit/Death, API Hold/Release dla dialogu
+- Death Sovereign: 3,00 m anatomicznie (wizualnie 3,027 m); tron, IK dłoni, peleryna, intro sprawdzone po przeskalowaniu
 
-- Mr. Mak LATEST ONLY: Co nowego, jeden aktualny raport, galerie bez duplikatów
+- Wysokości zmierzone z zapisanych prefabów (31 PASS, 15 PASS ESTIMATE, 7 ESTIMATE, 4 LOCKED); płeć 5 przywódczyń poprawiona
+
+- Uczciwy audyt bramki v3: 0/35 ponad tolerancję, ale surowy wzrost w strefie sztywnej w 18/35 (maks. +0,036), szersza metryka twarzy wyższa w 9/35
 
 
 
 ## Naprawione błędy
 
-- Regresja twarzy z CP022 (31/35)
+- Raport CP023: „0 regresji” bez zastrzeżenia tolerancji
 
-- Martwy link ART-005
+- heights_ssot_cp023.csv mierzony przed zastosowaniem skali
 
-- Różnica 0,02 PLN (suma z zaokrąglonych wierszy 2130,22 vs total 2130,20 – teraz suma brana z total)
+- Płeć LDR-GOBLIN, LDR-HELF, LDR-TROLL, LDR-UNDEAD, LDR-WELF (były oznaczone jako mężczyźni)
 
-- Dwie niespójne tabele wysokości
+- W trakcie CP024: kolce po decymacji (spaw szwów UV przed decymacją), dziury w ciele przy ruchu barków (erozja maski, zasięg 6 cm), zła kolejność submeshy w Unity (dopasowanie po liczbie trójkątów), brak głowy w stanie pełnym
+
+
+
+## Tymczasowe (do wymiany)
+
+- Młot i tarcza osadzone statycznie w pozie T (dopasowanie ESTIMATE) – docelowo WeaponGrip
+
+- Hełm SM_HERO_TANK_HELM nie jest jeszcze dopasowany do nowej głowy ciała bazowego (prefab MOD bez hełmu)
+
+- Postać 116k trójkątów (ciało 60k) – brak LOD
 
 
 
 ## Nowo wykryte problemy
 
-- TANK-B: rąbek naramiennika i fałdy napierśnika podążają za głową w skrajnych pozach (zrośnięta geometria → osobne siatki)
+- Broda MOD: poszarpany brzeg (wycięta z siatki ciała) – wymaga właściwej siatki włosów
 
-- Krasnolud: twarz nadal pęka na nosie (broda zrośnięta), naprawa głowy odrzucona przez bramkę
+- Szczelina między naramiennikiem a kołnierzem przy opuszczonym ramieniu; małe nacięcie maski pod pachą w stanie częściowym
 
-- 13 głów odrzuconych przez bramkę v3 zostaje na wagach źródłowych
+- Cienkie płetwy na końcach kołnierza napierśnika (cienka geometria źródła po decymacji)
 
 
 
 ## Regresje i odrzucone próby
 
-- CP022: naprawa głowy pogorszyła twarz w 31/35 modeli – wycofana (pokazana w kolumnie CP022 plansz bramki v3)
+NOT AVAILABLE
 
 
 
 ## Wymaga decyzji właściciela
 
-- DS 3 m: wzrost anatomiczny czy wizualny
-
-- Ocena hełmu HERO-TANK-B i wyników bramki v3 (ART REVIEW REQUIRED)
+- Ocena wzorca modularnego HERO-TANK-B (ART REVIEW REQUIRED) – czy kierunek podziału części i proporcje ciała bazowego są akceptowalne przed powieleniem na 9 klas
 
 - ACCEPT_ART należy wyłącznie do właściciela
 
@@ -79,39 +89,33 @@ Aktualizacja 2026-12-10T19:27:44+00:00; poprzedni checkpoint CP022. LATEST ONLY:
 
 ## Koszt ostatniego checkpointu
 
-91.89 PLN (hipotetyczna wartość tokenów, od CP022). CP023 ≈ 91,89 PLN hipotetycznej wartości tokenów (2222,09 − 2130,20); faktyczny dodatkowy koszt API 0 PLN; Meshy: 0 kredytów (saldo 587)
+98.17 PLN (hipotetyczna wartość tokenów, od CP023). CP024 ≈ 98,18 PLN hipotetycznej wartości tokenów (2320,27 − 2222,09); faktyczny dodatkowy koszt API 0 PLN; Meshy: 45 kredytów (ciało bazowe HERO-TANK-B-BASE: obraz 9, model 30, sprawdzenie rigu 1, rig 5), saldo 542
 
 
 
 ## Następne zadania
 
-- P0-4: osobne siatki naramienników/napierśnika TANK-B, brody, koron
+- Dopasowanie hełmu i brody do MOD, poprawa szczeliny naramiennik–kołnierz, LOD
 
-- Wagi żuchwy w Blenderze dla 13 odrzuconych głów
+- 13 odrzuconych głów w Blenderze (szczęki, brody, krasnolud), lip-sync na Jaw
 
-- Kontrolery animacji per archetyp
+- Biblioteki animacji per archetyp/broń; chwyt broni przez WeaponGrip
 
-- Audyt baz ras (obie płcie)
+- Pipeline modularny dla kolejnych bohaterów i przywódców
 
 
 
-## Nowe modele, grafiki i nagrania (8)
+## Nowe modele, grafiki i nagrania (5)
 
-- [CP023 · Play Mode BEFORE (góra) / AFTER (dół): hełm TANK-B, głowy, profile postawy](checkpoints/U09/CP023/media/videos/rigrepair_CP023_BEFORE_AFTER_helmet_heads_posture.mp4) — videos
+- [CP024 · HERO-TANK-B MOD w Play Mode: pełny | częściowy | bez zbroi](checkpoints/U09/CP024/media/videos/modular_CP024_MODULAR_TANK_B_states.mp4) — videos
 
-- [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (1/3)](checkpoints/U09/CP023/media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_1of3.webp) — comparisons
+- [HERO-TANK-B MOD · trzy stany (przód, 3/4, tył), ta sama kamera i światło](checkpoints/U09/CP024/media/comparisons/modular_CP024_MODULAR_TANK_B_three_states.webp) — comparisons
 
-- [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (2/3)](checkpoints/U09/CP023/media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_2of3.webp) — comparisons
+- [HERO-TANK-B MOD · zbliżenia w animacji Idle](checkpoints/U09/CP024/media/comparisons/modular_CP024_MODULAR_TANK_B_closeups.webp) — comparisons
 
-- [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (3/3)](checkpoints/U09/CP023/media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_3of3.webp) — comparisons
+- [Segmentacja pancerza w Blenderze (15 części)](checkpoints/U09/CP024/media/comparisons/modular_CP024_MODULAR_TANK_B_segmentation.webp) — comparisons
 
-- [Stawy głowy BEFORE/AFTER: LDR-DWARF, CRE-ICE-CONSTRUCT, CRE-GARGOYLE, LDR-OGRE (dwie głowy)](checkpoints/U09/CP023/media/comparisons/rigrepair_CP023_HEAD_JOINTS_BEFORE_AFTER.webp) — comparisons
-
-- [HERO-TANK-B hełm przy ruchu głowy BEFORE/AFTER (obrót, −35°, +30°)](checkpoints/U09/CP023/media/comparisons/equipment_EQ_HERO-TANK-B_helmet_headmotion_BEFORE_AFTER.webp) — comparisons
-
-- [Skala ras BEFORE/AFTER · kanoniczna tabela GD (race_heights.json)](checkpoints/U09/CP023/media/comparisons/scale_SCALE_races_CP023_BEFORE_AFTER.webp) — comparisons
-
-- [Bohaterowie, przywódcy, stwory · skala BEFORE/AFTER (CP023)](checkpoints/U09/CP023/media/comparisons/scale_SCALE_units_CP023_BEFORE_AFTER.webp) — comparisons
+- [Death Sovereign 3,00 m na tronie BEFORE/AFTER](checkpoints/U09/CP024/media/comparisons/ds3m_DS_3m_throne_BEFORE_AFTER.webp) — comparisons
 
 ---
 
@@ -119,7 +123,7 @@ Aktualizacja 2026-12-10T19:27:44+00:00; poprzedni checkpoint CP022. LATEST ONLY:
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -140,7 +144,7 @@ W toku (INTERIM, po checkpoint 23). Gotowe: kit NK_* (33 moduły), 9 monumentów
 
 | csharp-compile | PASS | recompile_status completed, failed=false |
 
-| tests-editmode | PASS | 125 passed, 0 failed |
+| tests-editmode | PASS | 128 passed, 0 failed |
 
 | tests-playmode | PASS | summary: {"total":7,"passed":7,"failed":0,"skipped":0,"inconclusive":0} |
 
@@ -198,13 +202,13 @@ W toku (INTERIM, po checkpoint 23). Gotowe: kit NK_* (33 moduły), 9 monumentów
 
 | U09-HEIGHT-SSOT | GD REVIEW CP022: jedno źródło prawdy wysokości ras (M/K), anatomiczna i wizualna | COMPLETE (technicznie) |
 
+| U09-MOD-TANKB | GD REVIEW CP023 P0: rzeczywista separacja wyposażenia – HERO-TANK-B jako wzorzec modularnego bohatera | ART REVIEW REQUIRED |
+
 
 
 ## Decyzje wymagające akceptacji właściciela
 
-- DS 3 m: wzrost anatomiczny czy wizualny
-
-- Ocena hełmu HERO-TANK-B i wyników bramki v3 (ART REVIEW REQUIRED)
+- Ocena wzorca modularnego HERO-TANK-B (ART REVIEW REQUIRED) – czy kierunek podziału części i proporcje ciała bazowego są akceptowalne przed powieleniem na 9 klas
 
 - ACCEPT_ART należy wyłącznie do właściciela
 
@@ -256,7 +260,7 @@ Częściowo zgodny. Sprint buduje monumentalną skalę i tożsamość wizualną 
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -276,7 +280,7 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 | U09-KIT | Wspólny kit nekropolii | P0 | ACCEPT_TECH | 33 moduły, 12 materiałów URP, lód v2, sople, kosz-korona, ekran tronu | prefaby Prefabs/Environment/NecroKit | build kitu bez błędów | ostrzeżenie: Vault8x8R samoprzecinający się wielokąt; ACCEPT_TECH = ocena wykonawcy, nie właściciela | NOT AVAILABLE | NOT AVAILABLE |
 
-| U09-CHR-DS | Rig i animacje Death Sovereign | P1 | ART REVIEW REQUIRED | DSM (Meshy, ACCEPT_ART_SOURCE): ciało 150k z rigiem mixamo z palcami, materiał v2 (ciemna królewska stal, granat, srebrny ornament, lodowa emisja), peleryna HP zdecymowana do 14k (UV i haft 4K zachowane) na Unity Cloth z kolizją ciała i podłogi, miecz Meshy 24k + LOD1 na WeaponGrip (chwyt z klipów źródłowych), 24 stany kontrolera AC_U09_DS_V2. Biblioteka animacji zainstalowana (Animation Factory). Death: GroundContact (CPU-skinning próbki ciała) kładzie ciało na podłodze (min y −0,04 m zamiast −0,30 m), peleryna ląduje na kolizji podłogi. Sala Tronowa (lokalna scena U09_ThroneOfEternalWinter_DSM): DSM siedzi na tronie (uniesienie bioder + IK stóp FootPlant), wstaje autorskim klipem przy wbitym mieczu (WeaponGrip.plantWorldLock), podnosi miecz, 3 kwestie PL/EN, muzyka OST-003 z duckingiem, aura lodu (proceduralne VFX), przywołanie 4 nieumarłych (SummonGroup), postawa bojowa. | reports/U09/review/meshy/ds/DSM_throne_intro_PL.mp4; reports/U09/review/meshy/ds/DSM_v3_armed_playmode.mp4 | DSM: avatar valid, 52 kości, 30 palców; Play Mode: sonda Death (ciało min y −0,04 m, kolizja peleryny 1 sfera + 7 kapsuł), sonda tronu co 0,35 s (stopy w siadzie 12,15 m = cel, biodra po wstaniu 13,45 m = Idle, 4/4 przywołane); filmy v3 (1008 kl.) i intro 36 s ×2 języki | Autorski klip wstawania: na początku kolana unoszą się (stopy na krawędzi siedziska ~0,5 s); korzeń przesuwa się 0,31 m z tronu na stopień w trakcie wstawania; w szerokich ujęciach jasne światło sceny rozjaśnia zbroję; scena z DSM lokalna (asset Meshy poza publicznym repo). | odbiór artystyczny właściciela (ACCEPT_ART) DSM i intro; ewentualne przyciemnienie bazy peleryny po ocenie w świetle tronu | NOT AVAILABLE |
+| U09-CHR-DS | Rig i animacje Death Sovereign | P1 | ART REVIEW REQUIRED | DSM (Meshy, ACCEPT_ART_SOURCE): ciało 150k z rigiem mixamo z palcami, materiał v2 (ciemna królewska stal, granat, srebrny ornament, lodowa emisja), peleryna HP zdecymowana do 14k (UV i haft 4K zachowane) na Unity Cloth z kolizją ciała i podłogi, miecz Meshy 24k + LOD1 na WeaponGrip (chwyt z klipów źródłowych), 24 stany kontrolera AC_U09_DS_V2. Biblioteka animacji zainstalowana (Animation Factory). Death: GroundContact (CPU-skinning próbki ciała) kładzie ciało na podłodze (min y −0,04 m zamiast −0,30 m), peleryna ląduje na kolizji podłogi. Sala Tronowa (lokalna scena U09_ThroneOfEternalWinter_DSM): DSM siedzi na tronie (uniesienie bioder + IK stóp FootPlant), wstaje autorskim klipem przy wbitym mieczu (WeaponGrip.plantWorldLock), podnosi miecz, 3 kwestie PL/EN, muzyka OST-003 z duckingiem, aura lodu (proceduralne VFX), przywołanie 4 nieumarłych (SummonGroup), postawa bojowa. · CP024: skala 3,00 m anatomicznie; tron (stopy na stopniu), IK dłoń–ostrze, peleryna, intro sprawdzone; NavMesh nie dotyczy (boss statyczny) | reports/U09/review/meshy/ds/DSM_throne_intro_PL.mp4; reports/U09/review/meshy/ds/DSM_v3_armed_playmode.mp4 | DSM: avatar valid, 52 kości, 30 palców; Play Mode: sonda Death (ciało min y −0,04 m, kolizja peleryny 1 sfera + 7 kapsuł), sonda tronu co 0,35 s (stopy w siadzie 12,15 m = cel, biodra po wstaniu 13,45 m = Idle, 4/4 przywołane); filmy v3 (1008 kl.) i intro 36 s ×2 języki | Autorski klip wstawania: na początku kolana unoszą się (stopy na krawędzi siedziska ~0,5 s); korzeń przesuwa się 0,31 m z tronu na stopień w trakcie wstawania; w szerokich ujęciach jasne światło sceny rozjaśnia zbroję; scena z DSM lokalna (asset Meshy poza publicznym repo). | odbiór artystyczny właściciela (ACCEPT_ART) DSM i intro; ewentualne przyciemnienie bazy peleryny po ocenie w świetle tronu | NOT AVAILABLE |
 
 | U09-CHR-HM | HumanMale prawa noga | P1 | ACCEPT_TECH_PENDING_REVIEW | Diagnoza wideo Play Mode (FrameRecorder, Time.captureFramerate=30, Animator na własnym update gry): Idle→Walk→Run→Walk→Idle, kamera bok→przód→3/4→tył. Regresja: test PlayMode U09CharacterRegressionPlayTests.HumanMale_IdleWalkRun_LegsStayCorrect (PF_U03F_HumanMale i PF_U08_HeroTank_v1_Rig; kolano zgina się do przodu, kąt kolana, stopy nad podłogą, naprzemienne kroki) — PASS. | reports/U09/unity/hm_play/hm_tank_playmode_locomotion.mp4, hm_contact_side_front.png | Play Mode 360 klatek; obie nogi naprzemiennie, kolana zginają się do przodu w chodzie i biegu; brak defektu prawej nogi | Defekt z U08 był artefaktem próbkowania w edytorze (SampleAnimation), nie rigu; poprawka rigu niepotrzebna. Ocena wizualna przez agenta — potwierdzenie właściciela w odbiorze. | potwierdzenie właściciela | NOT AVAILABLE |
 
@@ -304,7 +308,7 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 | U09-EQ-STD | GLOBAL CHARACTER EQUIPMENT STANDARD: niezależna geometria wyposażenia (hełmy, klasy RIGID/SKINNED/CLOTH, EQ-GATE) | P0 | ART REVIEW REQUIRED | docs/CHARACTER_GEOMETRY_STANDARD.md sekcja EQ; HeadgearMount, VisorHinge, EquipmentRigidity, HeadTurnProbe; audyt 35 rigów (u09_equipment_audit.py: rozciąganie krawędzi korony/głowy/barków przy obrocie głowy i ruchu ręki) + klasyfikacja (u09_equipment_classify.py); HERO-TANK: próba Blendera (FAIL: brak czaszki pod skorupą) → Meshy: ciało bez hełmu (v1 multi-image FAIL: skorupa z tyłu czaszki; v2 meshy-7.1 z przodu OK) + hełm jako izolowany rekwizyt, dopasowany testem przecięć trójkątów (u09_helmet_fit.py: 0 przecięć), RIGID na Head socket | reports/U09/review/equipment/EQ_audit_head_board.jpg, reports/U09/review/equipment/EQ_HERO-TANK_BEFORE_AFTER_rest.jpg, reports/U09/review/equipment/EQ_HERO-TANK_BEFORE_AFTER_headturn.jpg, reports/U09/review/equipment/EQ_HERO-TANK_gate.mp4, reports/U09/data/equipment_audit.csv | U09HeadgearTests 4/4 PASS (equip/unequip/swap, sztywność względem kości Head, odrzucenie hełmu skinned/cloth, zawias przyłbicy); EditMode 99/99; audyt Blender 35/35 modeli | mimika NOT AVAILABLE (Meshy bez blendshape i kości szczęki); przyłbica przetestowana jednostkowo, HERO-TANK nie ma przyłbicy; naramienniki HERO-TANK-B nadal wtopione (P2); emblemat i detale pancerza nowego ciała różnią się od oryginału | P2: wagi nakryć głowy postaci niezdejmowalnych (15 modeli), naramienniki RIGID (17 modeli); P3: kaptury, czaszki; kolejne hełmy bohaterów według nowego pipeline | Meshy (kredyty z planu: 2x image-to-image przód/tył + 1 hełm, 1 multi-image + 1 image-to-3d ciała, 1 hełm, 2 rigi) |
 
-| U09-RIG-REPAIR | GD REVIEW CP021: automatyczna naprawa sztywnych stref (hełmy, korony, czaszka, naramienniki) bez masowej regeneracji 35 modeli | P0 | ART REVIEW REQUIRED | RigidRegionRepair (Editor) + RigStrain; U09RIG wsadowo na 35 prefabach Meshy, wynik zapisany jako SK_<prefab>_EQR.asset obok FBX (źródłowe FBX nietknięte, idempotentne); wizualne QA: naprawa głowy odrzucona dla HERO_TANK (strzępi zrośniętą brodę) i LDR_DWARF (pęknięcie przez twarz, staw głowy na wysokości szyi) – oba zachowują naprawę barków / CP023: naprawa głowy CP022 WYCOFANA (twarz gorsza w 31/35). Przyczyny: przypinanie tylko korony w wygładzaniu, żuchwa ważona na obojczyki/Spine1, za mały promień. Poprawiony RigidRegionRepair + bramka v3: 0/35 z gorszą twarzą lub koroną; głowa 19 zastosowanych / 13 odrzuconych / 2 niepotrzebne / 1 pominięta; płyty 10. | reports/U09/data/pose/rig_repair_v3.json, reports/U09/review/rigrepair/CP023_RIG_GATE_V3_headturn_1of3.jpg, reports/U09/review/rigrepair/CP023_RIG_GATE_V3_headturn_2of3.jpg, reports/U09/review/rigrepair/CP023_RIG_GATE_V3_headturn_3of3.jpg, reports/U09/review/rigrepair/CP023_BEFORE_AFTER_helmet_heads_posture.mp4 | korona p95 mediana 0,102 → 0,000 (modele z koroną <1 %: 2 → 28/35); głowa p95 0,302 → 0,224; płyty barków (18 modeli) p95 0,236 → 0,090; strefa barków p95 0,207 → 0,223 (odkształcenie przeniesione na krawędź płyty) | to nadal naprawa wagami (TYMCZASOWA wg standardu) – docelowo niezależne siatki hełmów/koron/naramienników; staw głowy na wysokości szyi w LDR_DWARF, CRE_GARGOYLE, CRE_ICE_CONSTRUCT wymaga re-rigu w Blenderze; broda HERO_TANK jako osobna siatka | 13 głów odrzuconych przez bramkę → wagi w Blenderze; docelowo niezależne siatki (broda, korony, naramienniki) | brak kredytów Meshy (0 zadań) |
+| U09-RIG-REPAIR | GD REVIEW CP021: automatyczna naprawa sztywnych stref (hełmy, korony, czaszka, naramienniki) bez masowej regeneracji 35 modeli | P0 | ART REVIEW REQUIRED | RigidRegionRepair (Editor) + RigStrain; U09RIG wsadowo na 35 prefabach Meshy, wynik zapisany jako SK_<prefab>_EQR.asset obok FBX (źródłowe FBX nietknięte, idempotentne); wizualne QA: naprawa głowy odrzucona dla HERO_TANK (strzępi zrośniętą brodę) i LDR_DWARF (pęknięcie przez twarz, staw głowy na wysokości szyi) – oba zachowują naprawę barków / CP023: naprawa głowy CP022 WYCOFANA (twarz gorsza w 31/35). Przyczyny: przypinanie tylko korony w wygładzaniu, żuchwa ważona na obojczyki/Spine1, za mały promień. Poprawiony RigidRegionRepair + bramka v3: 0/35 z gorszą twarzą lub koroną; głowa 19 zastosowanych / 13 odrzuconych / 2 niepotrzebne / 1 pominięta; płyty 10. | reports/U09/data/pose/rig_repair_v3.json, reports/U09/review/rigrepair/CP023_RIG_GATE_V3_headturn_1of3.jpg, reports/U09/review/rigrepair/CP023_RIG_GATE_V3_headturn_2of3.jpg, reports/U09/review/rigrepair/CP023_RIG_GATE_V3_headturn_3of3.jpg, reports/U09/review/rigrepair/CP023_BEFORE_AFTER_helmet_heads_posture.mp4 | korona p95 mediana 0,102 → 0,000 (modele z koroną <1 %: 2 → 28/35); głowa p95 0,302 → 0,224; płyty barków (18 modeli) p95 0,236 → 0,090; strefa barków p95 0,207 → 0,223 (odkształcenie przeniesione na krawędź płyty) | to nadal naprawa wagami (TYMCZASOWA wg standardu) – docelowo niezależne siatki hełmów/koron/naramienników; staw głowy na wysokości szyi w LDR_DWARF, CRE_GARGOYLE, CRE_ICE_CONSTRUCT wymaga re-rigu w Blenderze; broda HERO_TANK jako osobna siatka · CP024 audyt (rig_repair_v3_audit): 0/35 ponad tolerancję, ale surowy wzrost w strefie sztywnej w 18/35 (maks. +0,036), metryka face CP022 wyższa w 9/35, szyja przejęła zgięcie w 15/35; „0 regresji” CP023 bez zastrzeżenia tolerancji było błędne | 13 głów odrzuconych przez bramkę → wagi w Blenderze; docelowo niezależne siatki (broda, korony, naramienniki) | brak kredytów Meshy (0 zadań) |
 
 | U09-HEAD-POSE | GD REVIEW CP021: nienaturalne pochylenie głowy – kontroler, retargeting, pozy spoczynkowe | P0 | IMPLEMENTED · ART REVIEW REQUIRED | przyczyna: AC_DS_Humanoid_Test odtwarzał klipy SK_OrcMale (przygarbiony ork) na wszystkich ludzkich postaciach (spojrzenie w dół śr. 38–47°); pozy bind poprawne (tułów −6…+3°). Nowy AC_U09_Hero_Shared (klipy Quaternius UAL CC0 z wypalonym rootem – oryginały mają obrót ciała ~180°) + HeadPosture (LateUpdate, zakres −20…+12°, 40 % korekty na szyję). Przypisany do 35 prefabów Meshy; HeadPosture także w DSM / CP023: HeadPostureProfile (Humanoid/SmallFolk/Brute/Creature/Boss) na 36 prefabach; korekta wygasa w Attack/Cast/Hit/Death i tagu HeadFree; Hold/Release dla dialogu | reports/U09/review/rigrepair/CP023_BEFORE_AFTER_helmet_heads_posture.mp4, reports/U09/data/pose/pose_audit_before.json, reports/U09/data/pose/pose_audit_posture.json | U09HeadPostureTests 4/4 PASS; spojrzenie Idle 38,3° → 11,8° (max 12,0), Attack 47,2° → 9,9°; korpus Attack +27° (wypad klipu) | DSM (Mixamo) zachowuje własny kontroler; jego spojrzenie w idle ~25° to postawa bojowa – do decyzji; AC_Library używa Swim_Idle_Loop jako idle (do poprawy) | kontrolery per archetyp (AnimatorOverrideController) | NOT AVAILABLE |
 
@@ -316,9 +320,11 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 | U09-HEAD-JOINTS | GD REVIEW CP022 P0-3: stawy głowy krasnoluda, gargulca, lodowego konstruktu; rig dwugłowego ogra | P0 | ART REVIEW REQUIRED | Blender u09_rig_head_fix.py (move/twin), ponowny import U09LDR (awatary poprawne); MultiHeadRig (runtime) dla ogra: HeadL_twin/HeadR_twin, 25 % ruchu na głowie głównej, rozsynchronizowanie | reports/U09/review/rigrepair/CP023_HEAD_JOINTS_BEFORE_AFTER.jpg, reports/U09/data/pose/rig_repair_v2_jointfix.json | U09MultiHeadRigTests 1/1 PASS; awatary DWARF/OGRE/ICE valid | twarz krasnoluda: broda zrośnięta, naprawa głowy odrzucona przez bramkę | broda krasnoluda jako osobna siatka | NOT AVAILABLE |
 
-| U09-HEIGHT-SSOT | GD REVIEW CP022: jedno źródło prawdy wysokości ras (M/K), anatomiczna i wizualna | P0 | COMPLETE (technicznie) | race_heights.json + RaceHeightTable + RaceHeightSync.For (buildery); u03_produce.race_height; dane ras zsynchronizowane (bez Race_Dwarf – praca innego agenta); prefaby przeskalowane U09HGT2 | reports/U09/data/pose/heights_ssot_cp023.csv, reports/U09/review/scale/SCALE_races_CP023_BEFORE_AFTER.jpg | U09RaceHeightTests PASS (13 ras × M/K) | ESTIMATE dla postaci w hełmach bez referencji | DS: decyzja GD | NOT AVAILABLE |
+| U09-HEIGHT-SSOT | GD REVIEW CP022: jedno źródło prawdy wysokości ras (M/K), anatomiczna i wizualna | P0 | COMPLETE (technicznie) | race_heights.json + RaceHeightTable + RaceHeightSync.For (buildery); u03_produce.race_height; dane ras zsynchronizowane (bez Race_Dwarf – praca innego agenta); prefaby przeskalowane U09HGT2 · CP024: pomiar zapisanych prefabów po zastosowaniu skali (heights_ssot_cp024: 31 PASS, 15 PASS ESTIMATE, 7 ESTIMATE, 4 LOCKED); płeć 5 przywódczyń; DS 3,00 m anatomicznie (estimate_race human), wizualnie 3,027 m | reports/U09/data/pose/heights_ssot_cp024.csv | U09RaceHeightTests PASS (13 ras × M/K) | ESTIMATE dla postaci w hełmach bez referencji | DS: decyzja GD | NOT AVAILABLE |
 
 | U09-REP-LATEST | MR. MAK: LATEST ONLY – jeden aktualny raport, Co nowego na górze, bez duplikatów i starych danych | P0 | COMPLETE | intel/latest.json, pola cp/status w media.json, media_policy.json, checkpoints.json; galerie tylko bieżące; naprawiony link ART-005; suma kosztów z total (różnica 0,02 PLN = zaokrąglenia wierszy) | reports/U09/package/00_WHATS_NEW.md | report_intel PACKAGE CONSISTENCY | NOT AVAILABLE | NOT AVAILABLE | NOT AVAILABLE |
+
+| U09-MOD-TANKB | GD REVIEW CP023 P0: rzeczywista separacja wyposażenia – HERO-TANK-B jako wzorzec modularnego bohatera | P0 | ART REVIEW REQUIRED | Blender: spaw szwów i decymacja, segmentacja (kość dominująca + odległość od skóry, kopuła naramiennika po złotym obszyciu), klasy wag RIGID/zawiasowe/SKINNED, maska ciała per część erodowana o 3 pierścienie; Unity: awatar Humanoid z Jaw i oczami, prefab z ModularOutfit, scena U09_ModularGate, wideo zakresu ruchu z zamianą części | reports/U09/review/modular/CP024_MODULAR_TANK_B_three_states.jpg, reports/U09/review/modular/CP024_MODULAR_TANK_B_states.mp4 | EditMode U09ModularOutfitTests 3/3; Play Mode: trzy stany + Equip/Unequip/Swap w nagraniu | hełm nie dopasowany do nowej głowy; broda o poszarpanym brzegu; szczelina naramiennik–kołnierz przy opuszczonym ramieniu; nacięcie maski pod pachą; broń dopasowana statycznie; 116k trójkątów bez LOD | hełm, broda, LOD, WeaponGrip, powielenie na 9 klas | Meshy HERO-TANK-B-BASE (45 kredytów) |
 
 
 
@@ -327,6 +333,12 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 | Hash | Data | Opis |
 
 |---|---|---|
+
+| 7f8d25b | 2026-12-10 | U09 checkpoint 24: GD review CP023 (modular HERO-TANK-B pattern, ModularOutfit, DS 3 m, heights re-measured, leader sexes, honest gate v3 audit) |
+
+| c720e8d | 2026-12-10 | U09 CP023: handoff and publication record |
+
+| e774892 | 2026-12-10 | U09 CP023: report data (gate v3, helmet, heights SSOT, LATEST ONLY intel, tests, costs, history) |
 
 | f465b4f | 2026-12-10 | U09 checkpoint 23: GD review CP022 (rig gate v3 rollback, TANK-B helmet, head joints, height SSOT, head posture profiles, LATEST ONLY reports) |
 
@@ -408,7 +420,7 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -510,7 +522,7 @@ Skala: 0 NOT STARTED, 1 DESIGN ONLY, 2 PROTOTYPE, 3 FUNCTIONAL FOUNDATION, 4 INT
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -642,7 +654,7 @@ Brak szacunków czasu: tempo zależy od dostępności GPU i decyzji właściciel
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -676,7 +688,7 @@ Częściowo zgodny. Sprint buduje monumentalną skalę i tożsamość wizualną 
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -1252,7 +1264,7 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 ### GD-ENV-001
 
-![GD-ENV-001](checkpoints/U09/CP023/media/comparisons/GD-ENV-001_comparison.webp)
+![GD-ENV-001](checkpoints/U09/CP024/media/comparisons/GD-ENV-001_comparison.webp)
 
 
 
@@ -1286,7 +1298,7 @@ Brakuje:
 
 ### GD-ENV-002
 
-![GD-ENV-002](checkpoints/U09/CP023/media/comparisons/GD-ENV-002_comparison.webp)
+![GD-ENV-002](checkpoints/U09/CP024/media/comparisons/GD-ENV-002_comparison.webp)
 
 
 
@@ -1318,7 +1330,7 @@ Brakuje:
 
 ### GD-ENV-003
 
-![GD-ENV-003](checkpoints/U09/CP023/media/comparisons/GD-ENV-003_comparison.webp)
+![GD-ENV-003](checkpoints/U09/CP024/media/comparisons/GD-ENV-003_comparison.webp)
 
 
 
@@ -1350,7 +1362,7 @@ Brakuje:
 
 ### GD-ENV-004
 
-![GD-ENV-004](checkpoints/U09/CP023/media/comparisons/GD-ENV-004_comparison.webp)
+![GD-ENV-004](checkpoints/U09/CP024/media/comparisons/GD-ENV-004_comparison.webp)
 
 
 
@@ -1384,341 +1396,341 @@ Brakuje:
 
 ## Media (168)
 
-- [Referencja GD · GD-ENV-001 Brama Upadłych Królów](checkpoints/U09/CP023/media/references/gd_GD-ENV-001_GateOfFallenKings.webp) — references
+- [Referencja GD · GD-ENV-001 Brama Upadłych Królów](checkpoints/U09/CP024/media/references/gd_GD-ENV-001_GateOfFallenKings.webp) — references
 
-- [Referencja GD · GD-ENV-002 Sala Tronowa Wiecznej Zimy](checkpoints/U09/CP023/media/references/gd_GD-ENV-002_ThroneOfEternalWinter.webp) — references
+- [Referencja GD · GD-ENV-002 Sala Tronowa Wiecznej Zimy](checkpoints/U09/CP024/media/references/gd_GD-ENV-002_ThroneOfEternalWinter.webp) — references
 
-- [Referencja GD · GD-ENV-003 Most Żałobników](checkpoints/U09/CP023/media/references/gd_GD-ENV-003_BridgeOfMourners.webp) — references
+- [Referencja GD · GD-ENV-003 Most Żałobników](checkpoints/U09/CP024/media/references/gd_GD-ENV-003_BridgeOfMourners.webp) — references
 
-- [Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](checkpoints/U09/CP023/media/references/gd_GD-ENV-004_RoyalOssuaryRotunda.webp) — references
+- [Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](checkpoints/U09/CP024/media/references/gd_GD-ENV-004_RoyalOssuaryRotunda.webp) — references
 
-- [DS3 · koncept finalny (wzorzec DS v2)](checkpoints/U09/CP023/media/concepts/media_DS3-FINAL_s2.webp) — concepts
+- [DS3 · koncept finalny (wzorzec DS v2)](checkpoints/U09/CP024/media/concepts/media_DS3-FINAL_s2.webp) — concepts
 
-- [DS3 · przód](checkpoints/U09/CP023/media/concepts/media_DS3-FRONT_s2.webp) — concepts
+- [DS3 · przód](checkpoints/U09/CP024/media/concepts/media_DS3-FRONT_s2.webp) — concepts
 
-- [DS3 · miecz](checkpoints/U09/CP023/media/concepts/media_DS3-SWORD_s2.webp) — concepts
+- [DS3 · miecz](checkpoints/U09/CP024/media/concepts/media_DS3-SWORD_s2.webp) — concepts
 
-- [DS3 · 3/4](checkpoints/U09/CP023/media/concepts/media_DS3-HERO34_s0.webp) — concepts
+- [DS3 · 3/4](checkpoints/U09/CP024/media/concepts/media_DS3-HERO34_s0.webp) — concepts
 
-- [DS3 · zbroja](checkpoints/U09/CP023/media/concepts/media_DS3-ARMOUR_s0.webp) — concepts
+- [DS3 · zbroja](checkpoints/U09/CP024/media/concepts/media_DS3-ARMOUR_s0.webp) — concepts
 
-- [DS3 · moc](checkpoints/U09/CP023/media/concepts/media_DS3-POWER_s0_RC.webp) — concepts
+- [DS3 · moc](checkpoints/U09/CP024/media/concepts/media_DS3-POWER_s0_RC.webp) — concepts
 
-- [Koncepty środowisk (U06)](checkpoints/U09/CP023/media/concepts/media_ENV_BOARD.webp) — concepts
+- [Koncepty środowisk (U06)](checkpoints/U09/CP024/media/concepts/media_ENV_BOARD.webp) — concepts
 
-- [Atlas: line-up przód (U08, stan aktualny ciał ras i bohaterów)](checkpoints/U09/CP023/media/characters/media_L_front.webp) — characters
+- [Atlas: line-up przód (U08, stan aktualny ciał ras i bohaterów)](checkpoints/U09/CP024/media/characters/media_L_front.webp) — characters
 
-- [Atlas: line-up 3/4 (U08, stan aktualny ciał ras i bohaterów)](checkpoints/U09/CP023/media/characters/media_L_q34.webp) — characters
+- [Atlas: line-up 3/4 (U08, stan aktualny ciał ras i bohaterów)](checkpoints/U09/CP024/media/characters/media_L_q34.webp) — characters
 
-- [Atlas: line-up tył (U08, stan aktualny ciał ras i bohaterów)](checkpoints/U09/CP023/media/characters/media_L_back.webp) — characters
+- [Atlas: line-up tył (U08, stan aktualny ciał ras i bohaterów)](checkpoints/U09/CP024/media/characters/media_L_back.webp) — characters
 
-- [Atlas: skala bohaterowie vs Death Sovereign (U08, stan aktualny ciał ras i bohaterów)](checkpoints/U09/CP023/media/characters/media_L_vs_ds.webp) — characters
+- [Atlas: skala bohaterowie vs Death Sovereign (U08, stan aktualny ciał ras i bohaterów)](checkpoints/U09/CP024/media/characters/media_L_vs_ds.webp) — characters
 
-- [DS głos B · DS2_INTRO_01 · EN · DRY](checkpoints/U09/CP023/media/audio/DRY_DS2_INTRO_01_EN_DRY.mp3) — audio
+- [DS głos B · DS2_INTRO_01 · EN · DRY](checkpoints/U09/CP024/media/audio/DRY_DS2_INTRO_01_EN_DRY.mp3) — audio
 
-- [DS głos B · DS2_INTRO_01 · EN · GAMEPLAY](checkpoints/U09/CP023/media/audio/GAMEPLAY_DS2_INTRO_01_EN_GAMEPLAY.mp3) — audio
+- [DS głos B · DS2_INTRO_01 · EN · GAMEPLAY](checkpoints/U09/CP024/media/audio/GAMEPLAY_DS2_INTRO_01_EN_GAMEPLAY.mp3) — audio
 
-- [DS głos B · DS2_INTRO_01 · EN · CINEMATIC](checkpoints/U09/CP023/media/audio/CINEMATIC_DS2_INTRO_01_EN_CINEMATIC.mp3) — audio
+- [DS głos B · DS2_INTRO_01 · EN · CINEMATIC](checkpoints/U09/CP024/media/audio/CINEMATIC_DS2_INTRO_01_EN_CINEMATIC.mp3) — audio
 
-- [DS głos B · DS2_INTRO_01 · EN · POWER](checkpoints/U09/CP023/media/audio/POWER_DS2_INTRO_01_EN_POWER.mp3) — audio
+- [DS głos B · DS2_INTRO_01 · EN · POWER](checkpoints/U09/CP024/media/audio/POWER_DS2_INTRO_01_EN_POWER.mp3) — audio
 
-- [DS głos B · DS2_INTRO_01 · PL · DRY](checkpoints/U09/CP023/media/audio/DRY_DS2_INTRO_01_PL_DRY.mp3) — audio
+- [DS głos B · DS2_INTRO_01 · PL · DRY](checkpoints/U09/CP024/media/audio/DRY_DS2_INTRO_01_PL_DRY.mp3) — audio
 
-- [DS głos B · DS2_INTRO_01 · PL · GAMEPLAY](checkpoints/U09/CP023/media/audio/GAMEPLAY_DS2_INTRO_01_PL_GAMEPLAY.mp3) — audio
+- [DS głos B · DS2_INTRO_01 · PL · GAMEPLAY](checkpoints/U09/CP024/media/audio/GAMEPLAY_DS2_INTRO_01_PL_GAMEPLAY.mp3) — audio
 
-- [DS głos B · DS2_INTRO_01 · PL · CINEMATIC](checkpoints/U09/CP023/media/audio/CINEMATIC_DS2_INTRO_01_PL_CINEMATIC.mp3) — audio
+- [DS głos B · DS2_INTRO_01 · PL · CINEMATIC](checkpoints/U09/CP024/media/audio/CINEMATIC_DS2_INTRO_01_PL_CINEMATIC.mp3) — audio
 
-- [DS głos B · DS2_INTRO_01 · PL · POWER](checkpoints/U09/CP023/media/audio/POWER_DS2_INTRO_01_PL_POWER.mp3) — audio
+- [DS głos B · DS2_INTRO_01 · PL · POWER](checkpoints/U09/CP024/media/audio/POWER_DS2_INTRO_01_PL_POWER.mp3) — audio
 
-- [DS głos B · DS2_PHASE_01 · EN · POWER](checkpoints/U09/CP023/media/audio/POWER_DS2_PHASE_01_EN_POWER.mp3) — audio
+- [DS głos B · DS2_PHASE_01 · EN · POWER](checkpoints/U09/CP024/media/audio/POWER_DS2_PHASE_01_EN_POWER.mp3) — audio
 
-- [DS głos B · DS2_PHASE_01 · PL · POWER](checkpoints/U09/CP023/media/audio/POWER_DS2_PHASE_01_PL_POWER.mp3) — audio
+- [DS głos B · DS2_PHASE_01 · PL · POWER](checkpoints/U09/CP024/media/audio/POWER_DS2_PHASE_01_PL_POWER.mp3) — audio
 
-- [DS głos B · DS2_SUMMON_01 · EN · POWER](checkpoints/U09/CP023/media/audio/POWER_DS2_SUMMON_01_EN_POWER.mp3) — audio
+- [DS głos B · DS2_SUMMON_01 · EN · POWER](checkpoints/U09/CP024/media/audio/POWER_DS2_SUMMON_01_EN_POWER.mp3) — audio
 
-- [DS głos B · DS2_SUMMON_01 · PL · POWER](checkpoints/U09/CP023/media/audio/POWER_DS2_SUMMON_01_PL_POWER.mp3) — audio
+- [DS głos B · DS2_SUMMON_01 · PL · POWER](checkpoints/U09/CP024/media/audio/POWER_DS2_SUMMON_01_PL_POWER.mp3) — audio
 
-- [DS głos B · DS2_ABIL_01 · EN · POWER](checkpoints/U09/CP023/media/audio/POWER_DS2_ABIL_01_EN_POWER.mp3) — audio
+- [DS głos B · DS2_ABIL_01 · EN · POWER](checkpoints/U09/CP024/media/audio/POWER_DS2_ABIL_01_EN_POWER.mp3) — audio
 
-- [DS głos B · DS2_ABIL_01 · PL · POWER](checkpoints/U09/CP023/media/audio/POWER_DS2_ABIL_01_PL_POWER.mp3) — audio
+- [DS głos B · DS2_ABIL_01 · PL · POWER](checkpoints/U09/CP024/media/audio/POWER_DS2_ABIL_01_PL_POWER.mp3) — audio
 
-- [DS · reel dubbingu EN](checkpoints/U09/CP023/media/audio/ds_DS_DUB_REEL_EN.mp3) — audio
+- [DS · reel dubbingu EN](checkpoints/U09/CP024/media/audio/ds_DS_DUB_REEL_EN.mp3) — audio
 
-- [Legendy i rasy · reel głosów EN](checkpoints/U09/CP023/media/audio/voices_REEL_VOICES_EN.mp3) — audio
+- [Legendy i rasy · reel głosów EN](checkpoints/U09/CP024/media/audio/voices_REEL_VOICES_EN.mp3) — audio
 
-- [DS · reel dubbingu PL](checkpoints/U09/CP023/media/audio/ds_DS_DUB_REEL_PL.mp3) — audio
+- [DS · reel dubbingu PL](checkpoints/U09/CP024/media/audio/ds_DS_DUB_REEL_PL.mp3) — audio
 
-- [Legendy i rasy · reel głosów PL](checkpoints/U09/CP023/media/audio/voices_REEL_VOICES_PL.mp3) — audio
+- [Legendy i rasy · reel głosów PL](checkpoints/U09/CP024/media/audio/voices_REEL_VOICES_PL.mp3) — audio
 
-- [L-ALLIANCE-KING · calm · EN](checkpoints/U09/CP023/media/audio/voices_L-ALLIANCE-KING_calm_EN.mp3) — audio
+- [L-ALLIANCE-KING · calm · EN](checkpoints/U09/CP024/media/audio/voices_L-ALLIANCE-KING_calm_EN.mp3) — audio
 
-- [L-ALLIANCE-KING · calm · PL](checkpoints/U09/CP023/media/audio/voices_L-ALLIANCE-KING_calm_PL.mp3) — audio
+- [L-ALLIANCE-KING · calm · PL](checkpoints/U09/CP024/media/audio/voices_L-ALLIANCE-KING_calm_PL.mp3) — audio
 
-- [L-ALLIANCE-KING · combat · EN](checkpoints/U09/CP023/media/audio/voices_L-ALLIANCE-KING_combat_EN.mp3) — audio
+- [L-ALLIANCE-KING · combat · EN](checkpoints/U09/CP024/media/audio/voices_L-ALLIANCE-KING_combat_EN.mp3) — audio
 
-- [L-ALLIANCE-KING · combat · PL](checkpoints/U09/CP023/media/audio/voices_L-ALLIANCE-KING_combat_PL.mp3) — audio
+- [L-ALLIANCE-KING · combat · PL](checkpoints/U09/CP024/media/audio/voices_L-ALLIANCE-KING_combat_PL.mp3) — audio
 
-- [L-HORDE-WARCHIEF · calm · EN](checkpoints/U09/CP023/media/audio/voices_L-HORDE-WARCHIEF_calm_EN.mp3) — audio
+- [L-HORDE-WARCHIEF · calm · EN](checkpoints/U09/CP024/media/audio/voices_L-HORDE-WARCHIEF_calm_EN.mp3) — audio
 
-- [L-HORDE-WARCHIEF · calm · PL](checkpoints/U09/CP023/media/audio/voices_L-HORDE-WARCHIEF_calm_PL.mp3) — audio
+- [L-HORDE-WARCHIEF · calm · PL](checkpoints/U09/CP024/media/audio/voices_L-HORDE-WARCHIEF_calm_PL.mp3) — audio
 
-- [L-HORDE-WARCHIEF · combat · EN](checkpoints/U09/CP023/media/audio/voices_L-HORDE-WARCHIEF_combat_EN.mp3) — audio
+- [L-HORDE-WARCHIEF · combat · EN](checkpoints/U09/CP024/media/audio/voices_L-HORDE-WARCHIEF_combat_EN.mp3) — audio
 
-- [L-HORDE-WARCHIEF · combat · PL](checkpoints/U09/CP023/media/audio/voices_L-HORDE-WARCHIEF_combat_PL.mp3) — audio
+- [L-HORDE-WARCHIEF · combat · PL](checkpoints/U09/CP024/media/audio/voices_L-HORDE-WARCHIEF_combat_PL.mp3) — audio
 
-- [L-WARLOCK-USURPER · calm · EN](checkpoints/U09/CP023/media/audio/voices_L-WARLOCK-USURPER_calm_EN.mp3) — audio
+- [L-WARLOCK-USURPER · calm · EN](checkpoints/U09/CP024/media/audio/voices_L-WARLOCK-USURPER_calm_EN.mp3) — audio
 
-- [L-WARLOCK-USURPER · calm · PL](checkpoints/U09/CP023/media/audio/voices_L-WARLOCK-USURPER_calm_PL.mp3) — audio
+- [L-WARLOCK-USURPER · calm · PL](checkpoints/U09/CP024/media/audio/voices_L-WARLOCK-USURPER_calm_PL.mp3) — audio
 
-- [L-WARLOCK-USURPER · combat · EN](checkpoints/U09/CP023/media/audio/voices_L-WARLOCK-USURPER_combat_EN.mp3) — audio
+- [L-WARLOCK-USURPER · combat · EN](checkpoints/U09/CP024/media/audio/voices_L-WARLOCK-USURPER_combat_EN.mp3) — audio
 
-- [L-WARLOCK-USURPER · combat · PL](checkpoints/U09/CP023/media/audio/voices_L-WARLOCK-USURPER_combat_PL.mp3) — audio
+- [L-WARLOCK-USURPER · combat · PL](checkpoints/U09/CP024/media/audio/voices_L-WARLOCK-USURPER_combat_PL.mp3) — audio
 
-- [L-EXILED-HUNTER · calm · EN](checkpoints/U09/CP023/media/audio/voices_L-EXILED-HUNTER_calm_EN.mp3) — audio
+- [L-EXILED-HUNTER · calm · EN](checkpoints/U09/CP024/media/audio/voices_L-EXILED-HUNTER_calm_EN.mp3) — audio
 
-- [L-EXILED-HUNTER · calm · PL](checkpoints/U09/CP023/media/audio/voices_L-EXILED-HUNTER_calm_PL.mp3) — audio
+- [L-EXILED-HUNTER · calm · PL](checkpoints/U09/CP024/media/audio/voices_L-EXILED-HUNTER_calm_PL.mp3) — audio
 
-- [L-EXILED-HUNTER · combat · EN](checkpoints/U09/CP023/media/audio/voices_L-EXILED-HUNTER_combat_EN.mp3) — audio
+- [L-EXILED-HUNTER · combat · EN](checkpoints/U09/CP024/media/audio/voices_L-EXILED-HUNTER_combat_EN.mp3) — audio
 
-- [L-EXILED-HUNTER · combat · PL](checkpoints/U09/CP023/media/audio/voices_L-EXILED-HUNTER_combat_PL.mp3) — audio
+- [L-EXILED-HUNTER · combat · PL](checkpoints/U09/CP024/media/audio/voices_L-EXILED-HUNTER_combat_PL.mp3) — audio
 
-- [R-DWARF-MALE · calm · EN](checkpoints/U09/CP023/media/audio/voices_R-DWARF-MALE_calm_EN.mp3) — audio
+- [R-DWARF-MALE · calm · EN](checkpoints/U09/CP024/media/audio/voices_R-DWARF-MALE_calm_EN.mp3) — audio
 
-- [R-DWARF-MALE · calm · PL](checkpoints/U09/CP023/media/audio/voices_R-DWARF-MALE_calm_PL.mp3) — audio
+- [R-DWARF-MALE · calm · PL](checkpoints/U09/CP024/media/audio/voices_R-DWARF-MALE_calm_PL.mp3) — audio
 
-- [R-DWARF-MALE · combat · EN](checkpoints/U09/CP023/media/audio/voices_R-DWARF-MALE_combat_EN.mp3) — audio
+- [R-DWARF-MALE · combat · EN](checkpoints/U09/CP024/media/audio/voices_R-DWARF-MALE_combat_EN.mp3) — audio
 
-- [R-DWARF-MALE · combat · PL](checkpoints/U09/CP023/media/audio/voices_R-DWARF-MALE_combat_PL.mp3) — audio
+- [R-DWARF-MALE · combat · PL](checkpoints/U09/CP024/media/audio/voices_R-DWARF-MALE_combat_PL.mp3) — audio
 
-- [R-ORC-FEMALE · calm · EN](checkpoints/U09/CP023/media/audio/voices_R-ORC-FEMALE_calm_EN.mp3) — audio
+- [R-ORC-FEMALE · calm · EN](checkpoints/U09/CP024/media/audio/voices_R-ORC-FEMALE_calm_EN.mp3) — audio
 
-- [R-ORC-FEMALE · calm · PL](checkpoints/U09/CP023/media/audio/voices_R-ORC-FEMALE_calm_PL.mp3) — audio
+- [R-ORC-FEMALE · calm · PL](checkpoints/U09/CP024/media/audio/voices_R-ORC-FEMALE_calm_PL.mp3) — audio
 
-- [R-ORC-FEMALE · combat · EN](checkpoints/U09/CP023/media/audio/voices_R-ORC-FEMALE_combat_EN.mp3) — audio
+- [R-ORC-FEMALE · combat · EN](checkpoints/U09/CP024/media/audio/voices_R-ORC-FEMALE_combat_EN.mp3) — audio
 
-- [R-ORC-FEMALE · combat · PL](checkpoints/U09/CP023/media/audio/voices_R-ORC-FEMALE_combat_PL.mp3) — audio
+- [R-ORC-FEMALE · combat · PL](checkpoints/U09/CP024/media/audio/voices_R-ORC-FEMALE_combat_PL.mp3) — audio
 
-- [R-TROLL-MALE · calm · EN](checkpoints/U09/CP023/media/audio/voices_R-TROLL-MALE_calm_EN.mp3) — audio
+- [R-TROLL-MALE · calm · EN](checkpoints/U09/CP024/media/audio/voices_R-TROLL-MALE_calm_EN.mp3) — audio
 
-- [R-TROLL-MALE · calm · PL](checkpoints/U09/CP023/media/audio/voices_R-TROLL-MALE_calm_PL.mp3) — audio
+- [R-TROLL-MALE · calm · PL](checkpoints/U09/CP024/media/audio/voices_R-TROLL-MALE_calm_PL.mp3) — audio
 
-- [R-TROLL-MALE · combat · EN](checkpoints/U09/CP023/media/audio/voices_R-TROLL-MALE_combat_EN.mp3) — audio
+- [R-TROLL-MALE · combat · EN](checkpoints/U09/CP024/media/audio/voices_R-TROLL-MALE_combat_EN.mp3) — audio
 
-- [R-TROLL-MALE · combat · PL](checkpoints/U09/CP023/media/audio/voices_R-TROLL-MALE_combat_PL.mp3) — audio
+- [R-TROLL-MALE · combat · PL](checkpoints/U09/CP024/media/audio/voices_R-TROLL-MALE_combat_PL.mp3) — audio
 
-- [R-UNDEAD-FEMALE · calm · EN](checkpoints/U09/CP023/media/audio/voices_R-UNDEAD-FEMALE_calm_EN.mp3) — audio
+- [R-UNDEAD-FEMALE · calm · EN](checkpoints/U09/CP024/media/audio/voices_R-UNDEAD-FEMALE_calm_EN.mp3) — audio
 
-- [R-UNDEAD-FEMALE · calm · PL](checkpoints/U09/CP023/media/audio/voices_R-UNDEAD-FEMALE_calm_PL.mp3) — audio
+- [R-UNDEAD-FEMALE · calm · PL](checkpoints/U09/CP024/media/audio/voices_R-UNDEAD-FEMALE_calm_PL.mp3) — audio
 
-- [R-UNDEAD-FEMALE · combat · EN](checkpoints/U09/CP023/media/audio/voices_R-UNDEAD-FEMALE_combat_EN.mp3) — audio
+- [R-UNDEAD-FEMALE · combat · EN](checkpoints/U09/CP024/media/audio/voices_R-UNDEAD-FEMALE_combat_EN.mp3) — audio
 
-- [R-UNDEAD-FEMALE · combat · PL](checkpoints/U09/CP023/media/audio/voices_R-UNDEAD-FEMALE_combat_PL.mp3) — audio
+- [R-UNDEAD-FEMALE · combat · PL](checkpoints/U09/CP024/media/audio/voices_R-UNDEAD-FEMALE_combat_PL.mp3) — audio
 
-- [NIGHT · Przywódcy ras + Lordowie Krypty · lineup v3 (przód)](checkpoints/U09/CP023/media/legendary/leaders_lineup_v3_front.webp) — legendary
+- [NIGHT · Przywódcy ras + Lordowie Krypty · lineup v3 (przód)](checkpoints/U09/CP024/media/legendary/leaders_lineup_v3_front.webp) — legendary
 
-- [NIGHT · lineup v3 (tył)](checkpoints/U09/CP023/media/legendary/leaders_lineup_v3_back.webp) — legendary
+- [NIGHT · lineup v3 (tył)](checkpoints/U09/CP024/media/legendary/leaders_lineup_v3_back.webp) — legendary
 
-- [NIGHT · portrety lineup v1](checkpoints/U09/CP023/media/legendary/leaders_lineup_v1_portraits.webp) — legendary
+- [NIGHT · portrety lineup v1](checkpoints/U09/CP024/media/legendary/leaders_lineup_v1_portraits.webp) — legendary
 
-- [NIGHT · Creature Factory · nekropolia (przód)](checkpoints/U09/CP023/media/creatures/leaders_creatures_v1_front.webp) — creatures
+- [NIGHT · Creature Factory · nekropolia (przód)](checkpoints/U09/CP024/media/creatures/leaders_creatures_v1_front.webp) — creatures
 
-- [NIGHT · Creature Factory · nekropolia (tył)](checkpoints/U09/CP023/media/creatures/leaders_creatures_v1_back.webp) — creatures
+- [NIGHT · Creature Factory · nekropolia (tył)](checkpoints/U09/CP024/media/creatures/leaders_creatures_v1_back.webp) — creatures
 
-- [NIGHT · GD ref | Meshy | Unity · przywódcy A](checkpoints/U09/CP023/media/comparisons/gd_compare_GD_COMPARE_LEADERS_A.webp) — comparisons
+- [NIGHT · GD ref | Meshy | Unity · przywódcy A](checkpoints/U09/CP024/media/comparisons/gd_compare_GD_COMPARE_LEADERS_A.webp) — comparisons
 
-- [NIGHT · GD ref | Meshy | Unity · przywódcy B](checkpoints/U09/CP023/media/comparisons/gd_compare_GD_COMPARE_LEADERS_B.webp) — comparisons
+- [NIGHT · GD ref | Meshy | Unity · przywódcy B](checkpoints/U09/CP024/media/comparisons/gd_compare_GD_COMPARE_LEADERS_B.webp) — comparisons
 
-- [NIGHT · biblioteka | ref produkcyjny | Meshy | Unity · stwory A](checkpoints/U09/CP023/media/comparisons/gd_compare_GD_COMPARE_CREATURES_A.webp) — comparisons
+- [NIGHT · biblioteka | ref produkcyjny | Meshy | Unity · stwory A](checkpoints/U09/CP024/media/comparisons/gd_compare_GD_COMPARE_CREATURES_A.webp) — comparisons
 
-- [NIGHT · biblioteka | ref produkcyjny | Meshy | Unity · stwory B](checkpoints/U09/CP023/media/comparisons/gd_compare_GD_COMPARE_CREATURES_B.webp) — comparisons
+- [NIGHT · biblioteka | ref produkcyjny | Meshy | Unity · stwory B](checkpoints/U09/CP024/media/comparisons/gd_compare_GD_COMPARE_CREATURES_B.webp) — comparisons
 
-- [NIGHT · DS HP vs gameplay 150k (zbliżenie)](checkpoints/U09/CP023/media/comparisons/ds_hp_vs_r150k_close.webp) — comparisons
+- [NIGHT · DS HP vs gameplay 150k (zbliżenie)](checkpoints/U09/CP024/media/comparisons/ds_hp_vs_r150k_close.webp) — comparisons
 
-- [NIGHT · DS HP vs gameplay 150k (tekstura)](checkpoints/U09/CP023/media/comparisons/ds_hp_vs_r150k_tex.webp) — comparisons
+- [NIGHT · DS HP vs gameplay 150k (tekstura)](checkpoints/U09/CP024/media/comparisons/ds_hp_vs_r150k_tex.webp) — comparisons
 
-- [NIGHT · DS rig Meshy · pozy ekstremalne](checkpoints/U09/CP023/media/animations/ds_pose_meshyrig_board.webp) — animations
+- [NIGHT · DS rig Meshy · pozy ekstremalne](checkpoints/U09/CP024/media/animations/ds_pose_meshyrig_board.webp) — animations
 
-- [NIGHT · Armory / Weapon Factory · 17 przedmiotów w Unity obok bazy człowieka](checkpoints/U09/CP023/media/armor/armory_armory_v1_front.webp) — armor
+- [NIGHT · Armory / Weapon Factory · 17 przedmiotów w Unity obok bazy człowieka](checkpoints/U09/CP024/media/armor/armory_armory_v1_front.webp) — armor
 
-- [NIGHT · Armory · zbliżenia 3/4 (Unity URP)](checkpoints/U09/CP023/media/armor/armory_armory_v1_closeups.webp) — armor
+- [NIGHT · Armory · zbliżenia 3/4 (Unity URP)](checkpoints/U09/CP024/media/armor/armory_armory_v1_closeups.webp) — armor
 
-- [NIGHT · Armory · referencje produkcyjne (17)](checkpoints/U09/CP023/media/references/armory__ref_board.webp) — references
+- [NIGHT · Armory · referencje produkcyjne (17)](checkpoints/U09/CP024/media/references/armory__ref_board.webp) — references
 
-- [NIGHT · Tarcza Lordów Krypty · ref v2 (po odrzuceniu v1)](checkpoints/U09/CP023/media/references/armory_REF_crypt_shield_v2.webp) — references
+- [NIGHT · Tarcza Lordów Krypty · ref v2 (po odrzuceniu v1)](checkpoints/U09/CP024/media/references/armory_REF_crypt_shield_v2.webp) — references
 
-- [NIGHT · Hero Factory · drużyna Meshy premium (tank, healer, łotrzyk, mag, łowca)](checkpoints/U09/CP023/media/characters/leaders_heroes_v2_neutral_front.webp) — characters
+- [NIGHT · Hero Factory · drużyna Meshy premium (tank, healer, łotrzyk, mag, łowca)](checkpoints/U09/CP024/media/characters/leaders_heroes_v2_neutral_front.webp) — characters
 
-- [NIGHT · U08 | ref U09 | Meshy | Unity · drużyna](checkpoints/U09/CP023/media/comparisons/gd_compare_GD_COMPARE_HEROES.webp) — comparisons
+- [NIGHT · U08 | ref U09 | Meshy | Unity · drużyna](checkpoints/U09/CP024/media/comparisons/gd_compare_GD_COMPARE_HEROES.webp) — comparisons
 
-- [NIGHT · Przywódcy + Lordowie Krypty · lineup v4 (neutralne światło)](checkpoints/U09/CP023/media/legendary/leaders_lineup_v4_neutral_front.webp) — legendary
+- [NIGHT · Przywódcy + Lordowie Krypty · lineup v4 (neutralne światło)](checkpoints/U09/CP024/media/legendary/leaders_lineup_v4_neutral_front.webp) — legendary
 
-- [NIGHT · Stwory nekropolii · lineup v2 (neutralne światło)](checkpoints/U09/CP023/media/creatures/leaders_creatures_v2_neutral_front.webp) — creatures
+- [NIGHT · Stwory nekropolii · lineup v2 (neutralne światło)](checkpoints/U09/CP024/media/creatures/leaders_creatures_v2_neutral_front.webp) — creatures
 
-- [NIGHT · Crypt Lords CRYPT-002…007 w Unity, neutralne światło](checkpoints/U09/CP023/media/characters/leaders_crypt_v2_neutral_front.webp) — characters
+- [NIGHT · Crypt Lords CRYPT-002…007 w Unity, neutralne światło](checkpoints/U09/CP024/media/characters/leaders_crypt_v2_neutral_front.webp) — characters
 
-- [NIGHT · CRYPT-007 Void Lord w Unity (z ref6)](checkpoints/U09/CP023/media/characters/leaders_crypt_v2_neutral_06_PF_U09_CRYPT_007.webp) — characters
+- [NIGHT · CRYPT-007 Void Lord w Unity (z ref6)](checkpoints/U09/CP024/media/characters/leaders_crypt_v2_neutral_06_PF_U09_CRYPT_007.webp) — characters
 
-- [DSM v2 · materiał, peleryna Cloth, miecz WeaponGrip (scena neutralna)](checkpoints/U09/CP023/media/characters/ds_DSM_v2_armed_contact.webp) — characters
+- [DSM v2 · materiał, peleryna Cloth, miecz WeaponGrip (scena neutralna)](checkpoints/U09/CP024/media/characters/ds_DSM_v2_armed_contact.webp) — characters
 
-- [DSM v3 · Death: ciało i peleryna na podłodze (3 kamery)](checkpoints/U09/CP023/media/characters/ds_DSM_v3_death_grounded.webp) — characters
+- [DSM v3 · Death: ciało i peleryna na podłodze (3 kamery)](checkpoints/U09/CP024/media/characters/ds_DSM_v3_death_grounded.webp) — characters
 
-- [DSM · Sala Tronowa: tron → wstanie (miecz wbity) → mowa → aura lodu → przywołanie → postawa bojowa](checkpoints/U09/CP023/media/characters/ds_DSM_throne_intro_board.webp) — characters
+- [DSM · Sala Tronowa: tron → wstanie (miecz wbity) → mowa → aura lodu → przywołanie → postawa bojowa](checkpoints/U09/CP024/media/characters/ds_DSM_throne_intro_board.webp) — characters
 
-- [DSM · intro v5 w Sali Tronowej (PL)](checkpoints/U09/CP023/media/videos/ds_DSM_throne_intro_v5_PL.mp4) — videos
+- [DSM · intro v5 w Sali Tronowej (PL)](checkpoints/U09/CP024/media/videos/ds_DSM_throne_intro_v5_PL.mp4) — videos
 
-- [DSM · intro v5 w Sali Tronowej (EN)](checkpoints/U09/CP023/media/videos/ds_DSM_throne_intro_v5_EN.mp4) — videos
+- [DSM · intro v5 w Sali Tronowej (EN)](checkpoints/U09/CP024/media/videos/ds_DSM_throne_intro_v5_EN.mp4) — videos
 
-- [DSM · reel przeglądu wybranych animacji](checkpoints/U09/CP023/media/videos/ds_DSM_anim_review_reel.mp4) — videos
+- [DSM · reel przeglądu wybranych animacji](checkpoints/U09/CP024/media/videos/ds_DSM_anim_review_reel.mp4) — videos
 
-- [DSM peleryna · zbliżenia przód / 3/4 / bok / tył + całe ujęcia](checkpoints/U09/CP023/media/characters/ds_DSM_cape_fit_closeups.webp) — characters
+- [DSM peleryna · zbliżenia przód / 3/4 / bok / tył + całe ujęcia](checkpoints/U09/CP024/media/characters/ds_DSM_cape_fit_closeups.webp) — characters
 
-- [DSM · ujęcia 3/4 na tronie: siedząc i stojąc](checkpoints/U09/CP023/media/characters/ds_DSM_beauty_seated_standing.webp) — characters
+- [DSM · ujęcia 3/4 na tronie: siedząc i stojąc](checkpoints/U09/CP024/media/characters/ds_DSM_beauty_seated_standing.webp) — characters
 
-- [HERO-TANK referencja | Meshy | Unity (ciało bez hełmu + hełm jako rekwizyt)](checkpoints/U09/CP023/media/comparisons/equipment_EQ_HERO-TANK_ref_meshy_unity.webp) — comparisons
+- [HERO-TANK referencja | Meshy | Unity (ciało bez hełmu + hełm jako rekwizyt)](checkpoints/U09/CP024/media/comparisons/equipment_EQ_HERO-TANK_ref_meshy_unity.webp) — comparisons
 
-- [Audyt wyposażenia: 35 modeli Meshy · rozciąganie przy obrocie głowy](checkpoints/U09/CP023/media/comparisons/equipment_EQ_audit_head_board.webp) — comparisons
+- [Audyt wyposażenia: 35 modeli Meshy · rozciąganie przy obrocie głowy](checkpoints/U09/CP024/media/comparisons/equipment_EQ_audit_head_board.webp) — comparisons
 
-- [CP023 · Play Mode BEFORE (góra) / AFTER (dół): hełm TANK-B, głowy, profile postawy](checkpoints/U09/CP023/media/videos/rigrepair_CP023_BEFORE_AFTER_helmet_heads_posture.mp4) — videos
+- [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (1/3)](checkpoints/U09/CP024/media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_1of3.webp) — comparisons
 
-- [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (1/3)](checkpoints/U09/CP023/media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_1of3.webp) — comparisons
+- [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (2/3)](checkpoints/U09/CP024/media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_2of3.webp) — comparisons
 
-- [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (2/3)](checkpoints/U09/CP023/media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_2of3.webp) — comparisons
+- [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (3/3)](checkpoints/U09/CP024/media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_3of3.webp) — comparisons
 
-- [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (3/3)](checkpoints/U09/CP023/media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_3of3.webp) — comparisons
+- [CP024 · HERO-TANK-B MOD w Play Mode: pełny | częściowy | bez zbroi](checkpoints/U09/CP024/media/videos/modular_CP024_MODULAR_TANK_B_states.mp4) — videos
 
-- [Stawy głowy BEFORE/AFTER: LDR-DWARF, CRE-ICE-CONSTRUCT, CRE-GARGOYLE, LDR-OGRE (dwie głowy)](checkpoints/U09/CP023/media/comparisons/rigrepair_CP023_HEAD_JOINTS_BEFORE_AFTER.webp) — comparisons
+- [HERO-TANK-B MOD · trzy stany (przód, 3/4, tył), ta sama kamera i światło](checkpoints/U09/CP024/media/comparisons/modular_CP024_MODULAR_TANK_B_three_states.webp) — comparisons
 
-- [HERO-TANK-B hełm przy ruchu głowy BEFORE/AFTER (obrót, −35°, +30°)](checkpoints/U09/CP023/media/comparisons/equipment_EQ_HERO-TANK-B_helmet_headmotion_BEFORE_AFTER.webp) — comparisons
+- [HERO-TANK-B MOD · zbliżenia w animacji Idle](checkpoints/U09/CP024/media/comparisons/modular_CP024_MODULAR_TANK_B_closeups.webp) — comparisons
 
-- [Skala ras BEFORE/AFTER · kanoniczna tabela GD (race_heights.json)](checkpoints/U09/CP023/media/comparisons/scale_SCALE_races_CP023_BEFORE_AFTER.webp) — comparisons
+- [Segmentacja pancerza w Blenderze (15 części)](checkpoints/U09/CP024/media/comparisons/modular_CP024_MODULAR_TANK_B_segmentation.webp) — comparisons
 
-- [Bohaterowie, przywódcy, stwory · skala BEFORE/AFTER (CP023)](checkpoints/U09/CP023/media/comparisons/scale_SCALE_units_CP023_BEFORE_AFTER.webp) — comparisons
+- [Death Sovereign 3,00 m na tronie BEFORE/AFTER](checkpoints/U09/CP024/media/comparisons/ds3m_DS_3m_throne_BEFORE_AFTER.webp) — comparisons
 
-- [bridge_v2 · bridge_cine_colossus](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_cine_colossus.webp) — environments
+- [bridge_v2 · bridge_cine_colossus](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_cine_colossus.webp) — environments
 
-- [bridge_v2 · bridge_cine_mourner](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_cine_mourner.webp) — environments
+- [bridge_v2 · bridge_cine_mourner](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_cine_mourner.webp) — environments
 
-- [bridge_v2 · bridge_exterior_wide](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_exterior_wide.webp) — environments
+- [bridge_v2 · bridge_exterior_wide](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_exterior_wide.webp) — environments
 
-- [bridge_v2 · bridge_far_gate](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_far_gate.webp) — environments
+- [bridge_v2 · bridge_far_gate](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_far_gate.webp) — environments
 
-- [bridge_v2 · bridge_hero_arena](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_hero_arena.webp) — environments
+- [bridge_v2 · bridge_hero_arena](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_hero_arena.webp) — environments
 
-- [bridge_v2 · bridge_hero_start](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_hero_start.webp) — environments
+- [bridge_v2 · bridge_hero_start](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_hero_start.webp) — environments
 
-- [bridge_v2 · bridge_party_close](checkpoints/U09/CP023/media/characters/bridge_v2_bridge_party_close.webp) — characters
+- [bridge_v2 · bridge_party_close](checkpoints/U09/CP024/media/characters/bridge_v2_bridge_party_close.webp) — characters
 
-- [bridge_v2 · bridge_side_wide](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_side_wide.webp) — environments
+- [bridge_v2 · bridge_side_wide](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_side_wide.webp) — environments
 
-- [bridge_v2 · bridge_strategy_130](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_strategy_130.webp) — environments
+- [bridge_v2 · bridge_strategy_130](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_strategy_130.webp) — environments
 
-- [bridge_v2 · bridge_strategy_200](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_strategy_200.webp) — environments
+- [bridge_v2 · bridge_strategy_200](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_strategy_200.webp) — environments
 
-- [bridge_v2 · bridge_strategy_70](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_strategy_70.webp) — environments
+- [bridge_v2 · bridge_strategy_70](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_strategy_70.webp) — environments
 
-- [bridge_v2 · bridge_top](checkpoints/U09/CP023/media/environments/bridge_v2_bridge_top.webp) — environments
+- [bridge_v2 · bridge_top](checkpoints/U09/CP024/media/environments/bridge_v2_bridge_top.webp) — environments
 
-- [gate_v2 · gate_approach_bridge](checkpoints/U09/CP023/media/environments/gate_v2_gate_approach_bridge.webp) — environments
+- [gate_v2 · gate_approach_bridge](checkpoints/U09/CP024/media/environments/gate_v2_gate_approach_bridge.webp) — environments
 
-- [gate_v2 · gate_cine_statue](checkpoints/U09/CP023/media/environments/gate_v2_gate_cine_statue.webp) — environments
+- [gate_v2 · gate_cine_statue](checkpoints/U09/CP024/media/environments/gate_v2_gate_cine_statue.webp) — environments
 
-- [gate_v2 · gate_exterior_wide](checkpoints/U09/CP023/media/environments/gate_v2_gate_exterior_wide.webp) — environments
+- [gate_v2 · gate_exterior_wide](checkpoints/U09/CP024/media/environments/gate_v2_gate_exterior_wide.webp) — environments
 
-- [gate_v2 · gate_hero_plaza](checkpoints/U09/CP023/media/environments/gate_v2_gate_hero_plaza.webp) — environments
+- [gate_v2 · gate_hero_plaza](checkpoints/U09/CP024/media/environments/gate_v2_gate_hero_plaza.webp) — environments
 
-- [gate_v2 · gate_party_close](checkpoints/U09/CP023/media/characters/gate_v2_gate_party_close.webp) — characters
+- [gate_v2 · gate_party_close](checkpoints/U09/CP024/media/characters/gate_v2_gate_party_close.webp) — characters
 
-- [gate_v2 · gate_portal_front](checkpoints/U09/CP023/media/environments/gate_v2_gate_portal_front.webp) — environments
+- [gate_v2 · gate_portal_front](checkpoints/U09/CP024/media/environments/gate_v2_gate_portal_front.webp) — environments
 
-- [gate_v2 · gate_side_elevation](checkpoints/U09/CP023/media/environments/gate_v2_gate_side_elevation.webp) — environments
+- [gate_v2 · gate_side_elevation](checkpoints/U09/CP024/media/environments/gate_v2_gate_side_elevation.webp) — environments
 
-- [gate_v2 · gate_stair](checkpoints/U09/CP023/media/environments/gate_v2_gate_stair.webp) — environments
+- [gate_v2 · gate_stair](checkpoints/U09/CP024/media/environments/gate_v2_gate_stair.webp) — environments
 
-- [gate_v2 · gate_strategy_130](checkpoints/U09/CP023/media/environments/gate_v2_gate_strategy_130.webp) — environments
+- [gate_v2 · gate_strategy_130](checkpoints/U09/CP024/media/environments/gate_v2_gate_strategy_130.webp) — environments
 
-- [gate_v2 · gate_strategy_200](checkpoints/U09/CP023/media/environments/gate_v2_gate_strategy_200.webp) — environments
+- [gate_v2 · gate_strategy_200](checkpoints/U09/CP024/media/environments/gate_v2_gate_strategy_200.webp) — environments
 
-- [gate_v2 · gate_strategy_70](checkpoints/U09/CP023/media/environments/gate_v2_gate_strategy_70.webp) — environments
+- [gate_v2 · gate_strategy_70](checkpoints/U09/CP024/media/environments/gate_v2_gate_strategy_70.webp) — environments
 
-- [gate_v2 · gate_top](checkpoints/U09/CP023/media/environments/gate_v2_gate_top.webp) — environments
+- [gate_v2 · gate_top](checkpoints/U09/CP024/media/environments/gate_v2_gate_top.webp) — environments
 
-- [rotunda_v2 · rotunda_cine_altar](checkpoints/U09/CP023/media/environments/rotunda_v2_rotunda_cine_altar.webp) — environments
+- [rotunda_v2 · rotunda_cine_altar](checkpoints/U09/CP024/media/environments/rotunda_v2_rotunda_cine_altar.webp) — environments
 
-- [rotunda_v2 · rotunda_cine_crystal](checkpoints/U09/CP023/media/environments/rotunda_v2_rotunda_cine_crystal.webp) — environments
+- [rotunda_v2 · rotunda_cine_crystal](checkpoints/U09/CP024/media/environments/rotunda_v2_rotunda_cine_crystal.webp) — environments
 
-- [rotunda_v2 · rotunda_dome_up](checkpoints/U09/CP023/media/environments/rotunda_v2_rotunda_dome_up.webp) — environments
+- [rotunda_v2 · rotunda_dome_up](checkpoints/U09/CP024/media/environments/rotunda_v2_rotunda_dome_up.webp) — environments
 
-- [rotunda_v2 · rotunda_gallery](checkpoints/U09/CP023/media/environments/rotunda_v2_rotunda_gallery.webp) — environments
+- [rotunda_v2 · rotunda_gallery](checkpoints/U09/CP024/media/environments/rotunda_v2_rotunda_gallery.webp) — environments
 
-- [rotunda_v2 · rotunda_hero_entrance](checkpoints/U09/CP023/media/environments/rotunda_v2_rotunda_hero_entrance.webp) — environments
+- [rotunda_v2 · rotunda_hero_entrance](checkpoints/U09/CP024/media/environments/rotunda_v2_rotunda_hero_entrance.webp) — environments
 
-- [rotunda_v2 · rotunda_hero_ring](checkpoints/U09/CP023/media/environments/rotunda_v2_rotunda_hero_ring.webp) — environments
+- [rotunda_v2 · rotunda_hero_ring](checkpoints/U09/CP024/media/environments/rotunda_v2_rotunda_hero_ring.webp) — environments
 
-- [rotunda_v2 · rotunda_party_close](checkpoints/U09/CP023/media/characters/rotunda_v2_rotunda_party_close.webp) — characters
+- [rotunda_v2 · rotunda_party_close](checkpoints/U09/CP024/media/characters/rotunda_v2_rotunda_party_close.webp) — characters
 
-- [rotunda_v2 · rotunda_sarcophagus_close](checkpoints/U09/CP023/media/environments/rotunda_v2_rotunda_sarcophagus_close.webp) — environments
+- [rotunda_v2 · rotunda_sarcophagus_close](checkpoints/U09/CP024/media/environments/rotunda_v2_rotunda_sarcophagus_close.webp) — environments
 
-- [rotunda_v2 · rotunda_strategy_130](checkpoints/U09/CP023/media/environments/rotunda_v2_rotunda_strategy_130.webp) — environments
+- [rotunda_v2 · rotunda_strategy_130](checkpoints/U09/CP024/media/environments/rotunda_v2_rotunda_strategy_130.webp) — environments
 
-- [rotunda_v2 · rotunda_strategy_70](checkpoints/U09/CP023/media/environments/rotunda_v2_rotunda_strategy_70.webp) — environments
+- [rotunda_v2 · rotunda_strategy_70](checkpoints/U09/CP024/media/environments/rotunda_v2_rotunda_strategy_70.webp) — environments
 
-- [rotunda_v2 · rotunda_top](checkpoints/U09/CP023/media/environments/rotunda_v2_rotunda_top.webp) — environments
+- [rotunda_v2 · rotunda_top](checkpoints/U09/CP024/media/environments/rotunda_v2_rotunda_top.webp) — environments
 
-- [throne_v3 · throne_A_cine_throne](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_cine_throne.webp) — environments
+- [throne_v3 · throne_A_cine_throne](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_cine_throne.webp) — environments
 
-- [throne_v3 · throne_A_dais_back](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_dais_back.webp) — environments
+- [throne_v3 · throne_A_dais_back](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_dais_back.webp) — environments
 
-- [throne_v3 · throne_A_exterior_roof](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_exterior_roof.webp) — environments
+- [throne_v3 · throne_A_exterior_roof](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_exterior_roof.webp) — environments
 
-- [throne_v3 · throne_A_gallery](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_gallery.webp) — environments
+- [throne_v3 · throne_A_gallery](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_gallery.webp) — environments
 
-- [throne_v3 · throne_A_hero_arena](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_hero_arena.webp) — environments
+- [throne_v3 · throne_A_hero_arena](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_hero_arena.webp) — environments
 
-- [throne_v3 · throne_A_hero_nave](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_hero_nave.webp) — environments
+- [throne_v3 · throne_A_hero_nave](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_hero_nave.webp) — environments
 
-- [throne_v3 · throne_A_party_close](checkpoints/U09/CP023/media/characters/throne_v3_throne_A_party_close.webp) — characters
+- [throne_v3 · throne_A_party_close](checkpoints/U09/CP024/media/characters/throne_v3_throne_A_party_close.webp) — characters
 
-- [throne_v3 · throne_A_strategy_130](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_strategy_130.webp) — environments
+- [throne_v3 · throne_A_strategy_130](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_strategy_130.webp) — environments
 
-- [throne_v3 · throne_A_strategy_200](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_strategy_200.webp) — environments
+- [throne_v3 · throne_A_strategy_200](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_strategy_200.webp) — environments
 
-- [throne_v3 · throne_A_strategy_70](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_strategy_70.webp) — environments
+- [throne_v3 · throne_A_strategy_70](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_strategy_70.webp) — environments
 
-- [throne_v3 · throne_A_top](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_top.webp) — environments
+- [throne_v3 · throne_A_top](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_top.webp) — environments
 
-- [throne_v3 · throne_A_transept](checkpoints/U09/CP023/media/environments/throne_v3_throne_A_transept.webp) — environments
+- [throne_v3 · throne_A_transept](checkpoints/U09/CP024/media/environments/throne_v3_throne_A_transept.webp) — environments
 
-- [throne_v3 · throne_B_cine_throne](checkpoints/U09/CP023/media/environments/throne_v3_throne_B_cine_throne.webp) — environments
+- [throne_v3 · throne_B_cine_throne](checkpoints/U09/CP024/media/environments/throne_v3_throne_B_cine_throne.webp) — environments
 
-- [throne_v3 · throne_B_hero_arena](checkpoints/U09/CP023/media/environments/throne_v3_throne_B_hero_arena.webp) — environments
+- [throne_v3 · throne_B_hero_arena](checkpoints/U09/CP024/media/environments/throne_v3_throne_B_hero_arena.webp) — environments
 
-- [throne_v3 · throne_B_hero_nave](checkpoints/U09/CP023/media/environments/throne_v3_throne_B_hero_nave.webp) — environments
+- [throne_v3 · throne_B_hero_nave](checkpoints/U09/CP024/media/environments/throne_v3_throne_B_hero_nave.webp) — environments
 
-- [throne_v3 · throne_C_cine_throne](checkpoints/U09/CP023/media/environments/throne_v3_throne_C_cine_throne.webp) — environments
+- [throne_v3 · throne_C_cine_throne](checkpoints/U09/CP024/media/environments/throne_v3_throne_C_cine_throne.webp) — environments
 
-- [throne_v3 · throne_C_hero_arena](checkpoints/U09/CP023/media/environments/throne_v3_throne_C_hero_arena.webp) — environments
+- [throne_v3 · throne_C_hero_arena](checkpoints/U09/CP024/media/environments/throne_v3_throne_C_hero_arena.webp) — environments
 
-- [throne_v3 · throne_C_hero_nave](checkpoints/U09/CP023/media/environments/throne_v3_throne_C_hero_nave.webp) — environments
+- [throne_v3 · throne_C_hero_nave](checkpoints/U09/CP024/media/environments/throne_v3_throne_C_hero_nave.webp) — environments
 
-- [GD1KingStatue · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP023/media/monuments/GD1KingStatue_sheet.webp) — monuments
+- [GD1KingStatue · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP024/media/monuments/GD1KingStatue_sheet.webp) — monuments
 
-- [GD2Column · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP023/media/monuments/GD2Column_sheet.webp) — monuments
+- [GD2Column · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP024/media/monuments/GD2Column_sheet.webp) — monuments
 
-- [GD2Guardian · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP023/media/monuments/GD2Guardian_sheet.webp) — monuments
+- [GD2Guardian · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP024/media/monuments/GD2Guardian_sheet.webp) — monuments
 
-- [GD3Colossus · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP023/media/monuments/GD3Colossus_sheet.webp) — monuments
+- [GD3Colossus · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP024/media/monuments/GD3Colossus_sheet.webp) — monuments
 
-- [GD3Mourner · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP023/media/monuments/GD3Mourner_sheet.webp) — monuments
+- [GD3Mourner · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP024/media/monuments/GD3Mourner_sheet.webp) — monuments
 
-- [GD3SoulBrazier · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP023/media/monuments/GD3SoulBrazier_sheet.webp) — monuments
+- [GD3SoulBrazier · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP024/media/monuments/GD3SoulBrazier_sheet.webp) — monuments
 
-- [GD4Altar · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP023/media/monuments/GD4Altar_sheet.webp) — monuments
+- [GD4Altar · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP024/media/monuments/GD4Altar_sheet.webp) — monuments
 
-- [GD4Guardian · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP023/media/monuments/GD4Guardian_sheet.webp) — monuments
+- [GD4Guardian · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP024/media/monuments/GD4Guardian_sheet.webp) — monuments
 
-- [GD4Sarcophagus · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP023/media/monuments/GD4Sarcophagus_sheet.webp) — monuments
+- [GD4Sarcophagus · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP024/media/monuments/GD4Sarcophagus_sheet.webp) — monuments
 
-- [GD4SoulCrystal · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP023/media/monuments/GD4SoulCrystal_sheet.webp) — monuments
+- [GD4SoulCrystal · arkusz: przód, bok, tył, 3/4, clay, wireframe](checkpoints/U09/CP024/media/monuments/GD4SoulCrystal_sheet.webp) — monuments
 
 ---
 
@@ -1726,7 +1738,7 @@ Brakuje:
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -1748,7 +1760,7 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -1760,11 +1772,11 @@ NOT RUN: brak pomiarów w intel/performance.json
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
-Hipotetyczna wartość tokenów ≠ faktyczne wydatki. Faktyczny dodatkowy koszt API: 0.0 PLN. Kumulatywnie (hipot.): 2222.09 PLN. Abonamenty: NOT PROVIDED (właściciel nie podał kosztów abonamentów). Plan Codex odczytany z logu: plus
+Hipotetyczna wartość tokenów ≠ faktyczne wydatki. Faktyczny dodatkowy koszt API: 0.0 PLN. Kumulatywnie (hipot.): 2320.27 PLN. Abonamenty: NOT PROVIDED (właściciel nie podał kosztów abonamentów). Plan Codex odczytany z logu: plus
 
 
 
@@ -1802,7 +1814,7 @@ Hipotetyczna wartość tokenów ≠ faktyczne wydatki. Faktyczny dodatkowy koszt
 
 | U08 | 171.91 | 1160.3 |
 
-| U09 | 1061.81 | 2222.11 |
+| U09 | 1159.98 | 2320.28 |
 
 
 
@@ -1850,7 +1862,7 @@ Hipotetyczna wartość tokenów ≠ faktyczne wydatki. Faktyczny dodatkowy koszt
 
 | U09 | claude-code | claude-haiku-5-5 | 3 | 8 | 24016 | 20935 | 0 | 4872 | 0.02 |
 
-| U09 | claude-code | claude-opus-5-5 | 2812 | 5794 | 654319159 | 0 | 8605435 | 2974266 | 1061.79 |
+| U09 | claude-code | claude-opus-5-5 | 3107 | 6392 | 719421357 | 0 | 9351689 | 3222848 | 1159.96 |
 
 
 
@@ -1862,7 +1874,7 @@ Koszt wg obszaru: NOT AVAILABLE — logi tokenów nie są tagowane obszarem prod
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -1874,23 +1886,23 @@ Unity 6 URP; dane w ScriptableObject (Runtime), buildery treści w Editor/ i Age
 
 |---|---|---|
 
-| Unity Runtime C# | 79 | 7996 |
+| Unity Runtime C# | 80 | 8134 |
 
 | Unity Editor C# | 23 | 4613 |
 
-| Unity Tests C# | 21 | 2183 |
+| Unity Tests C# | 22 | 2304 |
 
-| Unity builders (copied AgentScripts) | 71 | 7964 |
+| Unity builders (copied AgentScripts) | 74 | 8323 |
 
-| Python tools | 172 | 26638 |
+| Python tools | 173 | 27331 |
 
-| Blender Python | 55 | 12940 |
+| Blender Python | 56 | 13633 |
 
 | Shell/PowerShell | 20 | 497 |
 
 | Godot archive (GDScript) | 64 | 20732 |
 
-| Docs (md) | 159 | 9545 |
+| Docs (md) | 159 | 9605 |
 
 
 
@@ -1966,7 +1978,7 @@ Liczba linii nie jest miarą jakości ani postępu funkcjonalnego.
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -1979,7 +1991,7 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 | csharp-compile | PASS | recompile_status completed, failed=false |
 
-| tests-editmode | PASS | 125 passed, 0 failed |
+| tests-editmode | PASS | 128 passed, 0 failed |
 
 | tests-playmode | PASS | summary: {"total":7,"passed":7,"failed":0,"skipped":0,"inconclusive":0} |
 
@@ -2041,6 +2053,18 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 | test-unity.ps1 CP023 | unity | kompilacja + EditMode + PlayMode + konsola | PASS 5/5 (EditMode 125, PlayMode 7, konsola 0) | U09-QA |
 
+| CP024 test-unity.ps1 | całość | Unity CLI | PASS (kompilacja, EditMode 128/128, PlayMode 7/7, konsola 0 błędów) – drugi przebieg | U09-QA |
+
+| CP024 niestabilny test PartyClearsTheNecropolisThroughTheSecretPassage | Architect / symulacja drużyny | PlayMode | FAIL w 1. przebiegu (TIMEOUT drużyny w drodze do bossa), PASS osobno i w 2. pełnym przebiegu – test niestabilny, niezwiązany ze zmianami CP024 | U05 |
+
+| CP024 U09ModularOutfitTests | postacie modularne | EditMode | PASS 3/3 (widoczne submeshe, Equip/Unequip/Swap/SetSlot/SetLoadout, prefab wzorcowy) | U09-MOD-TANKB |
+
+| CP024 trzy stany TANK-B MOD w Play Mode | postacie modularne | wizualny | PASS techniczny: bez zbroi 60 000 trójkątów ciała, częściowy 41 307, pełny 17 254; ART REVIEW REQUIRED | U09-MOD-TANKB |
+
+| CP024 DS 3 m na tronie | boss | Play Mode sampler | PASS: stopy na stopniu, dłoń–ostrze 0,22–0,36 m, intro wszystkie stany | U09-CHR-DS |
+
+| CP024 wysokości zapisanych prefabów | skala | skrypt Unity | 31 PASS · 15 PASS ESTIMATE · 7 ESTIMATE · 4 LOCKED · 0 FAIL | U09-HEIGHT-SSOT |
+
 
 
 ## Odbiór artystyczny i rozgrywka
@@ -2053,11 +2077,11 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 ## Nieobjęte testami
 
-- test-unity.ps1 dla U09: NOT RUN (na zamknięciu)
-
 - build gracza U09: NOT RUN
 
-- wydajność U09: NOT RUN
+- wydajność postaci modularnej (116k trójkątów): NOT RUN
+
+- odsłuch: nie dotyczy CP024
 
 ---
 
@@ -2065,7 +2089,7 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -2099,7 +2123,7 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -2148,6 +2172,10 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 | U09-D-HEIGHT-SSOT | 2026-12-10 | U09 | Kanoniczna tabela wysokości GD w Data/Races/race_heights.json jako jedyne źródło dla Unity, Blendera, generatorów i raportów | GD (tabela) · Claude Code (wdrożenie) | IMPLEMENTED | dwie niespójne tabele w CP022 |
 
 | U09-D-LATEST-ONLY | 2026-12-10 | U09 | Mr. Mak LATEST ONLY: jeden aktualny raport sprintu, historia wyłącznie na GitHubie | Właściciel | IMPLEMENTED | duplikaty i nieaktualne dane w raportach |
+
+| U09-D-CP023-GD | 2026-12-10 | U09 | GD REVIEW CP023: DS 3,00 m anatomicznie; HERO-TANK-B preferowany; P0 rzeczywista separacja wyposażenia; uczciwe raportowanie metryk | Game Director | zatwierdzona | ocena CP023 8/10 |
+
+| U09-D-MOD | 2026-12-10 | U09 | Bohater modularny: pełne ciało bazowe + osobne części na wspólnym szkielecie, maska ciała per część, ModularOutfit | Claude Code (wdrożenie dyrektywy GD) | IMPLEMENTED · ART REVIEW REQUIRED | GD: nie narzucać osobnego modelu na bohatera |
 
 
 
@@ -2213,7 +2241,7 @@ Odłożenie: rosnące ryzyko R-01
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -2299,7 +2327,7 @@ NOT AVAILABLE
 
 
 
-_Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-10T22:35:37+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -2350,6 +2378,8 @@ _Wygenerowano 2026-12-10T19:27:44+00:00 przez tools/report_intel.py z danych pro
 | U09-HEAD-JOINTS | GD REVIEW CP022 P0-3: stawy głowy krasnoluda, gargulca, lodowego konstruktu; rig dwugłowego ogra | ART REVIEW REQUIRED | broda krasnoluda jako osobna siatka | NOT AVAILABLE |
 
 | U09-HEIGHT-SSOT | GD REVIEW CP022: jedno źródło prawdy wysokości ras (M/K), anatomiczna i wizualna | COMPLETE (technicznie) | DS: decyzja GD | NOT AVAILABLE |
+
+| U09-MOD-TANKB | GD REVIEW CP023 P0: rzeczywista separacja wyposażenia – HERO-TANK-B jako wzorzec modularnego bohatera | ART REVIEW REQUIRED | hełm, broda, LOD, WeaponGrip, powielenie na 9 klas | Meshy HERO-TANK-B-BASE (45 kredytów) |
 
 
 

@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP023 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP024 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP023](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP023). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP024](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP024). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -22,11 +22,11 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![DSM · intro v5 w Sali Tronowej (PL)](video_sheets/ds_DSM_throne_intro_v5_PL.jpg)
 
-### CP023 · Play Mode BEFORE (góra) / AFTER (dół): hełm TANK-B, głowy, profile postawy
+### CP024 · HERO-TANK-B MOD w Play Mode: pełny | częściowy | bez zbroi
 
-`media/videos/rigrepair_CP023_BEFORE_AFTER_helmet_heads_posture.mp4`
+`media/videos/modular_CP024_MODULAR_TANK_B_states.mp4`
 
-![CP023 · Play Mode BEFORE (góra) / AFTER (dół): hełm TANK-B, głowy, profile postawy](video_sheets/rigrepair_CP023_BEFORE_AFTER_helmet_heads_posture.jpg)
+![CP024 · HERO-TANK-B MOD w Play Mode: pełny | częściowy | bez zbroi](video_sheets/modular_CP024_MODULAR_TANK_B_states.jpg)
 
 ## Obrazy
 
@@ -114,6 +114,10 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ### comparisons (20)
 
+**Death Sovereign 3,00 m na tronie BEFORE/AFTER** — Anatomicznie 3,000 m (ESTIMATE), wizualnie 3,027 m; stopy na stopniu, dłoń na rękojeści
+
+![Death Sovereign 3,00 m na tronie BEFORE/AFTER](comparisons/ds3m_DS_3m_throne_BEFORE_AFTER.jpg)
+
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
 ![NIGHT · DS HP vs gameplay 150k (zbliżenie)](comparisons/ds_hp_vs_r150k_close.jpg)
@@ -125,10 +129,6 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **Audyt wyposażenia: 35 modeli Meshy · rozciąganie przy obrocie głowy** — czerwony = krawędź rozciągnięta >10 %; korona p95 i barki p95 w podpisach
 
 ![Audyt wyposażenia: 35 modeli Meshy · rozciąganie przy obrocie głowy](comparisons/equipment_EQ_audit_head_board.jpg)
-
-**HERO-TANK-B hełm przy ruchu głowy BEFORE/AFTER (obrót, −35°, +30°)** — Przebicia 36/47/30/36 → 0; wada znana: rąbek naramiennika i fałdy napierśnika podążają za głową w skrajnych pozach
-
-![HERO-TANK-B hełm przy ruchu głowy BEFORE/AFTER (obrót, −35°, +30°)](comparisons/equipment_EQ_HERO-TANK-B_helmet_headmotion_BEFORE_AFTER.jpg)
 
 **HERO-TANK referencja | Meshy | Unity (ciało bez hełmu + hełm jako rekwizyt)** — plansza GD; głowa bez hełmu to nowy element do akceptacji (ART-004)
 
@@ -170,9 +170,17 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![NIGHT · GD ref | Meshy | Unity · przywódcy B](comparisons/gd_compare_GD_COMPARE_LEADERS_B.jpg)
 
-**Stawy głowy BEFORE/AFTER: LDR-DWARF, CRE-ICE-CONSTRUCT, CRE-GARGOYLE, LDR-OGRE (dwie głowy)** — Twarz krasnoluda nadal pęka na nosie (broda zrośnięta z twarzą) – wymaga osobnej siatki
+**HERO-TANK-B MOD · zbliżenia w animacji Idle** — Znane: szczelina naramiennik–kołnierz, nacięcie pod pachą, brzeg brody, płetwy na końcach kołnierza
 
-![Stawy głowy BEFORE/AFTER: LDR-DWARF, CRE-ICE-CONSTRUCT, CRE-GARGOYLE, LDR-OGRE (dwie głowy)](comparisons/rigrepair_CP023_HEAD_JOINTS_BEFORE_AFTER.jpg)
+![HERO-TANK-B MOD · zbliżenia w animacji Idle](comparisons/modular_CP024_MODULAR_TANK_B_closeups.jpg)
+
+**Segmentacja pancerza w Blenderze (15 części)** — Kopuła naramiennika odcięta po złotym obszyciu (mapa metallic)
+
+![Segmentacja pancerza w Blenderze (15 części)](comparisons/modular_CP024_MODULAR_TANK_B_segmentation.jpg)
+
+**HERO-TANK-B MOD · trzy stany (przód, 3/4, tył), ta sama kamera i światło** — ART REVIEW REQUIRED; hełm jeszcze nie dopasowany do nowej głowy
+
+![HERO-TANK-B MOD · trzy stany (przód, 3/4, tył), ta sama kamera i światło](comparisons/modular_CP024_MODULAR_TANK_B_three_states.jpg)
 
 **Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (1/3)** — Kolumna CP022 pokazuje wycofaną regresję twarzy; CP023: 0/35 modeli z gorszą twarzą lub koroną
 
@@ -185,14 +193,6 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (3/3)**
 
 ![Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (3/3)](comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_3of3.jpg)
-
-**Skala ras BEFORE/AFTER · kanoniczna tabela GD (race_heights.json)** — Wzrost anatomiczny bez hełmów i rogów; wysokość wizualna w heights_ssot_cp023.csv
-
-![Skala ras BEFORE/AFTER · kanoniczna tabela GD (race_heights.json)](comparisons/scale_SCALE_races_CP023_BEFORE_AFTER.jpg)
-
-**Bohaterowie, przywódcy, stwory · skala BEFORE/AFTER (CP023)** — ESTIMATE: CRYPT, elity w hełmach; DS – decyzja GD
-
-![Bohaterowie, przywódcy, stwory · skala BEFORE/AFTER (CP023)](comparisons/scale_SCALE_units_CP023_BEFORE_AFTER.jpg)
 
 ### concepts (7)
 

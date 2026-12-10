@@ -21,3 +21,4 @@ U09-SCALE,"GD REVIEW CP021: wysokości i proporcje wszystkich ras w finalnych pr
 U09-HELM-TANKB,GD REVIEW CP022 P0-1: hełm HERO-TANK-B nie przebija się przy pochyleniu głowy,ART REVIEW REQUIRED,osobne siatki naramienników i napierśnika (P0-4),
 U09-HEAD-JOINTS,"GD REVIEW CP022 P0-3: stawy głowy krasnoluda, gargulca, lodowego konstruktu; rig dwugłowego ogra",ART REVIEW REQUIRED,broda krasnoluda jako osobna siatka,
 U09-HEIGHT-SSOT,"GD REVIEW CP022: jedno źródło prawdy wysokości ras (M/K), anatomiczna i wizualna",COMPLETE (technicznie),DS: decyzja GD,
+U09-MOD-TANKB,GD REVIEW CP023 P0: rzeczywista separacja wyposażenia – HERO-TANK-B jako wzorzec modularnego bohatera,ART REVIEW REQUIRED,"hełm, broda, LOD, WeaponGrip, powielenie na 9 klas",Meshy HERO-TANK-B-BASE (45 kredytów)

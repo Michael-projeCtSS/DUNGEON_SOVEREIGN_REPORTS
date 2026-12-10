@@ -1,0 +1,361 @@
+# Handoff · U09 (W TOKU) · MONUMENTAL WORLD, CHARACTER PRODUCTION & VISUAL IDENTITY · 10.12.2026
+
+**Agent:** Claude Code (Opus 5.5).
+
+**Stan:** sprint w toku; NIE zamknięty. Lock sesji: `claude`.
+
+**Checkpointy (wypchnięte, origin/main zweryfikowany):**
+- `dae784f` (1);
+- `b91da2e` (2);
+- `8ca461a` (3: standard raportowania);
+- `2d7e865` (4: atmosfera);
+- `493fd8d` (5: rig DS);
+- `3fd9bdc` (6: wideo Play Mode);
+- `897e7e9` (7: peleryna DS v2, greatsword v2, WeaponGrip IK);
+- `8f106b3` (8: 16 animacji bossa);
+- `cdefa3f` (9: testy regresji HumanMale i DS, poprawka IK miecza wbitego);
+- `41c9eed` (10: DS na tronie, BossIntroSequence, głos B w scenie);
+- `0c3d673` (korekta raportowania: Mr. Mak, jeden generator, REVIEW.zip INTERIM);
+- `f141b52` (11: audyt animacji, AvatarTPose dla DS, decyzje właściciela);
+- `5184af7` (12: peleryna V3 A/B, usunięty blok między nogami, rig v3);
+- `7bcb92a` (13: Animation Factory, animacje DS V2, chwyt miecza ze szkieletu źródłowego);
+- `663b327` (14: korekta siatki DS, ciało v4 i peleryna V4);
+- `e89d9fe` (15: Character Factory V2, DSN v1);
+- `028d7d3` (16: Meshy, przywódcy i Crypt Lords z rigiem, stwory);
+- `cc61a86` (17: zbrojownia i drużyna Meshy, neutralne światło);
+- `d58e6f4` (18: Void Lord, raport nocny, hook paczki);
+- `31da5fa` (19: integracja DSM — materiał, peleryna Cloth, miecz, Death, Sala Tronowa);
+- `ee241f4` (20: krytyczna poprawka GD — dopasowanie peleryny DSM i bramka jakości animacji) + `cbf511a` (dane raportu CP020);
+- `973e0ab` (21: globalny standard wyposażenia — niezależna geometria, HeadgearMount, audyt 35 modeli, demo HERO-TANK) + `a9f9477` (dane raportu CP021).
+- `e00a050` (22: GD REVIEW CP021 — wspólny kontroler bohaterów, HeadPosture, korekta skali 35 prefabów, automatyczna naprawa sztywnych stref) + `eb90caf` (dane raportu CP022).
+- `f465b4f` (23: GD REVIEW CP022 — wycofanie wadliwej naprawy głowy i bramka v3, hełm HERO-TANK-B, stawy głowy, dwugłowy ogr, jedno źródło wysokości, profile HeadPosture, raporty LATEST ONLY) + `e774892` (dane raportu CP023).
+
+**Ostatnia publikacja:** GitHub Reports `U09-CP023` PASS (repo `DUNGEON_SOVEREIGN_REPORTS` PUBLICZNE decyzją właściciela, `LATEST.md`, galeria tylko bieżąca, Release `U09-CP023` z wideo `CP023_BEFORE_AFTER_helmet_heads_posture.mp4` + podgląd 480p, REVIEW.zip 26,8 MB / 251 plików, VIDEOS.zip 80,5 MB / 4 filmy). `report_intel` PACKAGE CONSISTENCY 0 ERROR / 0 WARN.
+
+**Plansze GD:** lokalnie w `.local/reference/gd/` (GD-ENV-001..004), poza repo.
+
+## NOCNA PRODUKCJA MESHY (10.12.2026, checkpointy 16–18)
+- **Zakres:** Meshy Premium przez MCP w ramach kredytów subskrypcji (bez doładowań, bez płatnego API poza abonamentem). Każde zadanie trafia do `reports/U09/data/meshy/meshy_ledger.jsonl`.
+- **Wynik:** 55 assetów, wszystkie ART REVIEW REQUIRED, bez ACCEPT_ART.
+  - Przywódcy ras: 12 (`LDR-*`).
+  - Crypt Lords: CRYPT-002..007, w tym Void Lord z ref6.
+  - Stwory: 12 (`CRE-*`).
+  - Zbrojownia: 17 rekwizytów (`ARM-*`).
+  - Drużyna U08 jako bohaterowie Meshy: 5 (`HERO-*`).
+  - Stan w Unity: zobacz `reports/U09/data/night/NIGHT_PRODUCTION_RESULTS.json` i `ASSET_MANIFEST.csv`.
+- **Potoki:**
+  - Postacie: referencje nano-banana-pro (przód i tył, T-pose, bez broni i długiej tkaniny) → `multi_image_to_3d` meshy-7 PBR → `check_rigging` → `rig_model` (mixamo, palce) → `tools/blender/u09_meshy_rig_extract.py` → `tools/unity/u09/U09LDR.cs` (`ImportKind`).
+  - Rekwizyty: `image_to_3d` meshy-7.1 + tekstura meshy-7 → `tools/unity/u09/U09ARM.cs`.
+- **Licencja:** wyniki Meshy nie są CC0. Źródła są w `.local/meshy/`, a binaria w Unity są w gitignore (`Art|Prefabs/Characters/{Leaders,Creatures,Heroes}`, `Art|Prefabs/Equipment/U09`). Warunki komercyjne sprawdza właściciel.
+- **Raport nocny:**
+  - `python tools/meshy/night_production_data.py U09` tworzy `reports/U09/data/night/*`;
+  - `python tools/meshy/night_report.py U09` tworzy samodzielny HTML w `reports/U09/review/night/`;
+  - `report_intel` kopiuje oba wyniki do paczki REVIEW.
+- **Do zrobienia (backlog):**
+  - separacja szat i peleryn jako osobnych siatek Cloth (LDR-HELF/WELF/UNDEAD, CRYPT-002/004/007, ARM-SHOULDERS);
+  - sockety broni;
+  - rig wraitha;
+  - skrzydła gargulca;
+  - palce TANK (kości bez nazw).
+
+## KONTYNUACJA U09 · INTEGRACJA DSM (10.12.2026, checkpoint 19)
+- **Dyrektywa:** „U09 CONTINUATION: INTEGRATION, ART POLISH & LIVING WORLD” (P0 Death Sovereign Meshy). Bez regeneracji ciała, peleryny i ostrza DS (0 kredytów Meshy w tym etapie; saldo 723).
+- **DSM = jeden prefab `PF_U09_DSM_Armed`** (lokalny, gitignore):
+  - ciało Meshy 150k z rigiem mixamo i palcami;
+  - peleryna HP zdecymowana do 14k: UV i haft 4K zachowane, skin na szkielet DSM (`tools/blender/u09_dsm_assemble.py`), Unity Cloth (`CapeClothRig`) z kapsułami ciała i sferą podłogi;
+  - miecz Meshy 24k + LOD1 na `WeaponGrip` (chwyt z klipów źródłowych);
+  - materiał v2 (`tools/art/u09_dsm_textures.py`): ciemna królewska stal, granat, srebrny ornament, lodowa emisja.
+- **Death:** `GroundContact` (runtime) skinuje na CPU próbkę wierzchołków ciała tylko w stanie Death i podnosi biodra do podłogi. Pomiar: min y ciała −0,04 m (przed: −0,30 m). Peleryna ląduje na podłodze (wcześniej znikała: Cloth bez kolizji). Dowód: `reports/U09/review/meshy/ds/DSM_v3_*`.
+- **Sala Tronowa z DSM:** lokalna scena `Scenes/Dungeon/U09_ThroneOfEternalWinter_DSM.unity` (gitignore; śledzona scena tronu zostaje z DS v2). Buduje ją `tools/unity/u09/U09ThroneDSM.cs` (`Setup(0.29, 53.26, 52.85, 0.3, 0.62)`).
+  - Siad: `GroundContact.lifts` unosi biodra o 0,29 m (tron wyższy niż krzesło klipu); `FootPlant` (IK dwóch kości) stawia stopy na stopniu.
+  - Wstanie: autorski `Boss_ThroneStand.anim` przez `AOC_U09_DSM.overrideController` (klip biblioteczny „Sitting” był statyczny). Koniec wstawania przechodzi w blokadę stóp, biodra 13,45 m = Idle, bez skoku. Miecz zostaje wbity (`WeaponGrip.plantWorldLock`), a korzeń schodzi 0,31 m na stopień.
+  - `BossIntroSequence`: nowe pola kroków `activate`/`deactivate`/`summon`/`moveTo`; crossfade w sekundach (`CrossFadeInFixedTime`).
+  - Timeline 36 s: 3 kwestie PL/EN (INTRO, PHASE, SUMMON), muzyka OST-003 z duckingiem, aura lodu, przywołanie 4 nieumarłych (`SummonGroup`, wynurzenie + błysk), Command, CombatStance.
+  - VFX: `PF_VFX_U09_FROSTAURA`, `PF_VFX_U09_SUMMON` (proceduralne, `U09ThroneDSM.BuildFrostVfx`).
+  - Filmy: `reports/U09/review/meshy/ds/DSM_throne_intro_{PL,EN}.mp4` i plansza `DSM_throne_intro_board.jpg`.
+- **Raportowanie (sekcja 9):**
+  - `tools/consistency_check.py` wykrywa sprzeczności intel ↔ fakty; wynik trafia do `report_intel` (`data/consistency.json`, tabela w 14_OPEN_TASKS);
+  - etapy assetów: source/optimized/imported/rigged/animated/tested/art;
+  - nazwa znanego miecza zastąpiona neutralnym określeniem w aktualnych dokumentach (bez przepisywania historii Git).
+- **Znane ograniczenia DSM:**
+  - na początku wstawania kolana unoszą się (~0,5 s);
+  - w szerokich ujęciach jasne światło sceny rozjaśnia zbroję;
+  - peleryna na neutralnej scenie szaroniebieska; do decyzji przyciemnienie bazy.
+- **Status:** ART REVIEW REQUIRED. ACCEPT_ART nadaje właściciel.
+
+## GD REVIEW CP022 · BRAMKA V3, HEŁM TANK-B, STAWY GŁOWY, WYSOKOŚCI, LATEST ONLY (10.12.2026, checkpoint 23)
+- **Ocena GD CP022: 7/10.** Wymagania P0 i tabela wysokości w `docs/DECISIONS.md` (wpis GD + wpis AGENT CP023).
+- **Wycofanie wadliwej naprawy głowy CP022.** Twarz była gorsza w 31/35 modeli. Trzy przyczyny w `Editor/RigidRegionRepair.cs`:
+  - wygładzanie przypinało tylko koronę;
+  - żuchwa i dolna twarz Meshy są ważone na obojczyki i Spine1 (chronione regułą barków);
+  - promień 0,75 długości głowy był za mały.
+  Poprawki: przypięcie wszystkich sztywnych wierzchołków, tryb 3 (R 1,1), ochrona tylko łańcucha ramienia, bez kości `*_twin`.
+- **Bramka v3** (`tools/unity/u09/U09RIG2.cs`): żadna strefa sztywna nie może się pogorszyć (> przed × 1,10 + 0,01); szyja przejmuje zgięcie tylko bez wzrostu szczytu.
+  - Wynik: 0/35 gorsza twarz lub korona. Głowa: 19 zastosowanych, 13 odrzuconych (wagi źródłowe), 2 niepotrzebne, 1 pominięta (GARGOYLE – fałszywe wykrycie). Płyty: 10.
+  - Mediany: korona 0,088 → 0,047, górna twarz 0,260 → 0,218, dolna 0,297 → 0,232.
+  - Dane `reports/U09/data/pose/rig_repair_v3.json`; plansze `CP023_RIG_GATE_V3_headturn_{1,2,3}of3.jpg` (źródło | CP022 | CP023).
+- **HERO-TANK-B hełm** (`tools/unity/u09/U09HELM.cs`, siatka `SK_HERO_TANK_B_HLM`, gitignore): maska podhełmowa + twarz sztywne z głową, pas szyi 0,30, ochrona barków i metalu.
+  - Przebicia widoczne (obrót A/B, −35°, +30°): 36/47/30/36 → 0. Dane `helmet_tank_b.json`.
+  - **Wada znana:** rąbek naramiennika i fałdy napierśnika podążają za głową w skrajnych pozach (zrośnięta geometria → osobne siatki, P0-4).
+- **Stawy głowy:** `tools/blender/u09_rig_head_fix.py` (move/twin) dla LDR-DWARF, CRE-GARGOYLE, CRE-ICE-CONSTRUCT; kopie oryginałów w `.local/u09/rigfix/backup/`. Twarz krasnoluda nadal pęka na nosie (broda zrośnięta; naprawa głowy odrzucona przez bramkę).
+  - LDR-OGRE: kości `HeadL_twin`/`HeadR_twin` + `Runtime/Characters/MultiHeadRig.cs` (25 % ruchu na głowie głównej, rozsynchronizowanie); test `U09MultiHeadRigTests`.
+- **Wysokości – jedno źródło prawdy:** `Data/Races/race_heights.json` → `RaceHeightTable` (runtime), `RaceHeightSync` (`Sync`, `For`; buildery `RaceStagingBuilder`, `U02CharacterBuilder`), `tools/local_ai/u03_produce.py`, `U09LDR`, `U09HGT2`.
+  - Dane ras zsynchronizowane (bez `Race_Dwarf` – praca innego agenta). Prefaby ±2 %; ESTIMATE: CRYPT-002…006, CRE-ARMORED-ELITE, CRE-UNDEAD-GUARD; DS bez zmian (decyzja GD); BODY-Dwarf nietknięty.
+  - Dane `heights_ssot_cp023.{csv,json}`; plansze `SCALE_{races,units}_CP023_BEFORE_AFTER.jpg`.
+- **HeadPosture:** `HeadPostureProfile` (Humanoid, SmallFolk, Brute, Creature, Boss) w `Data/Characters/HeadPosture/`, przypisane do 36 prefabów (`U09HPP.cs`). Korekta wygasa w Attack/Cast/Hit/Death i tagu `HeadFree`; `Hold`/`Release` dla dialogu. Testy `U09HeadPostureProfileTests` 3/3.
+- **Raporty LATEST ONLY:** `intel/latest.json`, pola `cp`/`status` w `media.json`, `intel/media_policy.json`, `data/checkpoints.json`; aliasy kategorii mediów; raport nocny wskazuje bieżące filmy. Link ART-005 naprawiony; różnica 0,02 PLN = suma zaokrąglonych wierszy (2130,22) vs total (2130,20), teraz brana z total.
+- **Wideo:** `reports/U09/review/rigrepair/CP023_BEFORE_AFTER_helmet_heads_posture.mp4` (Play Mode, BEFORE góra / AFTER dół; TANK-B, LDR-OGRE, LDR-HUMAN, CRE-FROST-KNIGHT; `U09CP23VID.cs`).
+- **Testy CP023:** test-unity 5/5 PASS (EditMode 125, PlayMode 7, konsola 0). Koszty: U09 1061,79 PLN (Opus) + 0,02 PLN (Haiku); CP023 ≈ 91,89 PLN; projekt 2222,09 PLN; faktyczny dodatkowy koszt API 0 PLN; Meshy 0 kredytów (saldo 587).
+- **Status:** ART REVIEW REQUIRED. ACCEPT_ART należy do właściciela.
+
+## GD REVIEW CP021 · RIG, POSTAWA GŁOWY, SKALA, SZTYWNE STREFY (10.12.2026, checkpoint 22)
+- **Kredyty Meshy (9):** saldo końcowe CP020 (723) odczytano o 09:38:12Z, 2 s przed trzema zadaniami `animate_model` DSM (Sit to Stand, Stand to Sit, Chair Sit Idle, 3 × 3 kredyty). Rejestr `reports/U09/data/meshy/meshy_ledger.jsonl` kończył się na CP019; uzupełniony o CP020 i CP021 (CP021 127 kredytów, saldo 587). CP022 nie użył Meshy.
+- **Pochylenie głowy:**
+  - Przyczyna: `AC_DS_Humanoid_Test` odtwarzał klipy `SK_OrcMale` na wszystkich ludzkich postaciach (głowa 38–47° w dół). Pozy bind są poprawne.
+  - Nowy `Animation/U09/AC_U09_Hero_Shared.controller` (te same stany i parametry) z kopiami klipów Quaternius UAL (CC0) w `Animation/U09/HeroShared/` z wypalonym rootem (oryginały obracają ciało o ~180°).
+  - `Runtime/Characters/HeadPosture.cs`: LateUpdate, zakres −20…+12°, 40 % korekty na szyję; testy `U09HeadPostureTests` 4/4.
+  - Wynik (17 postaci): Idle 38,3° → 11,8°, Attack 47,2° → 9,9°. Audyt: `tools/unity/u09/U09POSE.cs`, dane `reports/U09/data/pose/pose_audit_*.json`.
+  - Kontroler i `HeadPosture` przypisane do 35 prefabów Meshy (gitignore); `HeadPosture` także w DSM (kontroler DSM bez zmian). `U09LDR` robi to automatycznie przy imporcie.
+- **Skala:** `U09LDR` liczył wysokość z `Renderer.bounds` (AABB importera ~1,2× za duży), więc prefaby Meshy były za niskie o 6–47 %. `tools/unity/u09/U09HGT.cs` mierzy wypaloną siatkę (`Audit`, `FixScale`, `Board`); po korekcie odchyłka 0,0 %. Plansze `reports/U09/review/scale/SCALE_*_{BEFORE,AFTER}.jpg`.
+  - **Do decyzji:** dwie tabele wysokości (dane ras / `U09LDR` kontra M/K w `tools/local_ai/u03_produce.py`).
+- **Sztywne strefy:** `Editor/RigidRegionRepair.cs` + `tools/unity/u09/U09RIG.cs` (`Run`, `RunGate`, `RunHeadOff`), stills `U09RIGVIS.cs`.
+  - Wynik w `SK_<prefab>_EQR.asset` obok FBX; FBX nietknięte; idempotentne.
+  - Korona p95 mediana 0,102 → 0,000 (28/35 < 1 %); głowa 0,302 → 0,224; płyty barków (18 modeli) 0,236 → 0,090.
+  - Wizualne QA: naprawa głowy odrzucona dla HERO-TANK (broda) i LDR-DWARF (staw głowy przy szyi); oba mają naprawę barków. Dane `reports/U09/data/pose/rig_repair.json`.
+- **Dowody** (`reports/U09/review/rigrepair/`, gitignore): `CP022_BEFORE_AFTER_rig_head_scale.mp4` + `_contact.png` (Play Mode, BEFORE góra / AFTER dół), `RIG_REPAIR_heads_{1,2,3}of3.jpg`, `RIG_REPAIR_shoulders_{1,2}of2.jpg`, `RIG_REPAIR_closeups_BEFORE_AFTER.jpg`, `attempts/` (FAIL brody). Scena wideo `U09_RigRepairGate.unity` jest lokalna (`U09CP22VID.Stage/Record`).
+- **Standard:** `docs/CHARACTER_GEOMETRY_STANDARD.md`: naprawy wagami TYMCZASOWE; sekcje: naprawa sztywnych stref, kontrole rigu/skali/animacji, twarz (Jaw, oczy, 15 wizemów, `face_rig`).
+- **Testy CP022:** test-unity 5/5 PASS (EditMode 106, PlayMode 7, konsola 0). Koszty U09 969,90 PLN (Opus) + 0,02 PLN (Haiku); CP022 ≈ 50,7 PLN; projekt łącznie 2130,20 PLN; faktyczny dodatkowy koszt API 0 PLN.
+- **Status:** ART REVIEW REQUIRED (ruch, naprawy, skala); HERO-TANK-B nadal kandydat.
+
+## GLOBAL CHARACTER EQUIPMENT STANDARD · niezależna geometria wyposażenia (10.12.2026, checkpoint 21)
+- **Standard:** `docs/CHARACTER_GEOMETRY_STANDARD.md`, sekcja EQ.
+  - Klasy RIGID / SKINNED / CLOTH.
+  - Nakrycia głowy: osobna siatka na `Head` socket i kompletna głowa pod spodem.
+  - Progi EQ-GATE, kolejność napraw, podział elementów w produkcji Meshy, narzędzia.
+  - Wpisy także w ART.md, BACKLOG (lista napraw P1–P3) i DECISIONS.
+- **Runtime:**
+  - `HeadgearMount`: `Equip` / `Unequip` / `Swap`, `conflicts` (pełna część kontra wariant pod hełmem), `IsRigid`;
+  - `VisorHinge`;
+  - `EquipmentRigidity`;
+  - `Dev/HeadTurnProbe` (QA, opcja `restBase`).
+  - Testy `U09HeadgearTests` 4/4.
+- **Audyt (35 rigów Meshy):** `tools/blender/u09_equipment_audit.py` (Blender 5.3, `-- <out> <fbx...>`) i `tools/art/u09_equipment_classify.py`.
+  - Wynik: `reports/U09/data/equipment_audit.{csv,json}`, plansza `reports/U09/review/equipment/EQ_audit_head_board.jpg`.
+  - Nakrycia RIGID: 15 FAIL, 1 NEAR-RIGID (CRYPT-006 2,1 %), 0 PASS.
+  - Naramienniki: 17 FAIL (p95 10–41 %).
+- **Demo HERO-TANK:**
+  - **Próba w Blenderze** (FAIL): pod hełmem nie ma czaszki.
+  - **Ciało bez hełmu, v1** (multi-image): FAIL, skorupa hełmu z tyłu głowy. Plik v1 zachowany w `.local/meshy/equipment/HERO-TANK/`.
+  - **Ciało v2** (meshy-7.1, przód): referencja `.local/meshy/heroes/refs/HERO-TANK_nohelm_front.png`, rig `.local/meshy/heroes/rig/HERO-TANK-B.fbx`.
+  - **Hełm:** rekwizyt meshy-7.1 (`HELM_TANK_meshy.glb`), dopasowany przez `tools/blender/u09_helmet_fit.py` (0 przecięć, pitch 4°, mediana szczeliny 3,3 cm).
+  - **Unity:** `U09LDR.ImportKind("Heroes", …, "HERO-TANK-B")`, potem `U09EQ.Import`. Powstają `PF_U09_HERO_TANK_B` (z `HeadgearMount`) i `PF_U09_HELM_TANK`, wszystko w gitignore.
+  - **Scena:** `U09EQ.Stage`, następnie `Stills` i `Record`; `U09_EquipmentGate.unity` jest lokalna.
+  - **Koszt Meshy:** 3 × image-to-image, multi-image, 2 × image-to-3d, 2 × rig. Razem 127 kredytów z planu (saldo 714 → 587); nic nie dokupiono.
+- **Dowody** (`reports/U09/review/equipment/`):
+  - `EQ_HERO-TANK_BEFORE_AFTER_rest.jpg`, `EQ_HERO-TANK_BEFORE_AFTER_headturn.jpg`;
+  - `EQ_HERO-TANK_gate.mp4` i `_contact.png`;
+  - `attempts/` (2 × FAIL), `audit/` (rendery per model), `stills/`.
+- **Ograniczenia:**
+  - Mimika: NOT AVAILABLE (brak blendshape'ów i kości szczęki w modelach Meshy).
+  - HERO-TANK nie ma przyłbicy; `VisorHinge` sprawdzony tylko w teście.
+  - Naramienniki HERO-TANK-B nadal są wtopione (backlog P2).
+  - Wspólny `AC_DS_Humanoid_Test` na bohaterach Meshy mocno pochyla głowę w Idle / Attack / Cast. Błąd retargetu istniał wcześniej; segment obrotu głowy w wideo startuje dlatego z pozy spoczynkowej.
+  - Skala prefabów bohaterów z `U09LDR` liczona jest z bounds SkinnedMeshRenderer w edytorze (h0 2,0–2,25 zamiast 1,64), więc bohaterowie są niżsi niż `H`. Ten błąd też istniał wcześniej.
+- **Testy CP021:** test-unity 5/5 PASS (EditMode 102, PlayMode 7, konsola 0); `report_intel` 0 ERROR / 1 WARN (stary odnośnik ART-005); koszty U09 919,22 PLN (Opus) + 0,02 PLN (Haiku), łącznie projekt 2079,53 PLN, faktyczny dodatkowy koszt API 0 PLN.
+- **Status:** ART REVIEW REQUIRED. Właściciel akceptuje głowę bez hełmu (nowy element, ART-004), hełm RIGID oraz decyzję o zastąpieniu starego HERO-TANK.
+
+## KRYTYCZNA POPRAWKA GD · PELERYNA DSM + BRAMKA ANIMACJI (10.12.2026, checkpoint 20)
+- **Peleryna (bez regeneracji Meshy):** `tools/blender/u09_dsm_cape_refit.py` (Blender 5.3, `-- <body_rig.fbx> <cape_hp.fbx> <out> --theta_panel 104 --theta_hem 92`), wynik r3 → `Art/Characters/Unique/DeathSovereignM/SK_DSM_Full_Rig.fbx` (gitignore; poprzedni w `.local/u09/cape_refit/before/`).
+  - Kołnierz z klamrami na barkach i szyi, peleryna pod naramiennikami, panele poniżej bioder odchylone do tyłu, 14k tri.
+  - Mapa swobody Cloth (kolor R wierzchołków) wypiekana per unikalna pozycja cząstki (`tools/unity/u09/U09CapeRefit.cs` Reimport → Apply): 6798 cząstek, 1068 przypiętych, błąd kolejności 0,0000 (`U09CapeProbe`).
+  - `CapeClothRig`: kapsuły ramion (`armColliders`), `fitLimbs` (kapsuły kończyn nie zawierają spoczynkowych cząstek), `freedom`/`freedomPos`.
+- **Animacje:** własny kontroler `Animation/U09/AC_U09_DSM.controller` (`tools/unity/u09/U09DSMAnim.cs`: `Build`, `ImportMeshy`, `Finalize`, `GripKnees(0.10, 0.18, 0.34, 0.05)`); `AC_U09_DS_V2` bez zmian; `AOC_U09_DSM` bez nadpisań.
+  - Meshy Animation Library na rigu DSM (zadanie rigu `01a25d70…`, akcje 53/57/33, 9 kredytów): `Art/Animation/Library/Meshy/DSM/` (gitignore), źródła `.local/meshy/Death_Sovereign/anim/`, strip `tools/blender/u09_anim_strip.py`.
+  - ACCEPT_TECH: ThroneSit = Chair Sit Idle, ThroneStand = Sit to Stand, ThroneSitDown = Stand to Sit, Block = great sword blocking, bieg = chód ×1,6, Summon = OneHand, Speech/Command = PlantedOneHand.
+  - REJECT (z powodami w intel `animations.json`): Rest (teleport), statyczny „Sitting” (kolana), blocking (2)/(3), bieg z paczki magicznej, DrawSword (brak pochwy), PlantedOneHand w Summon.
+  - `WeaponGrip`: `plantHandLock`, `plantFollowKnees` + `plantKneeRef`, `plantOffset` / `plantOneHandOffset`, `plantBlendSpeed` 2,4, `Snap()`; `BossIntroSequence` snap chwytu przy cięciu, stan przemowy to `Speech` (wcześniej błędne `Boss_Speech`).
+  - Sala Tronowa: `U09ThroneDSM.Setup(0.25, 53.45, 52.97, 0.22, 0.42)`; korzeń przechodzi nad stopy w 4,05–5,6 s (stopy dryf <0,1 m).
+- **Bramka:** `tools/unity/u09/U09AnimGate.cs` (scena `U09DSN.Stage` → Play → `Run` → `Status`), arkusze `python tools/anim_gate_sheet.py <dir>`; wyniki g1–g4 w `.local/u09/anim_gate/`.
+- **Dowody** (`reports/U09/review/meshy/ds/`): `DSM_cape_fit_AB.jpg`, `DSM_cape_fit_closeups.jpg`, `DSM_beauty_seated_standing.jpg`, `DSM_stand_v4_v5_AB.jpg`, `DSM_throne_intro_v5_{PL,EN}.mp4`, `DSM_anim_review_reel.mp4`. Skrypty ujęć: `U09DSMShots.cs`, `U09DSMReel.cs`.
+- **Testy CP020:** test-unity 5/5 PASS (editor, kompilacja, EditMode, PlayMode, konsola); `report_intel` 0 ERROR / 1 WARN (stary odnośnik ART-005 w migawce ART).
+- **Ograniczenia:** metryka `knee_over_feet` myli stopy złączone z rozchodzeniem kolan (ocena wzrokowa na planszy AB); skoki harnessu na granicach segmentów; przejście wstanie→przemowa obniża biodra ~7 cm.
+- **Status:** ART REVIEW REQUIRED (peleryna r3, lista animacji, intro v5). ACCEPT_ART nadaje właściciel.
+
+## Zrobione w U09
+- **Necropolis Kit i biblioteka kamienia CC0:**
+  - 9 monumentów TRELLIS z izolowanych referencji;
+  - cztery lokacje GD: Gate v2, Throne v3 (warianty A/B/C), Bridge v2, Rotunda v2;
+  - NavMesh, kamery strategiczne i bohaterskie;
+  - przed/po tą samą kamerą w `reports/U09/unity/compare/`.
+- **Standard Production Intelligence:**
+  - `docs/REPORTING_STANDARD.md`;
+  - generator `python tools/report_intel.py U09`;
+  - dane ręczne w `reports/U09/intel/*.json`.
+- **Death Sovereign:**
+  - rig Humanoid: `tools/blender/u09_ds_rig.py` oraz `tools/unity/u09/U09DS.cs`;
+  - prefaby `PF_U09_DeathSovereign_v1_Rig(_Armed)`;
+  - animowany na tronie (Throne v3);
+  - wideo Play Mode: `reports/U09/unity/ds_rig/`.
+- **HumanMale:** wideo Play Mode potwierdza poprawne nogi. Zgięcie z U08 było artefaktem próbkowania edytora.
+- **Git:** audyt sekretów w historii (wynik w intel U09-GIT). Historii nie przepisywano, zgodnie z decyzją właściciela.
+
+- **Death Sovereign v2 (addendum):**
+  - osobna peleryna na kościach (CapeSpring);
+  - greatsword v2 z gripem, socketem i IK dwóch rąk (WeaponGrip, tryb Curve sterowany krzywymi klipów);
+  - 16 dedykowanych klipów `Boss_*` + `Boss_Locomotion`;
+  - DS siedzi na tronie w `U09_ThroneOfEternalWinter`; `BossIntroSequence`: wstaje → kwestia → moc → przywołanie, PL/EN.
+  - Wideo: `reports/U09/unity/{ds_v2,ds_boss_anim,throne_demo}/`. Wersja z muzyką tylko w `.local/u09/throne_demo/` (prawa nieustalone).
+- **Testy regresji PlayMode:** `U09CharacterRegressionPlayTests` 2/2 PASS.
+- **Raportowanie (korekta właściciela):**
+  - `python tools/report_intel.py U09 --all` aktualizuje Mr. Mak (zakładka U09 + karta z 21 sekcjami), REPORT.html, MD/JSON/CSV, ZIP i `reports/history/cumulative/`;
+  - paczka INTERIM: `exports/review/DUNGEON_SOVEREIGN_U09_REVIEW.zip` + `_VIDEOS.zip`;
+  - nowy plik `SESSION_BOOTSTRAP.md`.
+
+- **Korekta krytyczna animacji (decyzje właściciela 09.12: DS-CAPE-V2 i DS-ANIMATION mają REJECT_ART):**
+  - przyczyny i naprawy opisane w `docs/ANIMATION_AUDIT.md` (sekcja U09);
+  - `AvatarTPose` (Editor): referencja Avatara w pozie T, bez ruszania siatki;
+  - rig v3 (`SK_DeathSovereign_v3_Rig.fbx`, `--cape-v3 1`);
+  - prefaby `PF_U09_DeathSovereign_v3` (A: `CapeChain`) i `_v3_ClothB` (B: `CapeClothRig`, Unity Cloth);
+  - scena A/B `Scenes/Lab/U09_CapeAB.unity`; skrypt `tools/unity/u09/U09CapeAB.cs` (Build / Setup / Measure / Record);
+  - dane `reports/U09/data/cape_v3_ab.json`; filmy i plansze `reports/U09/unity/cape_v3/`.
+  - Scena tronu wciąż używa DS v2. Podmiana na v3 nastąpi po wyborze A/B przez właściciela i po animacjach V2.
+
+- **Kontynuacja U09 (decyzje właściciela w `docs/DECISIONS.md`, sekcja „U09 · kontynuacja”):**
+  - **Animation Factory:**
+    - `tools/anim_factory/` obejmuje `scan_fbx.py` (Blender, wznawialny), `build_catalog.py` i `install_library.py`;
+    - katalog: `art/animation_catalog.{json,csv}` oraz `_summary.json`, 713 klipów;
+    - surowe archiwa właściciela leżą w `.local/anim_sources/` i nie były ruszane;
+    - wypakowane pliki: `.local/anim_work/extracted/`.
+  - **Biblioteka Unity:**
+    - `Art/Animation/Library/` jest gitignorowana, bo Mixamo nie pozwala na redystrybucję;
+    - na nowej maszynie odtwarza ją `python tools/anim_factory/install_library.py`;
+    - stan: 202 FBX Humanoid, wszystkie Avatary poprawne.
+  - **DS V2:**
+    - kontroler `Animation/U09/AC_U09_DS_V2.controller` i prefab `PF_U09_DeathSovereign_v3_Anim` (wariant B, Unity Cloth);
+    - budowa: `tools/unity/u09/U09DSAnimV2.cs` (`Build(base prefab)`);
+    - wideo Play Mode z 4 widokami: `reports/U09/unity/ds_anim_v2/ds_v2_reel_4view.mp4`;
+    - przegląd stanów: `U09StateSheet.cs`; rolka: `U09DSReel.cs` (Stage → playmode → Record → Status).
+  - **Chwyt miecza:**
+    - oś liczona ze szkieletu źródłowego (`reports/U09/data/ds_anim_v2_grip.txt`);
+    - `WeaponGrip` dostał krzywą drugiej dłoni per stan oraz tryb `Rest`.
+  - **Znane braki DS V2:**
+    - brak klipu odłożenia i podniesienia miecza (przejście do `Rest` jest blendem 0,3 s);
+    - śmierć z mieczem w dłoni;
+    - bieg 5,86 m/s jest pochylonym sprintem;
+    - Throne v3 i `BossIntroSequence` wciąż używają DS v2 (podmiana jest następnym krokiem).
+- **Korekta krytyczna siatki DS (09.12.2026; DS-CAPE-V3-B REJECT_ART, DS-CAPE-V4 REQUIRED), checkpoint 14:**
+  - **Przyczyna znaleziona testem A**, czyli DS bez peleryny i bez Cloth:
+    - tkanina siedziała w ciele: płaty z ramion przewiązane w V2 do ud i łydek;
+    - stara skorupa peleryny była dociągnięta do kapsuł nóg (ciemne „kapsuły”);
+    - przy kostkach leżały płachty, a do tego boczne płaty i kolec przy bucie.
+  - **Ciało v4** (`tools/blender/u09_ds_cape.py --cape-v4 1`):
+    - audyt klas ścian w `.local/u09/ds_rig_v4/body_audit_v4.json`; usunięte ok. 40 tys. ścian;
+    - stopy, dłonie, głowa i nakolanniki chronione;
+    - tył nóg i pasa zrekonstruowany lokalnie.
+  - **Peleryna V4:**
+    - nowa siatka z własnym UV i proceduralną tkaniną;
+    - wagi tylko Spine2 i łańcuchy;
+    - Unity Cloth (`CapeClothRig`: kapsuły tułowia dopasowane do spoczynkowej peleryny, pas przypięcia w poprawnej przestrzeni).
+  - **Prefaby:** `PF_U09_DeathSovereign_v4_Rig`, `_v4`, `_v4_ClothB`, `_v4_Anim` (`AC_U09_DS_V2`).
+  - **Bieg:** Pro Magic „Standing Run Forward”, pochylenie 17,7° zamiast 30,1°.
+  - **Dowody:** `reports/U09/unity/ds_mesh_fix/`
+    - testy A/B/C+D przed i po (3 kamery z bliska);
+    - `CMP_*_before_after.mp4`;
+    - `BOARD_before_after_v3_v4.png`;
+    - audyt Blendera.
+  - **Narzędzia:** `tools/unity/u09/U09DSDiag.cs` (`Stage`/`RecordV`), `encode_reel.py`, `tools/blender/u09_ds_body_render.py`.
+  - **Standard globalny:** `docs/CHARACTER_GEOMETRY_STANDARD.md` (wpis w AGENTS.md).
+  - **Otwarte:**
+    - odbiór artystyczny właściciela;
+    - górny brzeg peleryny prosty;
+    - kolor i krój peleryny proceduralne, bez konceptu;
+    - brak klipu odkładania i podnoszenia miecza (przejście Rest 0,3 s);
+    - przy śmierci miecz zostaje w dłoni;
+    - dłonie: rig DS bez kości palców;
+    - scena tronu i `BossIntroSequence` nadal na DS v2.
+- **RESET pipeline'u postaci (decyzja właściciela 09.12.2026, `docs/DECISIONS.md`):**
+  - Statusy: DS-BODY-V4 i DS-CAPE-V4 mają REJECT_ART. Animation Factory, Unity Cloth, miecz i kierunek konceptu zostają.
+  - DS V4 jest w archiwum: fallback i porównanie, pliki i GUID nienaruszone.
+  - **Character Factory V2:** etapy i narzędzia opisane w `docs/CHARACTER_GEOMETRY_STANDARD.md`.
+- **Nowy DS (DSN v1), Character Factory V2, ART REVIEW REQUIRED:**
+  - **Referencje:**
+    - `tools/local_ai/u09_dsn_refs.py` na przewodniku pozy `tools/blender/u09_dsn_guide.py` (`--arms 20` = szersza poza A);
+    - plansza `reports/U09/review/dsn/refs/`.
+  - **Kandydaci:**
+    - 12 kandydatów 3D (A–L), `tools/local_ai/u09_dsn_mesh.py`;
+    - bramka `tools/blender/u09_geometry_gate.py` (spawanie szwów UV, automatyczne progi);
+    - plansza `reports/U09/review/dsn/DSN_candidates_board.png`, werdykty w `reports/U09/intel/dsn/candidates.json`.
+    - Wybrany kandydat: I (TRELLIS.2, ziarno 7).
+  - **Rig `tools/blender/u09_dsn_rig.py`:**
+    - 52 kości, w tym 30 kości palców, wagi geodezyjne, pionowy kręgosłup;
+    - pozy ekstremalne: `tools/blender/u09_dsn_posetest.py`, dowody w `reports/U09/review/dsn/pose/`.
+  - **Unity:**
+    - builder `tools/unity/u09/U09DSN.cs` (kopia w AgentScripts): Import / Stage / Record / Compare / PaletteB / Arm / RecordSword;
+    - assety w `Art/Characters/Unique/DeathSovereignN/` (tekstury 2K; 4K w `.local/u09/dsn/rig/DSN-I/_4k_*`);
+    - prefaby `PF_U09_DSN_v1_Body` (bez wyposażenia), `_ArmedBase`, `_Armed` (miecz v2 + WeaponGrip + RootMotionPolicy).
+  - **Chwyt miecza na nowym ciele:**
+    - `U09DSAnimV2.BuildKeepCtrl`: solver chwytu bez przebudowy kontrolera `AC_U09_DS_V2`, bo DS V4 trzyma referencję do jego GUID;
+    - raport `reports/U09/data/dsn_v1_grip.txt`.
+  - **Dowody:** `reports/U09/review/dsn/`
+    - `unity/DSN_v1_body_anim_no_equipment.mp4`;
+    - `unity/sword_v1` (test z mieczem);
+    - `compare/` (V4 kontra DSN, paleta A/B);
+    - `cape/DSN_cape_concepts_board.png` (12 koncepcji peleryny, ID N0F…V1B).
+  - **Ograniczenia (do oceny właściciela):**
+    - mniej detalu niż V4, tył z jednego widoku;
+    - rozciąganie pach w pozach powyżej ok. 110°;
+    - palce rękawic częściowo zrośnięte;
+    - krótki przedni płat.
+  - **Czeka na właściciela:**
+    - (1) ACCEPT_ART ciała DSN v1 albo kolejny przebieg referencji;
+    - (2) paleta A lub B;
+    - (3) wybór konceptu peleryny (ID z planszy). Siatkę Cloth peleryny buduje się dopiero po wyborze (ART-004).
+- **Quality Gate Warrior/Mage (W TOKU, niezweryfikowane wizualnie):**
+  - `tools/unity/u09/U09QualityGate.cs` (`BuildAll`) zbudował `PF_U09_QG_Warrior` (HeroTank, miecz i tarcza) i `PF_U09_QG_Mage` (HeroMage, kostur) oraz kontrolery `AC_U09_QG_{Warrior,Mage}`;
+  - chód i bieg są wybierane według zmierzonej prędkości do przodu: Warrior 1,63/3,73 m/s, Mage 1,74/3,95 m/s;
+  - rigi U08 nie mają kości palców, więc chwyt broni pochodzi z przybliżenia (oś dłoni). Wymaga sprawdzenia na arkuszu `.local/anim_work/qg_{Warrior,Mage}/states_00.png` i korekty;
+  - rekwizyty U07 (EQUIP-U07 REJECT_ART) pełnią wyłącznie rolę TECHNICAL PLACEHOLDER;
+  - nic z tego nie jest jeszcze zacommitowane w Unity (prefaby i kontrolery QG).
+- **Historyczne (stan sprzed checkpointu 16):** DSN v1 i DS V4 zarchiwizowane decyzją właściciela; ich decyzje nie są już otwarte.
+
+## BIEŻĄCE NASTĘPNE KROKI (po checkpoint 23, 10.12.2026)
+0. **Po GD REVIEW CP022:**
+   - P0-4: osobne siatki naramienników i napierśnika HERO-TANK-B, brody HERO-TANK i LDR-DWARF, koron LDR-*, hełmów elit;
+   - 13 głów odrzuconych przez bramkę v3: wagi żuchwy (obojczyki → Head/Neck) w Blenderze;
+   - kontrolery animacji per archetyp (AnimatorOverrideController) na bazie `AC_U09_Hero_Shared`;
+   - decyzja GD: DS 3 m anatomicznie czy wizualnie; pomiar bez hełmu dla CRYPT i elit (ESTIMATE);
+   - audyt i przebudowa baz ras (obie płcie), najpierw kilka ras;
+   - `AC_Library`: idle `Swim_Idle_Loop` do poprawy.
+1. **DSM:** czeka na ocenę właściciela/GD (peleryna r3, ACCEPT/REJECT animacji, intro v5, decyzja o biegu). Ewentualnie: rozkloszowanie peleryny po biegu/HeavyStrike, puszczenie ostrza przy śmierci, LOD1–3.
+2. **P1:**
+   - Void Lord i Crypt Lords z indywidualnym wyposażeniem i szatami Cloth;
+   - MODULAR_HERO z 9 klasami i drużyną 5;
+   - potwory i elity z AI;
+   - połączona nekropolia.
+3. **Postacie (ONE ART STYLE):**
+   - audyt bazowych modeli ras (obie płcie) w porównaniu z Meshy, z kategoriami RACIAL_LEADERS / CRYPT_LORDS / LEGENDARY_CHARACTERS / MMORPG_HEROES / BASE_RACES / CREATURES / ELITES / BOSSES / FAUNA / EQUIPMENT;
+   - nowe bazy tam, gdzie stare odstają; stare modele tylko jako LEGACY.
+4. **P2:**
+   - świat z atlasów referencyjnych;
+   - wydajność 5/40;
+   - build Windows.
+- **Nie ruszać:** WIP Dwarf/Troll i QG Warrior/Mage (niezacommitowane pliki).
+- **Checkpoint i zamknięcie** (każdy checkpoint):
+  1. czysta scena → `powershell -File tools/test-unity.ps1 -Out reports/U09/data/test-unity.json`;
+  2. `python tools/cost_tracking/cost_report.py --current U09`;
+  3. commit produkcyjny i push;
+  4. `python tools/report_intel.py U09 --all`: paczka, Mr. Mak, ZIP i kontrola spójności archiwów (`PACKAGE CONSISTENCY` musi mieć 0 ERROR);
+  5. commit danych raportu;
+  6. `python tools/publish_review.py U09 CPxxx`: prywatne repo raportów i GitHub Release;
+  7. HANDOFF;
+  8. `session.py end claude` tylko na końcu sesji.
+
+## Uwagi techniczne
+- **Wideo Play Mode:** `tools/unity/u09/U09PlayVideo.cs`, ffmpeg z WinGet.
+- **Ręczny `cam.Render` w Edit Mode:** wymaga `SkinnedMeshRenderer.forceMatrixRecalculationPerRender`.
+- **Niezwiązane zmiany do pominięcia w commitach:** w drzewie zostają zmiany `M_U07_ARM_*.mat` (Unity auto `_MainTex`) i Troll `.mat`. Nie commitować ich.
+
+---
+
+## Archiwum handoffów
+Poprzednie sprinty (historyczne, nie bieżące zadania): `docs/handoff/HANDOFF_U08.md` i wcześniejsze w historii Git.
