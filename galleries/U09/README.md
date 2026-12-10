@@ -1,6 +1,6 @@
-# Galeria U09 (aktualna po CP020)
+# Galeria U09 (aktualna po CP021)
 
-Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP020](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP020).
+Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP021](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP021).
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -147,6 +147,12 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP020
 `media/unity/ds_DSM_v3_armed_playmode.mp4`
 
 ![DSM v3 · Play Mode: chód, bieg, ataki, cast, przywołanie, śmierć](video_sheets/ds_DSM_v3_armed_playmode.jpg)
+
+### EQ-GATE HERO-TANK · BEFORE (lewo) / AFTER (prawo)
+
+`media/unity/equipment_EQ_HERO-TANK_gate.mp4`
+
+![EQ-GATE HERO-TANK · BEFORE (lewo) / AFTER (prawo)](video_sheets/equipment_EQ_HERO-TANK_gate.jpg)
 
 ### DSN v1 · obrót 360° (tekstura | bryła | siatka), bez peleryny i broni
 
@@ -536,7 +542,7 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP020
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (31)
+### comparisons (35)
 
 **DS · Avatar przed/po (Boss_CombatStance)** — ten sam klip
 
@@ -621,6 +627,22 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP020
 **DSN · 12 kandydatów 3D (A–L) i bramka geometrii** — werdykt automatyczny + wizualny
 
 ![DSN · 12 kandydatów 3D (A–L) i bramka geometrii](comparisons/dsn_DSN_candidates_board.jpg)
+
+**Audyt wyposażenia: 35 modeli Meshy · rozciąganie przy obrocie głowy** — czerwony = krawędź rozciągnięta >10 %; korona p95 i barki p95 w podpisach
+
+![Audyt wyposażenia: 35 modeli Meshy · rozciąganie przy obrocie głowy](comparisons/equipment_EQ_audit_head_board.jpg)
+
+**HERO-TANK BEFORE/AFTER · obrót głowy 40° / pochylenie 20° / przechył 10°** — BEFORE: metal hełmu gnie się z szyją; AFTER: hełm sztywny
+
+![HERO-TANK BEFORE/AFTER · obrót głowy 40° / pochylenie 20° / przechył 10°](comparisons/equipment_EQ_HERO-TANK_BEFORE_AFTER_headturn.jpg)
+
+**HERO-TANK BEFORE/AFTER · spoczynek (hełm wtopiony | hełm RIGID | bez hełmu)** — ta sama kamera i światło, Unity
+
+![HERO-TANK BEFORE/AFTER · spoczynek (hełm wtopiony | hełm RIGID | bez hełmu)](comparisons/equipment_EQ_HERO-TANK_BEFORE_AFTER_rest.jpg)
+
+**HERO-TANK referencja | Meshy | Unity (ciało bez hełmu + hełm jako rekwizyt)** — plansza GD; głowa bez hełmu to nowy element do akceptacji (ART-004)
+
+![HERO-TANK referencja | Meshy | Unity (ciało bez hełmu + hełm jako rekwizyt)](comparisons/equipment_EQ_HERO-TANK_ref_meshy_unity.jpg)
 
 **GD-ENV-001_comparison**
 
@@ -1232,11 +1254,19 @@ Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP020
 
 ![throne_v3_throne_C_hero_nave](environments/throne_v3_throne_C_hero_nave.jpg)
 
-### failed_attempts (6)
+### failed_attempts (8)
 
 **NIGHT · nieudana próba: ref tarczy Krypty v1 (nie jest tarczą)** — odrzucony, ponowiony z referencji tarczy Królestw
 
 ![NIGHT · nieudana próba: ref tarczy Krypty v1 (nie jest tarczą)](failed_attempts/armory_REF_crypt_shield.jpg)
+
+**FAIL · ciało bez hełmu v1 (multi-image)** — Meshy wygenerował skorupę hełmu z tyłu czaszki; powtórzone z jednego widoku (v2)
+
+![FAIL · ciało bez hełmu v1 (multi-image)](failed_attempts/attempts_HERO-TANK-B_v1_back_shell_FAIL.jpg)
+
+**FAIL · wycięcie hełmu w Blenderze** — pod skorupą hełmu nie ma czaszki - pusta, postrzępiona głowa; dlatego niezależna głowa + hełm
+
+![FAIL · wycięcie hełmu w Blenderze](failed_attempts/attempts_HERO-TANK_blender_helmet_cut_FAIL.jpg)
 
 **ds_rig_failed_side_cape_rule**
 

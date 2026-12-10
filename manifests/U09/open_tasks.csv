@@ -14,3 +14,4 @@ U09-REP,Standard raportowania Production Intelligence,IN PROGRESS,"integracja z 
 U09-PERF,Wydajność scenariuszy,NOT STARTED,całość,postacie w scenach
 U09-QA,Testy i paczka,PARTIAL,Pełny tools/test-unity.ps1 na koniec sprintu; build standalone; wydajność 5/40 jednostek.,
 U09-DSM-GATE,KRYTYCZNA POPRAWKA GD: dopasowanie peleryny DSM + bramka jakości animacji,ART REVIEW REQUIRED,"ACCEPT_ART właściciela: peleryna, wybrane animacje, intro v5",U09-CHR-DS
+U09-EQ-STD,"GLOBAL CHARACTER EQUIPMENT STANDARD: niezależna geometria wyposażenia (hełmy, klasy RIGID/SKINNED/CLOTH, EQ-GATE)",ART REVIEW REQUIRED,"P2: wagi nakryć głowy postaci niezdejmowalnych (15 modeli), naramienniki RIGID (17 modeli); P3: kaptury, czaszki; kolejne hełmy bohaterów według nowego pipeline","Meshy (kredyty z planu: 2x image-to-image przód/tył + 1 hełm, 1 multi-image + 1 image-to-3d ciała, 1 hełm, 2 rigi)"

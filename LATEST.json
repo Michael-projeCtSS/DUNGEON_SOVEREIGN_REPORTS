@@ -1,14 +1,14 @@
 {
   "sprint": "U09",
-  "checkpoint": "CP020",
+  "checkpoint": "CP021",
   "stage": "INTERIM / IN PROGRESS",
-  "published_utc": "2026-12-10T12:45:49+00:00",
-  "package_generated_utc": "2026-12-10T12:41:06+00:00",
-  "production_commit": "ee241f44b943971b60ae6ed1ec23cd3ae5e2f81d",
-  "production_commit_subject": "U09 checkpoint 20: DSM cape fit and animation quality gate (GD critical fix)",
+  "published_utc": "2026-12-10T14:13:58+00:00",
+  "package_generated_utc": "2026-12-10T14:11:06+00:00",
+  "production_commit": "973e0ab7acdc26b869f30837d1becd3bf09e3379",
+  "production_commit_subject": "U09 checkpoint 21: global character equipment standard (independent equipment geometry)",
   "game_repo": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN",
   "tests": {
-    "utc": "2026-12-10T10:12:32.8263279Z",
+    "utc": "2026-12-10T14:09:31.3154270Z",
     "steps": {
       "editor": {
         "status": "PASS",
@@ -20,7 +20,7 @@
       },
       "tests-editmode": {
         "status": "PASS",
-        "evidence": "98 passed, 0 failed"
+        "evidence": "102 passed, 0 failed"
       },
       "tests-playmode": {
         "status": "PASS",
@@ -39,8 +39,8 @@
     "package_warn": 1
   },
   "costs_pln": {
-    "hypothetical_api_value_sprint": 845.06,
-    "hypothetical_api_value_total": 2005.36,
+    "hypothetical_api_value_sprint": 919.24,
+    "hypothetical_api_value_total": 2079.54,
     "actual_extra_api_cost": 0.0,
     "note": "wartość hipotetyczna wg publicznego cennika API; faktyczny koszt: abonament, 0 PLN dodatkowo"
   },
@@ -50,11 +50,11 @@
   },
   "links": {
     "latest_md": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/LATEST.md",
-    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP020",
+    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP021",
     "gallery": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09/README.md",
-    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP020"
+    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP021"
   },
   "files_text": 58,
-  "gallery_images": 286,
-  "video_sheets": 36
+  "gallery_images": 292,
+  "video_sheets": 37
 }
