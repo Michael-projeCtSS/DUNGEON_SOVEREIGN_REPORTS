@@ -1,6 +1,6 @@
 # Dungeon Sovereign · U09 · CP020 · INTERIM / IN PROGRESS
 
-- **Opublikowano:** 2026-12-10T12:43:55+00:00
+- **Opublikowano:** 2026-12-10T12:45:49+00:00
 - **Commit produkcyjny:** `ee241f44b943971b60ae6ed1ec23cd3ae5e2f81d` — U09 checkpoint 20: DSM cape fit and animation quality gate (GD critical fix)
 - **Testy Unity:** 2026-12-10T10:12:32.8263279Z — editor PASS, csharp-compile PASS, tests-editmode PASS, tests-playmode PASS, console PASS
 - **Spójność:** intel 0 ERROR / 0 WARN; archiwa 0 ERROR / 1 WARN

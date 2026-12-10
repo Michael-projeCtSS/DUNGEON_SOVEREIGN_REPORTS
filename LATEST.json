@@ -2,7 +2,7 @@
   "sprint": "U09",
   "checkpoint": "CP020",
   "stage": "INTERIM / IN PROGRESS",
-  "published_utc": "2026-12-10T12:43:55+00:00",
+  "published_utc": "2026-12-10T12:45:49+00:00",
   "package_generated_utc": "2026-12-10T12:41:06+00:00",
   "production_commit": "ee241f44b943971b60ae6ed1ec23cd3ae5e2f81d",
   "production_commit_subject": "U09 checkpoint 20: DSM cape fit and animation quality gate (GD critical fix)",
