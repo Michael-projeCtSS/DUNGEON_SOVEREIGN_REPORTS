@@ -1,8 +1,14 @@
-# Galeria U09 · stan aktualny po CP025 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP026 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP025](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP025). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP026](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP026). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
+
+### CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry
+
+`media/videos/cp026_CP026_TANK_C_STATES.mp4`
+
+![CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry](video_sheets/cp026_CP026_TANK_C_STATES.jpg)
 
 ### DSM · reel przeglądu wybranych animacji
 
@@ -22,11 +28,11 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![DSM · intro v5 w Sali Tronowej (PL)](video_sheets/ds_DSM_throne_intro_v5_PL.jpg)
 
-### CP025 · HERO-TANK-C MOD w Play Mode: chód, bieg, cios, czar, trafienie, zmiana części, śmierć
+### CP026 · Vertical slice „Nekropolia” w Play Mode (×3)
 
-`media/videos/modular_c_CP025_MODULAR_TANK_C_states.mp4`
+`media/videos/slice_CP026_VERTICAL_SLICE_x3.mp4`
 
-![CP025 · HERO-TANK-C MOD w Play Mode: chód, bieg, cios, czar, trafienie, zmiana części, śmierć](video_sheets/modular_c_CP025_MODULAR_TANK_C_states.jpg)
+![CP026 · Vertical slice „Nekropolia” w Play Mode (×3)](video_sheets/slice_CP026_VERTICAL_SLICE_x3.jpg)
 
 ## Obrazy
 
@@ -112,7 +118,19 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (21)
+### comparisons (20)
+
+**CP026 · Kadry vertical slice** — Krąg nekromanty, Pan Kości (telegraf, przerwanie, faza), Król Śmierci, Sala Tronowa
+
+![CP026 · Kadry vertical slice](comparisons/cp026_CP026_SLICE_FRAMES.jpg)
+
+**BEFORE/AFTER · HERO-TANK-C CP025 → CP026 (przód, 3/4, bok, tył)** — Masa B (+4,2 cm tułów i kończyny), zbroja ponownie dopasowana, metal bez lustrzanych odbić
+
+![BEFORE/AFTER · HERO-TANK-C CP025 → CP026 (przód, 3/4, bok, tył)](comparisons/cp026_CP026_TANK_C_BEFORE_AFTER.jpg)
+
+**BEFORE/AFTER · materiały metalu HERO-TANK-C** — Gładkość metalu 0,52–0,74 → 0,32–0,40; polerowane krawędzie i ornamenty, brud we wgłębieniach
+
+![BEFORE/AFTER · materiały metalu HERO-TANK-C](comparisons/cp026_CP026_TANK_C_METAL_BEFORE_AFTER.jpg)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
@@ -165,22 +183,6 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **NIGHT · GD ref | Meshy | Unity · przywódcy B** — plansza porównawcza Game Directora
 
 ![NIGHT · GD ref | Meshy | Unity · przywódcy B](comparisons/gd_compare_GD_COMPARE_LEADERS_B.jpg)
-
-**HERO-TANK-C MOD · trzy stany (bez zbroi | częściowy | pełny), ta sama kamera i światło** — ART REVIEW REQUIRED
-
-![HERO-TANK-C MOD · trzy stany (bez zbroi | częściowy | pełny), ta sama kamera i światło](comparisons/modular_c_CP025_MODULAR_TANK_C_three_states.jpg)
-
-**BEFORE/AFTER: HERO-TANK-B MOD (CP024) → HERO-TANK-C MOD (CP025)** — Sylwetka C mniej masywna, inna twarz – decyzja właściciela
-
-![BEFORE/AFTER: HERO-TANK-B MOD (CP024) → HERO-TANK-C MOD (CP025)](comparisons/modular_c_CP025_TANK_B_vs_C_BEFORE_AFTER.jpg)
-
-**Blender: pozy akcji HERO-TANK-C** — Kontrola deformacji części w ruchu
-
-![Blender: pozy akcji HERO-TANK-C](comparisons/modular_c_CP025_TANK_C_blender_action.jpg)
-
-**Blender: dopasowanie części HERO-TANK-C (stany)** — Przed eksportem do Unity
-
-![Blender: dopasowanie części HERO-TANK-C (stany)](comparisons/modular_c_CP025_TANK_C_blender_states.jpg)
 
 **HERO-TANK-C MOD · głowa: broda, włosy, hełm (przód, 3/4, bok)** — Znane: ząbki czepca przy uszach, szczelina bokobrodów
 
