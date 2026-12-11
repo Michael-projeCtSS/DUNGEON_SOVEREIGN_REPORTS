@@ -22,11 +22,11 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![DSM · intro v5 w Sali Tronowej (PL)](video_sheets/ds_DSM_throne_intro_v5_PL.jpg)
 
-### CP024 · HERO-TANK-B MOD w Play Mode: pełny | częściowy | bez zbroi
+### CP025 · HERO-TANK-C MOD w Play Mode: chód, bieg, cios, czar, trafienie, zmiana części, śmierć
 
-`media/videos/modular_CP024_MODULAR_TANK_B_states.mp4`
+`media/videos/modular_c_CP025_MODULAR_TANK_C_states.mp4`
 
-![CP024 · HERO-TANK-B MOD w Play Mode: pełny | częściowy | bez zbroi](video_sheets/modular_CP024_MODULAR_TANK_B_states.jpg)
+![CP025 · HERO-TANK-C MOD w Play Mode: chód, bieg, cios, czar, trafienie, zmiana części, śmierć](video_sheets/modular_c_CP025_MODULAR_TANK_C_states.jpg)
 
 ## Obrazy
 
@@ -112,7 +112,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (19)
+### comparisons (21)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
@@ -166,17 +166,25 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![NIGHT · GD ref | Meshy | Unity · przywódcy B](comparisons/gd_compare_GD_COMPARE_LEADERS_B.jpg)
 
-**HERO-TANK-B MOD · zbliżenia w animacji Idle** — Znane: szczelina naramiennik–kołnierz, nacięcie pod pachą, brzeg brody, płetwy na końcach kołnierza
+**HERO-TANK-C MOD · trzy stany (bez zbroi | częściowy | pełny), ta sama kamera i światło** — ART REVIEW REQUIRED
 
-![HERO-TANK-B MOD · zbliżenia w animacji Idle](comparisons/modular_CP024_MODULAR_TANK_B_closeups.jpg)
+![HERO-TANK-C MOD · trzy stany (bez zbroi | częściowy | pełny), ta sama kamera i światło](comparisons/modular_c_CP025_MODULAR_TANK_C_three_states.jpg)
 
-**Segmentacja pancerza w Blenderze (15 części)** — Kopuła naramiennika odcięta po złotym obszyciu (mapa metallic)
+**BEFORE/AFTER: HERO-TANK-B MOD (CP024) → HERO-TANK-C MOD (CP025)** — Sylwetka C mniej masywna, inna twarz – decyzja właściciela
 
-![Segmentacja pancerza w Blenderze (15 części)](comparisons/modular_CP024_MODULAR_TANK_B_segmentation.jpg)
+![BEFORE/AFTER: HERO-TANK-B MOD (CP024) → HERO-TANK-C MOD (CP025)](comparisons/modular_c_CP025_TANK_B_vs_C_BEFORE_AFTER.jpg)
 
-**HERO-TANK-B MOD · trzy stany (przód, 3/4, tył), ta sama kamera i światło** — ART REVIEW REQUIRED; hełm jeszcze nie dopasowany do nowej głowy
+**Blender: pozy akcji HERO-TANK-C** — Kontrola deformacji części w ruchu
 
-![HERO-TANK-B MOD · trzy stany (przód, 3/4, tył), ta sama kamera i światło](comparisons/modular_CP024_MODULAR_TANK_B_three_states.jpg)
+![Blender: pozy akcji HERO-TANK-C](comparisons/modular_c_CP025_TANK_C_blender_action.jpg)
+
+**Blender: dopasowanie części HERO-TANK-C (stany)** — Przed eksportem do Unity
+
+![Blender: dopasowanie części HERO-TANK-C (stany)](comparisons/modular_c_CP025_TANK_C_blender_states.jpg)
+
+**HERO-TANK-C MOD · głowa: broda, włosy, hełm (przód, 3/4, bok)** — Znane: ząbki czepca przy uszach, szczelina bokobrodów
+
+![HERO-TANK-C MOD · głowa: broda, włosy, hełm (przód, 3/4, bok)](comparisons/modular_c_CP025_TANK_C_head_closeups.jpg)
 
 **Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (1/3)** — Kolumna CP022 pokazuje wycofaną regresję twarzy; CP023: 0/35 modeli z gorszą twarzą lub koroną
 

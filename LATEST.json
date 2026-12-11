@@ -2,10 +2,10 @@
   "sprint": "U09",
   "checkpoint": "CP025",
   "stage": "INTERIM / IN PROGRESS",
-  "published_utc": "2026-12-11T14:38:59+00:00",
-  "package_generated_utc": "2026-12-11T14:37:38+00:00",
-  "production_commit": "1c7af69141a7a840764e08dd94386cd1ad8d0eb9",
-  "production_commit_subject": "U09 checkpoint 25: modular HERO-TANK-C pipeline (independent Meshy parts, beard, hair), helmet hides hair, LowerFace jaw fix, LOD, tank combat AOC, Animation Factory QA of 312 clips, U05 flaky fix",
+  "published_utc": "2026-12-11T14:41:00+00:00",
+  "package_generated_utc": "2026-12-11T14:39:57+00:00",
+  "production_commit": "88a98cd5a999c0a6094272f3615b9eef99631602",
+  "production_commit_subject": "U09 CP025: report data (latest CP025, Mr. Mak tab U09-CP025, project overview, costs, history)",
   "game_repo": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN",
   "tests": {
     "utc": "2026-12-11T01:10:21.8006036Z",
@@ -207,6 +207,6 @@
     "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP025"
   },
   "files_text": 61,
-  "gallery_images": 117,
+  "gallery_images": 119,
   "video_sheets": 4
 }

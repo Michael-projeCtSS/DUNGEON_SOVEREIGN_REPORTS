@@ -1,6 +1,6 @@
 # Roadmap & Dependency Map · U09
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 ## Zakończone
 - S00–S01 Godot (archiwum)

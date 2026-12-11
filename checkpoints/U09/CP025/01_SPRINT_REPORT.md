@@ -1,6 +1,6 @@
 # Sprint Requirements Traceability · U09
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 | ID | Cel | Priorytet | Status | Wykonane prace | Dowody | Testy | Ograniczenia | Pozostało | Zależności |
 |---|---|---|---|---|---|---|---|---|---|
@@ -37,6 +37,7 @@ _Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych pro
 ## Commity
 | Hash | Data | Opis |
 |---|---|---|
+| 88a98cd | 2026-12-11 | U09 CP025: report data (latest CP025, Mr. Mak tab U09-CP025, project overview, costs, history) |
 | 1c7af69 | 2026-12-11 | U09 checkpoint 25: modular HERO-TANK-C pipeline (independent Meshy parts, beard, hair), helmet hides hair, LowerFace jaw fix, LOD, tank combat AOC, Animation Factory QA of 312 clips, U05 flaky fix |
 | f5a230b | 2026-12-11 | U09 CP025 (part 1): Mr. Mak redesign - one checkpoint = one tab, project overview, visual model catalogue; ModularOutfit readable-body fix |
 | 591d56b | 2026-12-10 | U09 CP024: handoff and publication record |

@@ -1,6 +1,6 @@
 # Aktualny stan projektu · U09
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 ## Stan bieżący
 W toku (INTERIM, po checkpoint 23). Gotowe: kit NK_* (33 moduły), 9 monumentów TRELLIS z Mesh LOD, cztery sceny GD z NavMesh; Death Sovereign: rig, 24 stany animacji, wersja Meshy (DSM) z peleryną Cloth, mieczem WeaponGrip, śmiercią na podłodze i intro w Sali Tronowej (PL/EN, aura, przywołanie); produkcja Meshy: 12 przywódców ras, Crypt Lords 002–007 (w tym Void Lord), 11 stworów, 17 elementów zbrojowni, drużyna 5 bohaterów — w Unity z rigiem (ART REVIEW REQUIRED); Animation Factory (202 klipy). Nie rozpoczęte: MODULAR_HERO 9 klas, AI potworów, połączony loch, pomiary wydajności U09, build Windows U09.

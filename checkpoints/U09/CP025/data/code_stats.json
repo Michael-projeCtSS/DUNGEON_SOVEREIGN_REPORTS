@@ -1,5 +1,5 @@
 {
- "tracked_files": 6186,
+ "tracked_files": 6187,
  "by_area": [
   {
    "area": "Unity Runtime C#",
@@ -52,7 +52,7 @@
   ".png": 742,
   ".webp": 449,
   ".mat": 441,
-  ".json": 419,
+  ".json": 420,
   ".prefab": 235,
   ".fbx": 214,
   ".cs": 204,

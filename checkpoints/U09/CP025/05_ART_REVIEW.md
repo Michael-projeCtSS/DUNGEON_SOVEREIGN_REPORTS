@@ -1,6 +1,6 @@
 # Art Production Report · U09
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 | Kategoria | Etap | Liczba |
 |---|---|---|
@@ -353,7 +353,7 @@ Brakuje:
 - efigie na sarkofagach w detalu planszy
 
 
-## Media (167)
+## Media (169)
 - [Referencja GD · GD-ENV-001 Brama Upadłych Królów](media/references/gd_GD-ENV-001_GateOfFallenKings.webp) — references
 - [Referencja GD · GD-ENV-002 Sala Tronowa Wiecznej Zimy](media/references/gd_GD-ENV-002_ThroneOfEternalWinter.webp) — references
 - [Referencja GD · GD-ENV-003 Most Żałobników](media/references/gd_GD-ENV-003_BridgeOfMourners.webp) — references
@@ -454,10 +454,12 @@ Brakuje:
 - [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (1/3)](media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_1of3.webp) — comparisons
 - [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (2/3)](media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_2of3.webp) — comparisons
 - [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (3/3)](media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_3of3.webp) — comparisons
-- [CP024 · HERO-TANK-B MOD w Play Mode: pełny | częściowy | bez zbroi](media/videos/modular_CP024_MODULAR_TANK_B_states.mp4) — videos
-- [HERO-TANK-B MOD · trzy stany (przód, 3/4, tył), ta sama kamera i światło](media/comparisons/modular_CP024_MODULAR_TANK_B_three_states.webp) — comparisons
-- [HERO-TANK-B MOD · zbliżenia w animacji Idle](media/comparisons/modular_CP024_MODULAR_TANK_B_closeups.webp) — comparisons
-- [Segmentacja pancerza w Blenderze (15 części)](media/comparisons/modular_CP024_MODULAR_TANK_B_segmentation.webp) — comparisons
+- [CP025 · HERO-TANK-C MOD w Play Mode: chód, bieg, cios, czar, trafienie, zmiana części, śmierć](media/videos/modular_c_CP025_MODULAR_TANK_C_states.mp4) — videos
+- [HERO-TANK-C MOD · trzy stany (bez zbroi | częściowy | pełny), ta sama kamera i światło](media/comparisons/modular_c_CP025_MODULAR_TANK_C_three_states.webp) — comparisons
+- [BEFORE/AFTER: HERO-TANK-B MOD (CP024) → HERO-TANK-C MOD (CP025)](media/comparisons/modular_c_CP025_TANK_B_vs_C_BEFORE_AFTER.webp) — comparisons
+- [HERO-TANK-C MOD · głowa: broda, włosy, hełm (przód, 3/4, bok)](media/comparisons/modular_c_CP025_TANK_C_head_closeups.webp) — comparisons
+- [Blender: dopasowanie części HERO-TANK-C (stany)](media/comparisons/modular_c_CP025_TANK_C_blender_states.webp) — comparisons
+- [Blender: pozy akcji HERO-TANK-C](media/comparisons/modular_c_CP025_TANK_C_blender_action.webp) — comparisons
 - [bridge_v2 · bridge_cine_colossus](media/environments/bridge_v2_bridge_cine_colossus.webp) — environments
 - [bridge_v2 · bridge_cine_mourner](media/environments/bridge_v2_bridge_cine_mourner.webp) — environments
 - [bridge_v2 · bridge_exterior_wide](media/environments/bridge_v2_bridge_exterior_wide.webp) — environments

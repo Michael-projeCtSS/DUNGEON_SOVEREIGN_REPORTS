@@ -1,8 +1,8 @@
 # Co nowego · CP025 · U09
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
-Aktualizacja 2026-12-11T14:37:38+00:00; poprzedni checkpoint CP024. LATEST ONLY: stan bieżący, historia w repozytorium raportów.
+Aktualizacja 2026-12-11T14:39:57+00:00; poprzedni checkpoint CP024. LATEST ONLY: stan bieżący, historia w repozytorium raportów.
 
 ## Wykonano od poprzedniego checkpointu
 - Nowe ciało bazowe HERO-TANK-C (Meshy obraz → model → rig) w średniowiecznej odzieży bazowej: przeszywanica, spodnie, buty
@@ -57,4 +57,10 @@ NOT AVAILABLE
 - Biblioteki animacji młota i naprawa klipów WARN/FAIL z audytu
 - Nekropolia połączona (Plac → Brama → Wielka Hala → Most → Ossuarium → Krypta → Sala Tronowa) i vertical slice drużyny 5 bohaterów
 
-## Nowe modele, grafiki i nagrania (0)
+## Nowe modele, grafiki i nagrania (6)
+- [CP025 · HERO-TANK-C MOD w Play Mode: chód, bieg, cios, czar, trafienie, zmiana części, śmierć](media/videos/modular_c_CP025_MODULAR_TANK_C_states.mp4) — videos
+- [HERO-TANK-C MOD · trzy stany (bez zbroi | częściowy | pełny), ta sama kamera i światło](media/comparisons/modular_c_CP025_MODULAR_TANK_C_three_states.webp) — comparisons
+- [BEFORE/AFTER: HERO-TANK-B MOD (CP024) → HERO-TANK-C MOD (CP025)](media/comparisons/modular_c_CP025_TANK_B_vs_C_BEFORE_AFTER.webp) — comparisons
+- [HERO-TANK-C MOD · głowa: broda, włosy, hełm (przód, 3/4, bok)](media/comparisons/modular_c_CP025_TANK_C_head_closeups.webp) — comparisons
+- [Blender: dopasowanie części HERO-TANK-C (stany)](media/comparisons/modular_c_CP025_TANK_C_blender_states.webp) — comparisons
+- [Blender: pozy akcji HERO-TANK-C](media/comparisons/modular_c_CP025_TANK_C_blender_action.webp) — comparisons

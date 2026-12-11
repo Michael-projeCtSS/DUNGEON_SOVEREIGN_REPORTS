@@ -2,8 +2,8 @@
 
 _Stan bieżący (LATEST ONLY): najpierw „Co nowego”, potem aktualny stan. Historia: [checkpoints/U09](checkpoints/U09) i Releases._
 
-- **Opublikowano:** 2026-12-11T14:38:59+00:00
-- **Commit produkcyjny:** `1c7af69141a7a840764e08dd94386cd1ad8d0eb9` — U09 checkpoint 25: modular HERO-TANK-C pipeline (independent Meshy parts, beard, hair), helmet hides hair, LowerFace jaw fix, LOD, tank combat AOC, Animation Factory QA of 312 clips, U05 flaky fix
+- **Opublikowano:** 2026-12-11T14:41:00+00:00
+- **Commit produkcyjny:** `88a98cd5a999c0a6094272f3615b9eef99631602` — U09 CP025: report data (latest CP025, Mr. Mak tab U09-CP025, project overview, costs, history)
 - **Testy Unity:** 2026-12-11T01:10:21.8006036Z — editor PASS, csharp-compile PASS, tests-editmode PASS, tests-playmode PASS, console PASS
 - **Spójność:** intel 0 ERROR / 0 WARN; archiwa 0 ERROR / 0 WARN
 - **Koszty (PLN):** U09 1332.81 (hipotetyczna wartość tokenów), projekt 2493.1; faktyczny dodatkowy koszt API 0
@@ -15,11 +15,11 @@ _Stan bieżący (LATEST ONLY): najpierw „Co nowego”, potem aktualny stan. Hi
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
-Aktualizacja 2026-12-11T14:37:38+00:00; poprzedni checkpoint CP024. LATEST ONLY: stan bieżący, historia w repozytorium raportów.
+Aktualizacja 2026-12-11T14:39:57+00:00; poprzedni checkpoint CP024. LATEST ONLY: stan bieżący, historia w repozytorium raportów.
 
 
 
@@ -129,7 +129,19 @@ NOT AVAILABLE
 
 
 
-## Nowe modele, grafiki i nagrania (0)
+## Nowe modele, grafiki i nagrania (6)
+
+- [CP025 · HERO-TANK-C MOD w Play Mode: chód, bieg, cios, czar, trafienie, zmiana części, śmierć](checkpoints/U09/CP025/media/videos/modular_c_CP025_MODULAR_TANK_C_states.mp4) — videos
+
+- [HERO-TANK-C MOD · trzy stany (bez zbroi | częściowy | pełny), ta sama kamera i światło](checkpoints/U09/CP025/media/comparisons/modular_c_CP025_MODULAR_TANK_C_three_states.webp) — comparisons
+
+- [BEFORE/AFTER: HERO-TANK-B MOD (CP024) → HERO-TANK-C MOD (CP025)](checkpoints/U09/CP025/media/comparisons/modular_c_CP025_TANK_B_vs_C_BEFORE_AFTER.webp) — comparisons
+
+- [HERO-TANK-C MOD · głowa: broda, włosy, hełm (przód, 3/4, bok)](checkpoints/U09/CP025/media/comparisons/modular_c_CP025_TANK_C_head_closeups.webp) — comparisons
+
+- [Blender: dopasowanie części HERO-TANK-C (stany)](checkpoints/U09/CP025/media/comparisons/modular_c_CP025_TANK_C_blender_states.webp) — comparisons
+
+- [Blender: pozy akcji HERO-TANK-C](checkpoints/U09/CP025/media/comparisons/modular_c_CP025_TANK_C_blender_action.webp) — comparisons
 
 ---
 
@@ -137,7 +149,7 @@ NOT AVAILABLE
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -276,7 +288,7 @@ Częściowo zgodny. Sprint buduje monumentalną skalę i tożsamość wizualną 
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -349,6 +361,8 @@ _Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych pro
 | Hash | Data | Opis |
 
 |---|---|---|
+
+| 88a98cd | 2026-12-11 | U09 CP025: report data (latest CP025, Mr. Mak tab U09-CP025, project overview, costs, history) |
 
 | 1c7af69 | 2026-12-11 | U09 checkpoint 25: modular HERO-TANK-C pipeline (independent Meshy parts, beard, hair), helmet hides hair, LowerFace jaw fix, LOD, tank combat AOC, Animation Factory QA of 312 clips, U05 flaky fix |
 
@@ -444,7 +458,7 @@ _Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych pro
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -546,7 +560,7 @@ Skala: 0 NOT STARTED, 1 DESIGN ONLY, 2 PROTOTYPE, 3 FUNCTIONAL FOUNDATION, 4 INT
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -678,7 +692,7 @@ Brak szacunków czasu: tempo zależy od dostępności GPU i decyzji właściciel
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -712,7 +726,7 @@ Częściowo zgodny. Sprint buduje monumentalną skalę i tożsamość wizualną 
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -1418,7 +1432,7 @@ Brakuje:
 
 
 
-## Media (167)
+## Media (169)
 
 - [Referencja GD · GD-ENV-001 Brama Upadłych Królów](checkpoints/U09/CP025/media/references/gd_GD-ENV-001_GateOfFallenKings.webp) — references
 
@@ -1620,13 +1634,17 @@ Brakuje:
 
 - [Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (3/3)](checkpoints/U09/CP025/media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_3of3.webp) — comparisons
 
-- [CP024 · HERO-TANK-B MOD w Play Mode: pełny | częściowy | bez zbroi](checkpoints/U09/CP025/media/videos/modular_CP024_MODULAR_TANK_B_states.mp4) — videos
+- [CP025 · HERO-TANK-C MOD w Play Mode: chód, bieg, cios, czar, trafienie, zmiana części, śmierć](checkpoints/U09/CP025/media/videos/modular_c_CP025_MODULAR_TANK_C_states.mp4) — videos
 
-- [HERO-TANK-B MOD · trzy stany (przód, 3/4, tył), ta sama kamera i światło](checkpoints/U09/CP025/media/comparisons/modular_CP024_MODULAR_TANK_B_three_states.webp) — comparisons
+- [HERO-TANK-C MOD · trzy stany (bez zbroi | częściowy | pełny), ta sama kamera i światło](checkpoints/U09/CP025/media/comparisons/modular_c_CP025_MODULAR_TANK_C_three_states.webp) — comparisons
 
-- [HERO-TANK-B MOD · zbliżenia w animacji Idle](checkpoints/U09/CP025/media/comparisons/modular_CP024_MODULAR_TANK_B_closeups.webp) — comparisons
+- [BEFORE/AFTER: HERO-TANK-B MOD (CP024) → HERO-TANK-C MOD (CP025)](checkpoints/U09/CP025/media/comparisons/modular_c_CP025_TANK_B_vs_C_BEFORE_AFTER.webp) — comparisons
 
-- [Segmentacja pancerza w Blenderze (15 części)](checkpoints/U09/CP025/media/comparisons/modular_CP024_MODULAR_TANK_B_segmentation.webp) — comparisons
+- [HERO-TANK-C MOD · głowa: broda, włosy, hełm (przód, 3/4, bok)](checkpoints/U09/CP025/media/comparisons/modular_c_CP025_TANK_C_head_closeups.webp) — comparisons
+
+- [Blender: dopasowanie części HERO-TANK-C (stany)](checkpoints/U09/CP025/media/comparisons/modular_c_CP025_TANK_C_blender_states.webp) — comparisons
+
+- [Blender: pozy akcji HERO-TANK-C](checkpoints/U09/CP025/media/comparisons/modular_c_CP025_TANK_C_blender_action.webp) — comparisons
 
 - [bridge_v2 · bridge_cine_colossus](checkpoints/U09/CP025/media/environments/bridge_v2_bridge_cine_colossus.webp) — environments
 
@@ -1760,7 +1778,7 @@ Brakuje:
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -1782,7 +1800,7 @@ _Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych pro
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -1794,7 +1812,7 @@ NOT RUN: brak pomiarów w intel/performance.json
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -1896,7 +1914,7 @@ Koszt wg obszaru: NOT AVAILABLE — logi tokenów nie są tagowane obszarem prod
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -2000,7 +2018,7 @@ Liczba linii nie jest miarą jakości ani postępu funkcjonalnego.
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -2113,7 +2131,7 @@ _Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych pro
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -2149,7 +2167,7 @@ _Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych pro
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -2267,7 +2285,7 @@ Odłożenie: rosnące ryzyko R-01
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 
@@ -2353,7 +2371,7 @@ NOT AVAILABLE
 
 
 
-_Wygenerowano 2026-12-11T14:37:38+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+_Wygenerowano 2026-12-11T14:39:57+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
 
 
 

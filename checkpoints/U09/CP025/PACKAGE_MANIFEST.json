@@ -1,12 +1,12 @@
 {
  "sprint": "U09",
  "stage": "INTERIM / IN PROGRESS",
- "generated_utc": "2026-12-11T14:37:38+00:00",
+ "generated_utc": "2026-12-11T14:39:57+00:00",
  "generator": "tools/report_intel.py",
  "git": {
-  "production_commit": "1c7af69141a7a840764e08dd94386cd1ad8d0eb9",
-  "production_commit_date": "2026-12-11T02:13:56+01:00",
-  "production_commit_subject": "U09 checkpoint 25: modular HERO-TANK-C pipeline (independent Meshy parts, beard, hair), helmet hides hair, LowerFace jaw fix, LOD, tank combat AOC, Animation Factory QA of 312 clips, U05 flaky fix",
+  "production_commit": "88a98cd5a999c0a6094272f3615b9eef99631602",
+  "production_commit_date": "2026-12-11T15:38:44+01:00",
+  "production_commit_subject": "U09 CP025: report data (latest CP025, Mr. Mak tab U09-CP025, project overview, costs, history)",
   "uncommitted_files": 33,
   "note": "raport zbudowany z tego commitu produkcyjnego; niezatwierdzone pliki to dane raportu albo cudze zmiany lokalne"
  },
@@ -154,13 +154,13 @@
   },
   {
    "path": "00_WHATS_NEW.md",
-   "bytes": 4560,
+   "bytes": 5463,
    "purpose": "raport / dokument",
    "source": "tools/report_intel.py"
   },
   {
    "path": "01_SPRINT_REPORT.md",
-   "bytes": 30039,
+   "bytes": 30162,
    "purpose": "raport / dokument",
    "source": "tools/report_intel.py"
   },
@@ -184,7 +184,7 @@
   },
   {
    "path": "05_ART_REVIEW.md",
-   "bytes": 99245,
+   "bytes": 99579,
    "purpose": "raport / dokument",
    "source": "tools/report_intel.py"
   },
@@ -274,7 +274,7 @@
   },
   {
    "path": "data/commits.json",
-   "bytes": 7206,
+   "bytes": 7373,
    "purpose": "dane maszynowe",
    "source": "tools/report_intel.py"
   },
@@ -298,7 +298,7 @@
   },
   {
    "path": "data/media_legacy.json",
-   "bytes": 52115,
+   "bytes": 53391,
    "purpose": "dane maszynowe",
    "source": "tools/report_intel.py"
   },
@@ -957,22 +957,34 @@
    "source": "reports/U09/review/meshy/gd_compare/GD_COMPARE_LEADERS_B.png"
   },
   {
-   "path": "media/comparisons/modular_CP024_MODULAR_TANK_B_closeups.webp",
-   "bytes": 102072,
+   "path": "media/comparisons/modular_c_CP025_MODULAR_TANK_C_three_states.webp",
+   "bytes": 42354,
    "purpose": "materiały wizualne/audio",
-   "source": "reports/U09/review/modular/CP024_MODULAR_TANK_B_closeups.jpg"
+   "source": "reports/U09/review/modular_c/CP025_MODULAR_TANK_C_three_states.jpg"
   },
   {
-   "path": "media/comparisons/modular_CP024_MODULAR_TANK_B_segmentation.webp",
-   "bytes": 122142,
+   "path": "media/comparisons/modular_c_CP025_TANK_B_vs_C_BEFORE_AFTER.webp",
+   "bytes": 102470,
    "purpose": "materiały wizualne/audio",
-   "source": "reports/U09/review/modular/CP024_MODULAR_TANK_B_segmentation.jpg"
+   "source": "reports/U09/review/modular_c/CP025_TANK_B_vs_C_BEFORE_AFTER.jpg"
   },
   {
-   "path": "media/comparisons/modular_CP024_MODULAR_TANK_B_three_states.webp",
-   "bytes": 36152,
+   "path": "media/comparisons/modular_c_CP025_TANK_C_blender_action.webp",
+   "bytes": 88300,
    "purpose": "materiały wizualne/audio",
-   "source": "reports/U09/review/modular/CP024_MODULAR_TANK_B_three_states.jpg"
+   "source": "reports/U09/review/modular_c/CP025_TANK_C_blender_action.jpg"
+  },
+  {
+   "path": "media/comparisons/modular_c_CP025_TANK_C_blender_states.webp",
+   "bytes": 90362,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/modular_c/CP025_TANK_C_blender_states.jpg"
+  },
+  {
+   "path": "media/comparisons/modular_c_CP025_TANK_C_head_closeups.webp",
+   "bytes": 96656,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/modular_c/CP025_TANK_C_head_closeups.jpg"
   },
   {
    "path": "media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_1of3.webp",
@@ -1485,14 +1497,14 @@
    "source": "reports/U09/review/meshy/ds/DSM_throne_intro_v5_PL.mp4"
   },
   {
-   "path": "media/videos/modular_CP024_MODULAR_TANK_B_states.mp4",
-   "bytes": 6194611,
+   "path": "media/videos/modular_c_CP025_MODULAR_TANK_C_states.mp4",
+   "bytes": 8861535,
    "purpose": "materiały wizualne/audio",
-   "source": "reports/U09/review/modular/CP024_MODULAR_TANK_B_states.mp4"
+   "source": "reports/U09/review/modular_c/CP025_MODULAR_TANK_C_states.mp4"
   },
   {
    "path": "REPORT.html",
-   "bytes": 807335,
+   "bytes": 815626,
    "purpose": "raport / dokument",
    "source": "tools/report_intel.py"
   },

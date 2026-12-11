@@ -536,6 +536,30 @@
    "reason": "status superseded: ESTIMATE: CRYPT, elity w hełmach; DS – decyzja GD"
   },
   {
+   "file": "reports/U09/review/modular/CP024_MODULAR_TANK_B_states.mp4",
+   "title": "CP024 · HERO-TANK-B MOD w Play Mode: pełny | częściowy | bez zbroi",
+   "cp": "CP024",
+   "reason": "status superseded: Chód, bieg, atak, czar, trafienie, śmierć; środkowy zmienia części na żywo (częściowy, + naramienniki, − napierśnik, karwasz → rękawica, pełny)"
+  },
+  {
+   "file": "reports/U09/review/modular/CP024_MODULAR_TANK_B_three_states.jpg",
+   "title": "HERO-TANK-B MOD · trzy stany (przód, 3/4, tył), ta sama kamera i światło",
+   "cp": "CP024",
+   "reason": "status superseded: ART REVIEW REQUIRED; hełm jeszcze nie dopasowany do nowej głowy"
+  },
+  {
+   "file": "reports/U09/review/modular/CP024_MODULAR_TANK_B_closeups.jpg",
+   "title": "HERO-TANK-B MOD · zbliżenia w animacji Idle",
+   "cp": "CP024",
+   "reason": "status superseded: Znane: szczelina naramiennik–kołnierz, nacięcie pod pachą, brzeg brody, płetwy na końcach kołnierza"
+  },
+  {
+   "file": "reports/U09/review/modular/CP024_MODULAR_TANK_B_segmentation.jpg",
+   "title": "Segmentacja pancerza w Blenderze (15 części)",
+   "cp": "CP024",
+   "reason": "status superseded: Kopuła naramiennika odcięta po złotym obszyciu (mapa metallic)"
+  },
+  {
    "file": "reports/U09/review/ds3m/DS_3m_throne_BEFORE_AFTER.jpg",
    "title": "Death Sovereign 3,00 m na tronie BEFORE/AFTER",
    "cp": "CP024",
