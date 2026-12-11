@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP024 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP025 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP024](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP024). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP025](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP025). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -112,11 +112,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (20)
-
-**Death Sovereign 3,00 m na tronie BEFORE/AFTER** — Anatomicznie 3,000 m (ESTIMATE), wizualnie 3,027 m; stopy na stopniu, dłoń na rękojeści
-
-![Death Sovereign 3,00 m na tronie BEFORE/AFTER](comparisons/ds3m_DS_3m_throne_BEFORE_AFTER.jpg)
+### comparisons (19)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
