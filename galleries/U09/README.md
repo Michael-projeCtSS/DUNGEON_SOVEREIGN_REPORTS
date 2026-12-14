@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP026 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP027 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP026](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP026). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP027](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP027). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -9,6 +9,12 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/videos/cp026_CP026_TANK_C_STATES.mp4`
 
 ![CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry](video_sheets/cp026_CP026_TANK_C_STATES.jpg)
+
+### CP027 · Wyprawa przez monumentalną nekropolię (1080p)
+
+`media/videos/cp027_CP027_NECROPOLIS_EXPEDITION_1080p.mp4`
+
+![CP027 · Wyprawa przez monumentalną nekropolię (1080p)](video_sheets/cp027_CP027_NECROPOLIS_EXPEDITION_1080p.jpg)
 
 ### DSM · reel przeglądu wybranych animacji
 
@@ -27,12 +33,6 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/videos/ds_DSM_throne_intro_v5_PL.mp4`
 
 ![DSM · intro v5 w Sali Tronowej (PL)](video_sheets/ds_DSM_throne_intro_v5_PL.jpg)
-
-### CP026 · Vertical slice „Nekropolia” w Play Mode (×3)
-
-`media/videos/slice_CP026_VERTICAL_SLICE_x3.mp4`
-
-![CP026 · Vertical slice „Nekropolia” w Play Mode (×3)](video_sheets/slice_CP026_VERTICAL_SLICE_x3.jpg)
 
 ## Obrazy
 
@@ -118,19 +118,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (20)
-
-**CP026 · Kadry vertical slice** — Krąg nekromanty, Pan Kości (telegraf, przerwanie, faza), Król Śmierci, Sala Tronowa
-
-![CP026 · Kadry vertical slice](comparisons/cp026_CP026_SLICE_FRAMES.jpg)
-
-**BEFORE/AFTER · HERO-TANK-C CP025 → CP026 (przód, 3/4, bok, tył)** — Masa B (+4,2 cm tułów i kończyny), zbroja ponownie dopasowana, metal bez lustrzanych odbić
-
-![BEFORE/AFTER · HERO-TANK-C CP025 → CP026 (przód, 3/4, bok, tył)](comparisons/cp026_CP026_TANK_C_BEFORE_AFTER.jpg)
-
-**BEFORE/AFTER · materiały metalu HERO-TANK-C** — Gładkość metalu 0,52–0,74 → 0,32–0,40; polerowane krawędzie i ornamenty, brud we wgłębieniach
-
-![BEFORE/AFTER · materiały metalu HERO-TANK-C](comparisons/cp026_CP026_TANK_C_METAL_BEFORE_AFTER.jpg)
+### comparisons (17)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
@@ -527,3 +515,33 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz** — plansza Game Directora (wzorzec lokacji U09, lokalna kopia)
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
+
+### unity (7)
+
+**CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
+
+![CP027 · Kadry wyprawy](unity/cp027_CP027_EXPEDITION_FRAMES.jpg)
+
+**CP027 · Plany Władcy × trudność** — [Claude] 40 wypraw na wariant
+
+![CP027 · Plany Władcy × trudność](unity/cp027_CP027_LORD_STRATEGIES.jpg)
+
+**CP027 · Nekropolia: Wielka Hala od bramy** — [Claude] render Unity 2560×1440
+
+![CP027 · Nekropolia: Wielka Hala od bramy](unity/cp027_hall_from_gate.jpg)
+
+**CP027 · Nekropolia: Ossuarium** — [Claude] render Unity 2560×1440
+
+![CP027 · Nekropolia: Ossuarium](unity/cp027_ossuarium_top.jpg)
+
+**CP027 · Nekropolia: Przegląd z góry (bez mgły, bez dachów)** — [Claude] render Unity 2560×1440
+
+![CP027 · Nekropolia: Przegląd z góry (bez mgły, bez dachów)](unity/cp027_overview_top.jpg)
+
+**CP027 · Nekropolia: Krypta → Sala Tronowa** — [Claude] render Unity 2560×1440
+
+![CP027 · Nekropolia: Krypta → Sala Tronowa](unity/cp027_route_krypta_throne.jpg)
+
+**CP027 · Nekropolia: Sanktuarium pieczęci** — [Claude] render Unity 2560×1440
+
+![CP027 · Nekropolia: Sanktuarium pieczęci](unity/cp027_sanktuarium_top.jpg)
