@@ -1,0 +1,19 @@
+clip,gate,samples,minY_m,maxY_m,review
+Idle,PARTIAL,20,0.00118,0.00121,Mag • głowa pochylona. Sprawdzić śledzenie wzroku
+Walk,PARTIAL,20,0.00095,0.00415,Mag • poprawiona podpora. Brak blokady bocznej
+Run,PARTIAL,20,0.00052,0.17381,Mag • ruch pionowy lepszy. Sztywne pasma na plecach
+Sprint,PARTIAL,20,0.00032,0.16345,Łotrzyk • do weryfikacji długość kroku
+Turn,PARTIAL,20,0.00082,0.02701,Tank • obrotu nie spięto ze sterowaniem
+Strafe,PARTIAL,20,0.00056,0.00835,Łotrzyk • potrzebny test bocznego poślizgu
+Sword,PARTIAL,20,0.00109,0.00542,Łotrzyk • chwyt i moment kontaktu otwarte
+Heavy,PARTIAL,20,0.0009,0.00675,Ork • ruch dwuręczny bez modelu w dłoniach. Nie oceniać jako młot
+Shield,PARTIAL,20,0.00109,0.0172,Tank • sprawdzić pasek i kontakt z barkiem
+Block,PARTIAL,20,0.00091,0.00124,Tank • korekta lewej ręki wymaga powtórki z tarczą
+Dodge,FAIL,20,-0.00279,0.77945,"Łotrzyk • ODRZUT. Prześwit w przewrocie do 0,81 m"
+Rite,PARTIAL,20,0.00091,0.07084,Mag • klęk. Brak dopasowania zdarzenia symulacji
+Heal,PARTIAL,20,-0.00042,0.04107,Kapłan • gest sprawdzony niezależnie od zdarzenia
+Hit,PARTIAL,20,0.0012,0.00128,Szkielet • reakcja wymaga synchronizacji
+Death,PARTIAL,20,0.00099,0.04228,Szkielet • konieczna weryfikacja pozy końcowej
+Pickup,FAIL,20,0.00091,0.00121,Kapłan • chwyt na wysokości stołu. ODRZUT dla ziemi
+Hammer,NOT RUN,0,,,Brak właściwego klipu
+BowRelease,NOT RUN,0,,,Brak zgodnego klipu strzału

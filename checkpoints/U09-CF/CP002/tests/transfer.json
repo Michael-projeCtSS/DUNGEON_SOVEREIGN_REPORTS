@@ -1,0 +1,20 @@
+{
+  "screen_2560x1440_center_MAE_Scale255": {
+    "Blender": 2.8446,
+    "Unity": 8.7673
+  },
+  "pre_import_MAE_Scale255": {
+    "BaseColor": 0.0,
+    "Normal": 0.0
+  },
+  "mask_MAE_metal": 0.0,
+  "mask_MAE_smooth": 0.0,
+  "occlusionDeclared": false,
+  "screening": {
+    "NOT RUN": 205,
+    "LEGACY": 81,
+    "PRODUCTION CANDIDATE": 118,
+    "NEEDS REPAIR": 73,
+    "REJECTED": 2
+  }
+}

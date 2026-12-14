@@ -1,0 +1,233 @@
+{
+  "sprint": "U09-CF",
+  "checkpoint": "CP002",
+  "stage": "INTERIM / IN PROGRESS",
+  "published_utc": "2026-12-14T23:12:32+00:00",
+  "package_generated_utc": "2026-12-14T23:11:35+00:00",
+  "production_commit": "cc29081c35fd890ee61ebc3d22c3dc9c007c65f9",
+  "production_commit_subject": "U09-CF CP002 CODEX - fit Meridian head modules, calibrate motion and audit FBX transfers",
+  "game_repo": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN",
+  "tests": {
+    "utc": "2026-12-14T23:10:18.0298683Z",
+    "steps": {
+      "editor": {
+        "status": "PASS",
+        "evidence": "playMode: stopped\r; unityVersion: 6000.6.12f1"
+      },
+      "csharp-compile": {
+        "status": "PASS",
+        "evidence": "recompile_status completed, failed=false"
+      },
+      "tests-editmode": {
+        "status": "PASS",
+        "evidence": "142 passed, 0 failed"
+      },
+      "tests-playmode": {
+        "status": "PASS",
+        "evidence": "summary: {\"total\":7,\"passed\":7,\"failed\":0,\"skipped\":0,\"inconclusive\":0}"
+      },
+      "console": {
+        "status": "PASS",
+        "evidence": "consoleErrors=0, compilationFailed=false"
+      }
+    }
+  },
+  "consistency": {
+    "intel_errors": 0,
+    "intel_warn": 0,
+    "package_errors": 0,
+    "package_warn": 0
+  },
+  "whats_new": {
+    "checkpoint": "CP002",
+    "previous": "CP001",
+    "title": "CODEX • Meridian i ruch drużyny",
+    "date": "2026-12-15",
+    "isolated": true,
+    "native_media": true,
+    "evidence_subdir": "cp002",
+    "goal": "Porównaj twarz w tym samym świetle, potem sprawdź podporę nóg i pracę sylwetki w ruchu.",
+    "highlights": [
+      "W Unity można zdjąć kok i pasma Sunweave oraz osobno diadem Meridian. Oryginał Meshy pozostaje nienaruszony.",
+      "Najgłębsze przecięcie gruntu w 264 klatkach maga spadło z 64,60 do 1,28 mm po korekcie przejść. Nie ocenia to pozostałych postaci.",
+      "Na arenie walczy pięciu bohaterów z trzema szkieletami. 65 zdarzeń w CombatSim z CP027, wygrana po 10,7 s."
+    ],
+    "done": [
+      "W Unity można zdjąć kok i pasma Sunweave oraz osobno diadem Meridian. Oryginał Meshy pozostaje nienaruszony.",
+      "Najgłębsze przecięcie gruntu w 264 klatkach maga spadło z 64,60 do 1,28 mm po korekcie przejść. Nie ocenia to pozostałych postaci.",
+      "Na arenie walczy pięciu bohaterów z trzema szkieletami. 65 zdarzeń w CombatSim z CP027, wygrana po 10,7 s."
+    ],
+    "meshy": "362 • zużycie 0",
+    "content": [
+      {
+        "title": "Meridian • postać i dodatki",
+        "images": [
+          "reports/U09-CF/review/cp002/After.png",
+          "reports/U09-CF/review/cp002/Profile.png",
+          "reports/U09-CF/review/cp002/Knot.png",
+          "reports/U09-CF/review/cp002/Close.png",
+          "reports/U09-CF/review/cp002/Robe.png"
+        ],
+        "desc": "Osobny diadem, kok, pasma i tęczówki. Zobacz linię włosów i przejście przy uchu.",
+        "issues": "Włosy z tyłu, szata i płyty barkowe wciąż tworzą część ciała. Zbyt równe bruzdy koka. Oczy są nakładkami bez ruchu powiek.",
+        "status": "ART REVIEW REQUIRED"
+      },
+      {
+        "title": "Sylwetka • cztery strony",
+        "images": [
+          "reports/U09-CF/review/cp002/Mage0.png",
+          "reports/U09-CF/review/cp002/Mage90.png",
+          "reports/U09-CF/review/cp002/Mage180.png",
+          "reports/U09-CF/review/cp002/Mage35.png"
+        ],
+        "desc": "Zachowana geometria ciała Meshy. Jest to wariant do prób ruchu.",
+        "issues": "Profil Ilmara z CP027 nie odpowiada elfiej sylwetce. Nie podmieniono bohatera w grze.",
+        "status": "ART REVIEW REQUIRED"
+      },
+      {
+        "title": "Źródło → Blender → Unity",
+        "images": [
+          "reports/U09-CF/review/cp002/Meshy.png",
+          "reports/U09-CF/review/cp002/Blender.png",
+          "reports/U09-CF/review/cp002/Unity.png"
+        ],
+        "desc": "Zbliżenie 1440p bez światła. Kolor, normalna i kanały maski zgadzają się piksel w piksel przed kompresją. Błąd RGB centralnego obszaru względem GLB wynosi 2,84/255 dla FBX i 8,77/255 dla Unity.",
+        "issues": "Na wynik wpływają położenie po rigowaniu, próbkowanie i rasteryzacja. Nie jest to sam błąd kompresji.",
+        "status": "ART REVIEW REQUIRED"
+      },
+      {
+        "title": "Trzy poziomy detalu",
+        "images": [
+          "reports/U09-CF/review/cp002/LOD0.png",
+          "reports/U09-CF/review/cp002/LOD1.png",
+          "reports/U09-CF/review/cp002/LOD2.png"
+        ],
+        "desc": "Ciało ma odpowiednio 80 000, 44 799 i 21 600 trójkątów. Włosy LOD0 dodają 45 216.",
+        "issues": "Wzrokowa kontrola przejść przy wielu aktorach pozostaje otwarta.",
+        "status": "ART REVIEW REQUIRED"
+      },
+      {
+        "title": "Ruch • próby do korekty",
+        "images": [
+          "reports/U09-CF/review/cp002/Dodge10.png",
+          "reports/U09-CF/review/cp002/Pickup10.png",
+          "reports/U09-CF/review/cp002/Block10.png",
+          "reports/U09-CF/review/cp002/Rite10.png"
+        ],
+        "desc": "Przegląd 16 ruchów po 20 faz. Wyniki w tests/action_gates.csv.",
+        "issues": "Prześwit przewrotu osiąga 0,81 m. Test ruchu oburącz orka bez przedmiotu nie potwierdza chwytu.",
+        "status": "ART REVIEW REQUIRED"
+      },
+      {
+        "title": "Drużyna CP027",
+        "images": [
+          "reports/U09-CF/review/cp002/Role0.png",
+          "reports/U09-CF/review/cp002/Role1.png",
+          "reports/U09-CF/review/cp002/Role2.png",
+          "reports/U09-CF/review/cp002/Role3.png",
+          "reports/U09-CF/review/cp002/Role4.png",
+          "reports/U09-CF/review/cp002/Take2_101.png"
+        ],
+        "desc": "Tank, kapłan, łotrzyk, łowca i mag w tej samej scenie. Próba mechanik na wydzielonej arenie.",
+        "issues": "Chwyt, synchronizacja trafień, sztywność płyt, IK i testy A/B/C/D pozostają otwarte. Brak testu docelowej nekropolii i buildu.",
+        "status": "ART REVIEW REQUIRED"
+      }
+    ],
+    "improvements": [
+      {
+        "title": "Twarz • ten sam kadr",
+        "before": "reports/U09-CF/review/cp002/Before.png",
+        "after": "reports/U09-CF/review/cp002/After.png",
+        "desc": "Zmieniono wagi czaszki, bryłę włosów, oczy i diadem. Kierunek światła pozostał stały.",
+        "status": "PARTIAL"
+      },
+      {
+        "title": "Mag • kontakt w biegu",
+        "before": "reports/U09-CF/review/cp002/MAGEPre.png",
+        "after": "reports/U09-CF/review/cp002/MAGEPost.png",
+        "desc": "Po lewej surowa poza, po prawej korekta wysokości. W 40 próbkach podporu sekwencji maga przesunięcie kostki wzdłuż toru spadło średnio z 44,62 do 5,54 mm.",
+        "status": "PARTIAL"
+      },
+      {
+        "title": "Ork • kontakt w biegu",
+        "before": "reports/U09-CF/review/cp002/LDR-ORCPre.png",
+        "after": "reports/U09-CF/review/cp002/LDR-ORCPost.png",
+        "desc": "Minimalna wysokość siatki w cyklu zmieniła się z −161,09 do −2,66 mm. Osobny profil dla jego proporcji.",
+        "status": "PARTIAL"
+      },
+      {
+        "title": "Troll • kontakt w biegu",
+        "before": "reports/U09-CF/review/cp002/LDR-TROLLPre.png",
+        "after": "reports/U09-CF/review/cp002/LDR-TROLLPost.png",
+        "desc": "Płaska podłoga. Próbki wysokości nie wykrywają bocznego poślizgu.",
+        "status": "PARTIAL"
+      }
+    ],
+    "gameplay": [
+      {
+        "title": "Zmiana dodatków i ruch • 11 s",
+        "desc": "264 klatki z Play Mode, czas gry 1×. Najlepiej widać moment przejścia z biegu do klęku.",
+        "status": "PARTIAL",
+        "video": "reports/U09-CF/review/cp002/CODEX_Meridian.mp4",
+        "video_title": "Zmiana dodatków i ruch • 11 s"
+      },
+      {
+        "title": "Walka 5 na 3 • 13 s",
+        "desc": "312 klatek z Play Mode, czas gry 1×. Symulacja CP027. Łowca ma zdarzenia obrażeń bez prawidłowej animacji strzału.",
+        "status": "PARTIAL",
+        "video": "reports/U09-CF/review/cp002/CODEX_CP027_Arena.mp4",
+        "video_title": "Walka 5 na 3 • 13 s"
+      }
+    ],
+    "fixed": [
+      "W Unity można zdjąć kok i pasma Sunweave oraz osobno diadem Meridian. Oryginał Meshy pozostaje nienaruszony.",
+      "Najgłębsze przecięcie gruntu w 264 klatkach maga spadło z 64,60 do 1,28 mm po korekcie przejść. Nie ocenia to pozostałych postaci."
+    ],
+    "new_problems": [
+      "Włosy z tyłu, szata i płyty barkowe wciąż tworzą część ciała. Zbyt równe bruzdy koka. Oczy są nakładkami bez ruchu powiek.",
+      "Odrzucam przewrót łotrzyka ze zbyt dużym prześwitem i chwyt z wysokości blatu do podnoszenia z ziemi. Młot i strzał z łuku NOT RUN.",
+      "Chwyt, synchronizacja trafień, sztywność płyt, IK i testy A/B/C/D pozostają otwarte. Brak testu docelowej nekropolii i buildu."
+    ],
+    "temporary": [
+      "Wariant maga do oceny. Osobna arena i kontrola przejść tylko dla obserwowanej postaci."
+    ],
+    "owner_decisions": [
+      "Ocena twarzy i dopasowania diademu niezależnie od oceny ruchu. Brak automatycznej akceptacji."
+    ],
+    "next": [
+      "Nowa, kompletna baza anatomiczna z osobnymi włosami i ubraniem po zatwierdzeniu projektu. Dwie sylwetki do sprawdzenia dopasowania.",
+      "Zastąpić przewrót, sprawdzić kontakt dłoni i zdarzenia w docelowej scenie. Nie przenosić BakeMesh na tłum."
+    ],
+    "tests_note": "Unity 6000.6.12f1 • kompilacja, 142 EditMode i 7 PlayMode PASS. 0 błędów konsoli. Ocena ruchu PARTIAL.",
+    "cost_note": "Meshy 362 → 362. Wykorzystano 0 kredytów. Dodatkowe API 0 zł. Migawka całego U09-CF obejmuje 55 792 253 tokenów. Wycena Astra NOT AVAILABLE. Suma znanych wycen projektu 2677,28 zł, bez nieznanych stawek.",
+    "tech": [
+      "Model HERO-MAGE • Meshy 7 • multiview 01a25da1-04c2-776e-9d7f-7f3d05973e30 • rig 01a25da3-7497-773a-9d26-85503fde2c7c. Zmienione przypisania kości dla 2531 wierzchołków głowy.",
+      "Blender 5.3 • import 274 FBX bez błędu. Ze 126 postaci 10 kandydatów technicznych, 53 do naprawy lub sprawdzenia, 61 starszych, 2 odrzucone. Dodatkowo 37 modeli sprzętu i 111 otoczenia. 205 plików animacji tylko zinwentaryzowano. Ocena wyglądu całej biblioteki pozostaje otwarta.",
+      "2048² • BC7 sRGB kolor i włosy, BC5 normalna, BC7 liniowa maska. Anizotropia 8, 12 poziomów mip. Bez osobnej mapy AO w źródle. Starsze orki i trolle U03F wycofane. Ich tekstur nie obniżył importer. Źródła i błędy atlasu opisano w planie CF.",
+      "URP • skala 1, MSAA 1×, cienie 2048 do 50 m. Bez mgły i postprocessingu. Edytor 1600 × 900, VSync 0, brak limitu, po 4,001 s. Solo średnia 1,254 ms, p99 2,828 ms i 25 wywołań rysowania. Arena 1,550 ms, p99 3,575 ms i 86 wywołań. Liczniki edytora uwzględniają dodatkowe przebiegi.",
+      "Po próbie edytor zajmował 3589783552 B, cały GPU 7202 MiB także z innymi procesami. VRAM procesu NOT AVAILABLE. Bez prognozy wydajności rajdu.",
+      "Kod gałęzi codex/u09-cf-cp002 • cc29081c35fd890ee61ebc3d22c3dc9c007c65f9. Baza CP027. Osobna kopia Unity bez zmian w main.",
+      "Play w CF_Court. Tab zmienia cel, 1 fryzurę z oczami, 2 diadem, G sprzęt, W chód, R bieg, I spoczynek, T przemieszczanie, Spacja akcja poza łowcą, F zbliżenie, Q/E obrót, B walka."
+    ],
+    "checkpoint_cost_pln": null
+  },
+  "costs_pln": {
+    "hypothetical_api_value_sprint": 0.0,
+    "hypothetical_api_value_total": 2677.28,
+    "actual_extra_api_cost": 0.0,
+    "note": "wartość hipotetyczna wg publicznego cennika API; faktyczny koszt: abonament, 0 PLN dodatkowo"
+  },
+  "meshy": {
+    "balance_credits": 362,
+    "assets": null
+  },
+  "links": {
+    "latest_md": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/CODEX_LATEST.md",
+    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09-CF/CP002",
+    "gallery": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/README.md",
+    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CF-CP002"
+  },
+  "files_text": 67,
+  "gallery_images": 32,
+  "video_sheets": 2
+}

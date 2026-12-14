@@ -1,0 +1,861 @@
+{
+ "sprint": "U09-CF",
+ "stage": "INTERIM / IN PROGRESS",
+ "generated_utc": "2026-12-14T23:11:35+00:00",
+ "generator": "tools/report_intel.py",
+ "git": {
+  "production_commit": "f5f9204499259b63771f98361347a9ebab5fedd7",
+  "production_commit_date": "2026-12-15T00:11:34+01:00",
+  "production_commit_subject": "U09-CF CP002 CODEX - distinguish local Unity checkpoint from public code revision",
+  "uncommitted_files": 31,
+  "note": "Publiczny kod na osobnej gałęzi. Lokalny commit obejmuje także metadane integracji.",
+  "public_commit": "cc29081c35fd890ee61ebc3d22c3dc9c007c65f9",
+  "public_commit_date": "2026-12-15T00:07:37+01:00",
+  "public_commit_subject": "U09-CF CP002 CODEX - fit Meridian head modules, calibrate motion and audit FBX transfers"
+ },
+ "tests_source": "reports/U09-CF/data/test-unity.json",
+ "sections": [
+  {
+   "n": 1,
+   "id": "new",
+   "title": "Co nowego",
+   "entry": "sections/01_new.html"
+  },
+  {
+   "n": 2,
+   "id": "exec",
+   "title": "Aktualny stan projektu",
+   "entry": "sections/02_exec.html"
+  },
+  {
+   "n": 3,
+   "id": "sprint",
+   "title": "Sprint Progress",
+   "entry": "sections/03_sprint.html"
+  },
+  {
+   "n": 4,
+   "id": "global",
+   "title": "Global Project Status",
+   "entry": "sections/04_global.html"
+  },
+  {
+   "n": 5,
+   "id": "roadmap",
+   "title": "Roadmap",
+   "entry": "sections/05_roadmap.html"
+  },
+  {
+   "n": 6,
+   "id": "gallery",
+   "title": "Art Gallery",
+   "entry": "sections/06_gallery.html"
+  },
+  {
+   "n": 7,
+   "id": "env",
+   "title": "Environment Review",
+   "entry": "sections/07_env.html"
+  },
+  {
+   "n": 8,
+   "id": "atlas",
+   "title": "Character Atlas",
+   "entry": "sections/08_atlas.html"
+  },
+  {
+   "n": 9,
+   "id": "equip",
+   "title": "Equipment",
+   "entry": "sections/09_equip.html"
+  },
+  {
+   "n": 10,
+   "id": "anim",
+   "title": "Animation",
+   "entry": "sections/10_anim.html"
+  },
+  {
+   "n": 11,
+   "id": "audio",
+   "title": "Voice & Audio",
+   "entry": "sections/11_audio.html"
+  },
+  {
+   "n": 12,
+   "id": "gameplay",
+   "title": "Gameplay",
+   "entry": "sections/12_gameplay.html"
+  },
+  {
+   "n": 13,
+   "id": "perf",
+   "title": "Performance",
+   "entry": "sections/13_perf.html"
+  },
+  {
+   "n": 14,
+   "id": "prod",
+   "title": "Production Analytics",
+   "entry": "sections/14_prod.html"
+  },
+  {
+   "n": 15,
+   "id": "cost",
+   "title": "Cost Tracking",
+   "entry": "sections/15_cost.html"
+  },
+  {
+   "n": 16,
+   "id": "tech",
+   "title": "Technical Architecture",
+   "entry": "sections/16_tech.html"
+  },
+  {
+   "n": 17,
+   "id": "qa",
+   "title": "QA",
+   "entry": "sections/17_qa.html"
+  },
+  {
+   "n": 18,
+   "id": "risk",
+   "title": "Risk Register",
+   "entry": "sections/18_risk.html"
+  },
+  {
+   "n": 19,
+   "id": "lore",
+   "title": "Lore & World",
+   "entry": "sections/19_lore.html"
+  },
+  {
+   "n": 20,
+   "id": "dec",
+   "title": "Decisions",
+   "entry": "sections/20_dec.html"
+  },
+  {
+   "n": 21,
+   "id": "gd",
+   "title": "Game Director Review",
+   "entry": "sections/21_gd.html"
+  },
+  {
+   "n": 22,
+   "id": "next",
+   "title": "Next Sprint",
+   "entry": "sections/22_next.html"
+  }
+ ],
+ "files": [
+  {
+   "path": "00_EXECUTIVE_SUMMARY.md",
+   "bytes": 1800,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "00_WHATS_NEW.md",
+   "bytes": 4798,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "01_SPRINT_REPORT.md",
+   "bytes": 3421,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "02_GLOBAL_PROJECT_STATUS.md",
+   "bytes": 347,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "03_ROADMAP.md",
+   "bytes": 542,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "04_GAME_VISION_ALIGNMENT.md",
+   "bytes": 1023,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "05_ART_REVIEW.md",
+   "bytes": 83512,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "06_GAMEPLAY_REPORT.md",
+   "bytes": 206,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "07_PERFORMANCE_REPORT.md",
+   "bytes": 682,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "08_COST_REPORT.md",
+   "bytes": 3130,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "09_TECHNICAL_REPORT.md",
+   "bytes": 888,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "10_QA_REPORT.md",
+   "bytes": 678,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "11_RISK_REGISTER.md",
+   "bytes": 196,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "12_DECISIONS.md",
+   "bytes": 219,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "13_NEXT_SPRINT_PROPOSAL.md",
+   "bytes": 492,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "14_OPEN_TASKS.md",
+   "bytes": 1200,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/animations.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/assets.csv",
+   "bytes": 126345,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/assets.json",
+   "bytes": 169446,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/characters.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/code_stats.json",
+   "bytes": 1421,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/commits.json",
+   "bytes": 639,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/consistency.json",
+   "bytes": 43,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/decisions.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/gpu_metrics.csv",
+   "bytes": 14376,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/media_legacy.json",
+   "bytes": 159,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/open_tasks.csv",
+   "bytes": 139,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/performance.csv",
+   "bytes": 414,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/production_jobs.csv",
+   "bytes": 23,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/project_cumulative.csv",
+   "bytes": 2064,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/project_cumulative.json",
+   "bytes": 5755,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/project_status.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/race_heights.json",
+   "bytes": 23137,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/risks.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/roadmap.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/sprint_requirements.json",
+   "bytes": 2874,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/tests.json",
+   "bytes": 870,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/token_costs.csv",
+   "bytes": 3630,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/token_costs.json",
+   "bytes": 16161,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/voices.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/ART_snapshot.md",
+   "bytes": 31315,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/BACKLOG_snapshot.md",
+   "bytes": 26606,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/DECISIONS_snapshot.md",
+   "bytes": 61956,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/GDD_snapshot.md",
+   "bytes": 14392,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/REPORTING_STANDARD_snapshot.md",
+   "bytes": 15880,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/TDD_snapshot.md",
+   "bytes": 22076,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/U09-CF_PRODUCTION_PLAN_snapshot.md",
+   "bytes": 5616,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "HANDOFF.md",
+   "bytes": 2494,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "media/characters/cp002_After.png",
+   "bytes": 1726716,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/After.png"
+  },
+  {
+   "path": "media/characters/cp002_Before.png",
+   "bytes": 1532173,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Before.png"
+  },
+  {
+   "path": "media/characters/cp002_Blender.png",
+   "bytes": 2472840,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Blender.png"
+  },
+  {
+   "path": "media/characters/cp002_Block10.png",
+   "bytes": 2420848,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Block10.png"
+  },
+  {
+   "path": "media/characters/cp002_Close.png",
+   "bytes": 1493670,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Close.png"
+  },
+  {
+   "path": "media/characters/cp002_Dodge10.png",
+   "bytes": 2148577,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Dodge10.png"
+  },
+  {
+   "path": "media/characters/cp002_Knot.png",
+   "bytes": 1601921,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Knot.png"
+  },
+  {
+   "path": "media/characters/cp002_LDR-ORCPost.png",
+   "bytes": 2932140,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/LDR-ORCPost.png"
+  },
+  {
+   "path": "media/characters/cp002_LDR-ORCPre.png",
+   "bytes": 2912400,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/LDR-ORCPre.png"
+  },
+  {
+   "path": "media/characters/cp002_LDR-TROLLPost.png",
+   "bytes": 2912723,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/LDR-TROLLPost.png"
+  },
+  {
+   "path": "media/characters/cp002_LDR-TROLLPre.png",
+   "bytes": 2906639,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/LDR-TROLLPre.png"
+  },
+  {
+   "path": "media/characters/cp002_LOD0.png",
+   "bytes": 340960,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/LOD0.png"
+  },
+  {
+   "path": "media/characters/cp002_LOD1.png",
+   "bytes": 341952,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/LOD1.png"
+  },
+  {
+   "path": "media/characters/cp002_LOD2.png",
+   "bytes": 342515,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/LOD2.png"
+  },
+  {
+   "path": "media/characters/cp002_Mage0.png",
+   "bytes": 2262798,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Mage0.png"
+  },
+  {
+   "path": "media/characters/cp002_Mage180.png",
+   "bytes": 2091216,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Mage180.png"
+  },
+  {
+   "path": "media/characters/cp002_Mage35.png",
+   "bytes": 2511806,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Mage35.png"
+  },
+  {
+   "path": "media/characters/cp002_Mage90.png",
+   "bytes": 2697515,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Mage90.png"
+  },
+  {
+   "path": "media/characters/cp002_MAGEPost.png",
+   "bytes": 2758652,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/MAGEPost.png"
+  },
+  {
+   "path": "media/characters/cp002_MAGEPre.png",
+   "bytes": 2753988,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/MAGEPre.png"
+  },
+  {
+   "path": "media/characters/cp002_Meshy.png",
+   "bytes": 2474870,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Meshy.png"
+  },
+  {
+   "path": "media/characters/cp002_Pickup10.png",
+   "bytes": 2216416,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Pickup10.png"
+  },
+  {
+   "path": "media/characters/cp002_Profile.png",
+   "bytes": 1809664,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Profile.png"
+  },
+  {
+   "path": "media/characters/cp002_Rite10.png",
+   "bytes": 2268060,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Rite10.png"
+  },
+  {
+   "path": "media/characters/cp002_Robe.png",
+   "bytes": 1518799,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Robe.png"
+  },
+  {
+   "path": "media/characters/cp002_Role0.png",
+   "bytes": 2452179,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Role0.png"
+  },
+  {
+   "path": "media/characters/cp002_Role1.png",
+   "bytes": 2224105,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Role1.png"
+  },
+  {
+   "path": "media/characters/cp002_Role2.png",
+   "bytes": 2204250,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Role2.png"
+  },
+  {
+   "path": "media/characters/cp002_Role3.png",
+   "bytes": 2352227,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Role3.png"
+  },
+  {
+   "path": "media/characters/cp002_Role4.png",
+   "bytes": 2383577,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Role4.png"
+  },
+  {
+   "path": "media/characters/cp002_Take2_101.png",
+   "bytes": 2118215,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Take2_101.png"
+  },
+  {
+   "path": "media/characters/cp002_Unity.png",
+   "bytes": 1402754,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/Unity.png"
+  },
+  {
+   "path": "media/unity/cp002_CODEX_CP027_Arena.mp4",
+   "bytes": 17870888,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/CODEX_CP027_Arena.mp4"
+  },
+  {
+   "path": "media/unity/cp002_CODEX_Meridian.mp4",
+   "bytes": 29212748,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp002/CODEX_Meridian.mp4"
+  },
+  {
+   "path": "REPORT.html",
+   "bytes": 469058,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/01_new.html",
+   "bytes": 320,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/02_exec.html",
+   "bytes": 348,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/03_sprint.html",
+   "bytes": 338,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/04_global.html",
+   "bytes": 350,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/05_roadmap.html",
+   "bytes": 324,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/06_gallery.html",
+   "bytes": 332,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/07_env.html",
+   "bytes": 338,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/08_atlas.html",
+   "bytes": 336,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/09_equip.html",
+   "bytes": 324,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/10_anim.html",
+   "bytes": 323,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/11_audio.html",
+   "bytes": 341,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/12_gameplay.html",
+   "bytes": 329,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/13_perf.html",
+   "bytes": 327,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/14_prod.html",
+   "bytes": 345,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/15_cost.html",
+   "bytes": 331,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/16_tech.html",
+   "bytes": 349,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/17_qa.html",
+   "bytes": 305,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/18_risk.html",
+   "bytes": 331,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/19_lore.html",
+   "bytes": 337,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/20_dec.html",
+   "bytes": 321,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/21_gd.html",
+   "bytes": 341,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/22_next.html",
+   "bytes": 327,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "SESSION_BOOTSTRAP.md",
+   "bytes": 3828,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/action_gates.csv",
+   "bytes": 1493,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/audit.csv",
+   "bytes": 97037,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/events.txt",
+   "bytes": 4146,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/fit.json",
+   "bytes": 536,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/floor.csv",
+   "bytes": 9877,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/floor_before_transition.csv",
+   "bytes": 9879,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/import.csv",
+   "bytes": 240,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/mage.json",
+   "bytes": 1126,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profile.csv",
+   "bytes": 198,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/support.csv",
+   "bytes": 2367,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/test-unity.json",
+   "bytes": 1298,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/transfer.json",
+   "bytes": 405,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  }
+ ]
+}

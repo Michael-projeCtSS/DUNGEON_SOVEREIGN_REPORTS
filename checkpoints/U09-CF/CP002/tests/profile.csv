@@ -1,0 +1,3 @@
+mode,width,height,frames,sec,avg_ms,p99_ms,draws,tris,editor_working_set,vsync,limit
+Mage,1600,900,3190,4.001,1.254,2.828,25,478358,0,0,-1
+Fight,1600,900,2581,4.001,1.550,3.575,86,3023274,0,0,-1

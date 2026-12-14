@@ -1,0 +1,5 @@
+map,width,height,format,sRGB,mipLevels,aniso,filter
+BaseColor,2048,2048,BC7,True,12,8,Trilinear
+Normal,2048,2048,BC5,False,12,8,Trilinear
+MetallicSmoothness,2048,2048,BC7,False,12,8,Trilinear
+Sunweave,2048,2048,BC7,True,12,8,Trilinear
