@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP031 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP032 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP031](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP031). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP032](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP032). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -33,6 +33,18 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/unity/cp031_CP031_DEATH_KING_ROLES_1x_1080p.mp4`
 
 ![CP031 · Król Śmierci 1× – role w walce](video_sheets/cp031_CP031_DEATH_KING_ROLES_1x_1080p.jpg)
+
+### CP032 · Król Śmierci 1× – światło walki, kadr, przerwania
+
+`media/unity/cp032_CP032_DEATH_KING_1x_1080p.mp4`
+
+![CP032 · Król Śmierci 1× – światło walki, kadr, przerwania](video_sheets/cp032_CP032_DEATH_KING_1x_1080p.jpg)
+
+### CP032 · VFX zestawu bossa i healera (inscenizacja)
+
+`media/unity/cp032_CP032_VFX_KIT_STAGED_1x_1080p.mp4`
+
+![CP032 · VFX zestawu bossa i healera (inscenizacja)](video_sheets/cp032_CP032_VFX_KIT_STAGED_1x_1080p.jpg)
 
 ### CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry
 
@@ -148,7 +160,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (20)
+### comparisons (21)
 
 **CP029 · Porównanie AA i Render Scale (1080p)** — [Claude] Off, FXAA, SMAA, MSAA 4×, TAA, SMAA ×1,25/×1,5, TAA ×1,25
 
@@ -161,6 +173,10 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP030 · HUD A / B / C na tej samej klatce** — [Claude] bez HUD | A Konsola | B Złocone karty | C Żelazna szyna; ART REVIEW REQUIRED (PD-003)
 
 ![CP030 · HUD A / B / C na tej samej klatce](comparisons/cp030_CP030_HUD_COMPARE_SAME_FRAME_3840x2160.jpg)
+
+**CP032 vs CP031 · te same sekundy walki** — [Claude] 2 / 41 / 92 / 122 s
+
+![CP032 vs CP031 · te same sekundy walki](comparisons/cp032_CP032_VS_CP031_DEATH_KING.jpg)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
@@ -558,7 +574,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (27)
+### unity (29)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -667,3 +683,11 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP031 · Sekwencja walki 2–166 s** — [Claude] prowokacja, faza, Modlitwa skupienia, cast do przerwania, zwycięstwo
 
 ![CP031 · Sekwencja walki 2–166 s](unity/cp031_CP031_DEATH_KING_ROLES_SEQUENCE.jpg)
+
+**CP032 · Sala tronowa – światło przed/po** — [Claude] ta sama kamera, jasność 0,058 → 0,174
+
+![CP032 · Sala tronowa – światło przed/po](unity/cp032_CP032_THRONE_LIGHT_BEFORE_AFTER.jpg)
+
+**CP032 · Sekwencja VFX (inscenizacja)** — [Claude] 0,7 / 1,3 / 2,5 / 3,3 / 5 / 7,2 s
+
+![CP032 · Sekwencja VFX (inscenizacja)](unity/cp032_CP032_VFX_KIT_STAGED_SEQUENCE.jpg)
