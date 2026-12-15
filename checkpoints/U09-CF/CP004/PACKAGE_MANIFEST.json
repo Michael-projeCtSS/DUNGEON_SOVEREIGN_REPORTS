@@ -1,0 +1,813 @@
+{
+ "sprint": "U09-CF",
+ "stage": "INTERIM / IN PROGRESS",
+ "generated_utc": "2026-12-15T15:07:03+00:00",
+ "generator": "tools/report_intel.py",
+ "git": {
+  "production_commit": "eddf757040882d0c83772daca3b4ebf408a3de16",
+  "production_commit_date": "2026-12-15T16:06:07+01:00",
+  "production_commit_subject": "U09-CF CP004 - powieki, palce trollki, tożsamość bohatera i kontrakt portretowy",
+  "uncommitted_files": 31,
+  "note": "Publiczny kod na osobnej gałęzi. Lokalny commit obejmuje także metadane integracji.",
+  "public_commit": "dae190f908ec41723982a3751337db3d94e18e30",
+  "public_commit_date": "2026-12-15T16:03:34+01:00",
+  "public_commit_subject": "U09-CF CP004 CODEX - fit eyelids and fingers, replay hero appearance on stripped portrait clones"
+ },
+ "tests_source": "reports/U09-CF/data/test-unity.json",
+ "sections": [
+  {
+   "n": 1,
+   "id": "new",
+   "title": "Co nowego",
+   "entry": "sections/01_new.html"
+  },
+  {
+   "n": 2,
+   "id": "exec",
+   "title": "Aktualny stan projektu",
+   "entry": "sections/02_exec.html"
+  },
+  {
+   "n": 3,
+   "id": "sprint",
+   "title": "Sprint Progress",
+   "entry": "sections/03_sprint.html"
+  },
+  {
+   "n": 4,
+   "id": "global",
+   "title": "Global Project Status",
+   "entry": "sections/04_global.html"
+  },
+  {
+   "n": 5,
+   "id": "roadmap",
+   "title": "Roadmap",
+   "entry": "sections/05_roadmap.html"
+  },
+  {
+   "n": 6,
+   "id": "gallery",
+   "title": "Art Gallery",
+   "entry": "sections/06_gallery.html"
+  },
+  {
+   "n": 7,
+   "id": "env",
+   "title": "Environment Review",
+   "entry": "sections/07_env.html"
+  },
+  {
+   "n": 8,
+   "id": "atlas",
+   "title": "Character Atlas",
+   "entry": "sections/08_atlas.html"
+  },
+  {
+   "n": 9,
+   "id": "equip",
+   "title": "Equipment",
+   "entry": "sections/09_equip.html"
+  },
+  {
+   "n": 10,
+   "id": "anim",
+   "title": "Animation",
+   "entry": "sections/10_anim.html"
+  },
+  {
+   "n": 11,
+   "id": "audio",
+   "title": "Voice & Audio",
+   "entry": "sections/11_audio.html"
+  },
+  {
+   "n": 12,
+   "id": "gameplay",
+   "title": "Gameplay",
+   "entry": "sections/12_gameplay.html"
+  },
+  {
+   "n": 13,
+   "id": "perf",
+   "title": "Performance",
+   "entry": "sections/13_perf.html"
+  },
+  {
+   "n": 14,
+   "id": "prod",
+   "title": "Production Analytics",
+   "entry": "sections/14_prod.html"
+  },
+  {
+   "n": 15,
+   "id": "cost",
+   "title": "Cost Tracking",
+   "entry": "sections/15_cost.html"
+  },
+  {
+   "n": 16,
+   "id": "tech",
+   "title": "Technical Architecture",
+   "entry": "sections/16_tech.html"
+  },
+  {
+   "n": 17,
+   "id": "qa",
+   "title": "QA",
+   "entry": "sections/17_qa.html"
+  },
+  {
+   "n": 18,
+   "id": "risk",
+   "title": "Risk Register",
+   "entry": "sections/18_risk.html"
+  },
+  {
+   "n": 19,
+   "id": "lore",
+   "title": "Lore & World",
+   "entry": "sections/19_lore.html"
+  },
+  {
+   "n": 20,
+   "id": "dec",
+   "title": "Decisions",
+   "entry": "sections/20_dec.html"
+  },
+  {
+   "n": 21,
+   "id": "gd",
+   "title": "Game Director Review",
+   "entry": "sections/21_gd.html"
+  },
+  {
+   "n": 22,
+   "id": "next",
+   "title": "Next Sprint",
+   "entry": "sections/22_next.html"
+  }
+ ],
+ "files": [
+  {
+   "path": "00_EXECUTIVE_SUMMARY.md",
+   "bytes": 1353,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "00_WHATS_NEW.md",
+   "bytes": 3841,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "01_SPRINT_REPORT.md",
+   "bytes": 2624,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "02_GLOBAL_PROJECT_STATUS.md",
+   "bytes": 347,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "03_ROADMAP.md",
+   "bytes": 542,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "04_GAME_VISION_ALIGNMENT.md",
+   "bytes": 1011,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "05_ART_REVIEW.md",
+   "bytes": 84511,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "06_GAMEPLAY_REPORT.md",
+   "bytes": 206,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "07_PERFORMANCE_REPORT.md",
+   "bytes": 228,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "08_COST_REPORT.md",
+   "bytes": 3215,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "09_TECHNICAL_REPORT.md",
+   "bytes": 888,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "10_QA_REPORT.md",
+   "bytes": 678,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "11_RISK_REGISTER.md",
+   "bytes": 196,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "12_DECISIONS.md",
+   "bytes": 219,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "13_NEXT_SPRINT_PROPOSAL.md",
+   "bytes": 492,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "14_OPEN_TASKS.md",
+   "bytes": 957,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/animations.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/assets.csv",
+   "bytes": 129041,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/assets.json",
+   "bytes": 173834,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/characters.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/code_stats.json",
+   "bytes": 1421,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/commits.json",
+   "bytes": 1587,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/consistency.json",
+   "bytes": 43,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/decisions.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/gpu_metrics.csv",
+   "bytes": 24915,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/media_legacy.json",
+   "bytes": 159,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/open_tasks.csv",
+   "bytes": 70,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/performance.csv",
+   "bytes": 63,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/production_jobs.csv",
+   "bytes": 23,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/project_cumulative.csv",
+   "bytes": 2068,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/project_cumulative.json",
+   "bytes": 5760,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/project_status.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/race_heights.json",
+   "bytes": 23137,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/risks.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/roadmap.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/sprint_requirements.json",
+   "bytes": 1189,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/tests.json",
+   "bytes": 870,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/token_costs.csv",
+   "bytes": 3773,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/token_costs.json",
+   "bytes": 16823,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/voices.json",
+   "bytes": 2,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/ART_snapshot.md",
+   "bytes": 31748,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/BACKLOG_snapshot.md",
+   "bytes": 27376,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/DECISIONS_snapshot.md",
+   "bytes": 62146,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/GDD_snapshot.md",
+   "bytes": 14392,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/REPORTING_STANDARD_snapshot.md",
+   "bytes": 15880,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/TDD_snapshot.md",
+   "bytes": 22076,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/U09-CF_PRODUCTION_PLAN_snapshot.md",
+   "bytes": 5616,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "HANDOFF.md",
+   "bytes": 7908,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "media/characters/cp004_LeftCurl0.png",
+   "bytes": 2460365,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/LeftCurl0.png"
+  },
+  {
+   "path": "media/characters/cp004_LeftCurl36.png",
+   "bytes": 2461976,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/LeftCurl36.png"
+  },
+  {
+   "path": "media/characters/cp004_LidRejected.png",
+   "bytes": 2153864,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/LidRejected.png"
+  },
+  {
+   "path": "media/characters/cp004_OrcAfter0.png",
+   "bytes": 2138799,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/OrcAfter0.png"
+  },
+  {
+   "path": "media/characters/cp004_OrcAfter100.png",
+   "bytes": 2132390,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/OrcAfter100.png"
+  },
+  {
+   "path": "media/characters/cp004_OrcAfter55.png",
+   "bytes": 2133779,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/OrcAfter55.png"
+  },
+  {
+   "path": "media/characters/cp004_OrcAfterSide.png",
+   "bytes": 1848746,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/OrcAfterSide.png"
+  },
+  {
+   "path": "media/characters/cp004_OrcBefore0.png",
+   "bytes": 2140864,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/OrcBefore0.png"
+  },
+  {
+   "path": "media/characters/cp004_OrcBefore100.png",
+   "bytes": 2133512,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/OrcBefore100.png"
+  },
+  {
+   "path": "media/characters/cp004_RightCurl84.png",
+   "bytes": 2690065,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/RightCurl84.png"
+  },
+  {
+   "path": "media/characters/cp004_TrollAfter0.png",
+   "bytes": 2152170,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/TrollAfter0.png"
+  },
+  {
+   "path": "media/characters/cp004_TrollAfter100.png",
+   "bytes": 2142993,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/TrollAfter100.png"
+  },
+  {
+   "path": "media/characters/cp004_TrollAfter55.png",
+   "bytes": 2146966,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/TrollAfter55.png"
+  },
+  {
+   "path": "media/characters/cp004_TrollAfterSide.png",
+   "bytes": 1790457,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/TrollAfterSide.png"
+  },
+  {
+   "path": "media/characters/cp004_TrollBefore0.png",
+   "bytes": 2161336,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/TrollBefore0.png"
+  },
+  {
+   "path": "media/characters/cp004_TrollBefore100.png",
+   "bytes": 2152190,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/TrollBefore100.png"
+  },
+  {
+   "path": "media/unity/cp004_Fingers.mp4",
+   "bytes": 1702414,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/Fingers.mp4"
+  },
+  {
+   "path": "media/unity/cp004_Portrait.mp4",
+   "bytes": 9458575,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09-CF/review/cp004/Portrait.mp4"
+  },
+  {
+   "path": "REPORT.html",
+   "bytes": 469181,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/01_new.html",
+   "bytes": 320,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/02_exec.html",
+   "bytes": 348,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/03_sprint.html",
+   "bytes": 338,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/04_global.html",
+   "bytes": 350,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/05_roadmap.html",
+   "bytes": 324,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/06_gallery.html",
+   "bytes": 332,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/07_env.html",
+   "bytes": 338,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/08_atlas.html",
+   "bytes": 336,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/09_equip.html",
+   "bytes": 324,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/10_anim.html",
+   "bytes": 323,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/11_audio.html",
+   "bytes": 341,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/12_gameplay.html",
+   "bytes": 329,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/13_perf.html",
+   "bytes": 327,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/14_prod.html",
+   "bytes": 345,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/15_cost.html",
+   "bytes": 331,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/16_tech.html",
+   "bytes": 349,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/17_qa.html",
+   "bytes": 305,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/18_risk.html",
+   "bytes": 331,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/19_lore.html",
+   "bytes": 337,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/20_dec.html",
+   "bytes": 321,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/21_gd.html",
+   "bytes": 341,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/22_next.html",
+   "bytes": 327,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "SESSION_BOOTSTRAP.md",
+   "bytes": 3828,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/CODEX_CF_CP004.json",
+   "bytes": 1709,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/coordination.json",
+   "bytes": 2499,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/delivery.json",
+   "bytes": 239,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/fingers.csv",
+   "bytes": 6068,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/import.csv",
+   "bytes": 146,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/integration.json",
+   "bytes": 16470,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/materials.csv",
+   "bytes": 535,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/OrcAfterRig.txt",
+   "bytes": 2157,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/OrcBeforeRig.txt",
+   "bytes": 2157,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/OrcBind.json",
+   "bytes": 1244,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/OrcIdentity.json",
+   "bytes": 315,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/OrcPortrait.json",
+   "bytes": 294,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/patch.json",
+   "bytes": 942,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/portrait.csv",
+   "bytes": 15114,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/test-unity.json",
+   "bytes": 1298,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/TrollAfterRig.txt",
+   "bytes": 1865,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/TrollBeforeRig.txt",
+   "bytes": 1305,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/TrollBind.json",
+   "bytes": 2191,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/TrollIdentity.json",
+   "bytes": 329,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/TrollPortrait.json",
+   "bytes": 293,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  }
+ ]
+}

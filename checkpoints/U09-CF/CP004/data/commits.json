@@ -1,0 +1,52 @@
+[
+ {
+  "hash": "eddf757",
+  "date": "2026-12-15",
+  "subject": "U09-CF CP004 - powieki, palce trollki, tożsamość bohatera i kontrakt portretowy"
+ },
+ {
+  "hash": "c36baeb",
+  "date": "2026-12-15",
+  "subject": "U09-CF CP003 CODEX - verify seven release digests and prefab attachments"
+ },
+ {
+  "hash": "28d34f6",
+  "date": "2026-12-15",
+  "subject": "U09-CF CP003 CODEX - record URP images, tests, production costs and limitations"
+ },
+ {
+  "hash": "7c94bb5",
+  "date": "2026-12-15",
+  "subject": "U09-CF CP003 CODEX - two Meshy bases, instrumented animation trial and integration scene"
+ },
+ {
+  "hash": "8dc4d76",
+  "date": "2026-12-15",
+  "subject": "U09-CF CP002 CODEX - verify seven release digests and record private integration handoff"
+ },
+ {
+  "hash": "6f045c5",
+  "date": "2026-12-15",
+  "subject": "U09-CF CP002 CODEX - record native captures, FBX screening, clip review and Unity regression evidence"
+ },
+ {
+  "hash": "f5f9204",
+  "date": "2026-12-15",
+  "subject": "U09-CF CP002 CODEX - distinguish local Unity checkpoint from public code revision"
+ },
+ {
+  "hash": "5ec41a3",
+  "date": "2026-12-15",
+  "subject": "U09-CF CP002 CODEX - isolate Meridian motion lab and handoff from shared project"
+ },
+ {
+  "hash": "c818938",
+  "date": "2026-12-14",
+  "subject": "U09-CF CP001: document Meshy provenance, measured transfer fidelity and motion limits"
+ },
+ {
+  "hash": "0bb2660",
+  "date": "2026-12-14",
+  "subject": "U09-CF: preserve Meshy leader source geometry through Blender weight transfer and Unity inspection"
+ }
+]

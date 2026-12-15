@@ -1,0 +1,14 @@
+{
+    "head": true,
+    "neck": true,
+    "eyeLeft": true,
+    "eyeRight": true,
+    "eyelids": true,
+    "blink": true,
+    "jaw": false,
+    "lod": 0,
+    "centerBelowCrown": 0.16500000655651093,
+    "verticalSpan": 0.47999998927116394,
+    "visemes": [],
+    "expressions": []
+}

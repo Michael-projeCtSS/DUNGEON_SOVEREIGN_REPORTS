@@ -1,0 +1,74 @@
+{
+  "OrcBaseColor": {
+    "size": [
+      4096,
+      4096
+    ],
+    "changed_bounds": [
+      3994,
+      26,
+      4070,
+      102
+    ]
+  },
+  "OrcNormal": {
+    "size": [
+      4096,
+      4096
+    ],
+    "changed_bounds": [
+      3994,
+      26,
+      4070,
+      102
+    ]
+  },
+  "OrcMetallicSmoothness": {
+    "size": [
+      2048,
+      2048
+    ],
+    "changed_bounds": [
+      1997,
+      13,
+      2035,
+      51
+    ]
+  },
+  "TrollBaseColor": {
+    "size": [
+      4096,
+      4096
+    ],
+    "changed_bounds": [
+      1284,
+      5,
+      1360,
+      81
+    ]
+  },
+  "TrollNormal": {
+    "size": [
+      4096,
+      4096
+    ],
+    "changed_bounds": [
+      1284,
+      5,
+      1360,
+      81
+    ]
+  },
+  "TrollMetallicSmoothness": {
+    "size": [
+      2048,
+      2048
+    ],
+    "changed_bounds": [
+      642,
+      3,
+      680,
+      41
+    ]
+  }
+}

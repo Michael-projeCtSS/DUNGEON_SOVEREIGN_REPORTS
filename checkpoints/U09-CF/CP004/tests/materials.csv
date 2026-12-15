@@ -1,0 +1,9 @@
+id,map,width,height,format,sRGB,mipLevels,aniso,filter,type
+Orc,Iris,1024,1024,BC7,True,11,8,Trilinear,Default
+Orc,BaseColor,4096,4096,BC7,True,13,8,Trilinear,Default
+Orc,Normal,4096,4096,BC5,False,13,8,Trilinear,NormalMap
+Orc,MetallicSmoothness,2048,2048,BC7,False,12,8,Trilinear,Default
+Troll,Iris,1024,1024,BC7,True,11,8,Trilinear,Default
+Troll,BaseColor,4096,4096,BC7,True,13,8,Trilinear,Default
+Troll,Normal,4096,4096,BC5,False,13,8,Trilinear,NormalMap
+Troll,MetallicSmoothness,2048,2048,BC7,False,12,8,Trilinear,Default

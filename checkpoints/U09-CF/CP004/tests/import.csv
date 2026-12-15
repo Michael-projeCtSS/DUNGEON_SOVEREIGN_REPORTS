@@ -1,0 +1,3 @@
+id,map,width,height,format,sRGB,mipLevels,aniso,filter
+Orc,Iris,1024,1024,BC7,True,11,8,Trilinear
+Troll,Iris,1024,1024,BC7,True,11,8,Trilinear

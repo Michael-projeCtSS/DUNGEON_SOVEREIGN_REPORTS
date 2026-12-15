@@ -1,3 +1,9 @@
+## U09-CF-CP004 • kolejka Character Factory
+
+- CF-01 PARTIAL. Oddzielić ubiór po odtworzeniu anatomii. Domknąć dolną powiekę trollki bez utraty detalu.
+- CF-02 PARTIAL. Pilot gotowy do próby w kliencie portretu. Dodać katalog dopasowanych masek i odczyt w rzeczywistej grze.
+- CF-03 czeka na CF-01. CF-04, CF-05 i CF-07 czekają na CF-03. Brak nowo odblokowanych węzłów.
+
 # Roadmap — gated, not dates
 
 **Od U00 (07.12.2026) produkcja w Unity 6 URP.** Pozycje S02–S06 opisują zakres projektowy niezależny od silnika; implementację budujemy od zera w Unity, bez migracji kodu Godota.

@@ -1,38 +1,20 @@
 [
  {
-  "id": "CF3-1",
-  "text": "Anatomia",
+  "id": "CF-01",
+  "text": "Powieki i palce",
   "status": "PARTIAL",
-  "work": "Dwa nowe modele Meshy. Ork 2,20 m i trollka 2,40 m mają osobne oczy, trzy poziomy detalu ciała i sztywne karwasze na obu przedramionach.",
-  "tests": "tasks.json",
-  "evidence": "tests/tasks.json",
-  "limits": "Ubranie jest częścią siatki. Anatomia pod nim nie jest potwierdzona. Palce są zbyt blisko siebie, trollka ma tylko łańcuchy kciuka i środkowego palca. Chwyt pozostaje otwarty."
+  "work": "Dwie poprawione postacie z CP003, bez generowania nowych baz. Trollka ma 46 zamiast 34 mapowań Humanoid. Ork zachował 52. CF-01 • Poprawiono kształt i materiał powiek, tęczówki i ruch oczu. Obie postacie domykają oczy.",
+  "tests": "fingers.csv, materials.csv, patch.json",
+  "evidence": "tests/TrollBind.json",
+  "limits": "Ubranie jest częścią obu siatek. Pod nim nie potwierdzono kompletności anatomii. Pozostał jasny brzeg pod okiem trollki i ciemny styk powiek orka."
  },
  {
-  "id": "CF3-2",
-  "text": "Materiały",
+  "id": "CF-02",
+  "text": "Tożsamość wyglądu",
   "status": "PARTIAL",
-  "work": "Unity • kolor 4096 BC7 sRGB, normalna 4096 BC5 liniowa, metaliczność i gładkość 2048 BC7 liniowa, anizotropia 8, filtrowanie trójliniowe. Źródłowe mapy JPEG. Brak osobnego AO. Bez powiększania tekstur. Pełne twarze oceniaj w oświetleniu URP.",
-  "tests": "import.csv",
-  "evidence": "tests/import.csv",
-  "limits": "Przy mruganiu widać jasne ślady na brzegach powiek, zwłaszcza u trollki. Spojrzenie nadal jest zbyt szerokie. JawFlex nie wystarcza do mowy. Szyja i uszy mają lokalne przejścia koloru."
- },
- {
-  "id": "CF3-3",
-  "text": "Ruch",
-  "status": "PARTIAL",
-  "work": "Kalibracja 11 klipów na postać po 49 faz. Test 352 faz pośrednich. Najgłębsze przecięcie siatki z podłożem po korekcie wynosi 9,42 mm przy upadku trollki. To wynik próbkowania pozycji, a nie ciągłego pomiaru w potyczce.",
-  "tests": "support.csv",
-  "evidence": "tests/support.csv",
-  "limits": "Klipy w miejscu nie mierzą poślizgu podczas marszu w świecie. Do poprawy przejścia, praca rąk bez rekwizytów i upadek trollki. Test na właściwej mapie nekropolii i build NOT RUN."
- },
- {
-  "id": "CF3-4",
-  "text": "Integracja",
-  "status": "PARTIAL",
-  "work": "W Unity nagrano 18 sekund próby ruchu i 12 sekund potyczki. CombatSim i EncounterView z CP027 obsłużyły pięciu bohaterów i dwa szkielety. Wygrana po 8 s, 39 zdarzeń.",
-  "tests": "events.txt",
-  "evidence": "tests/events.txt",
-  "limits": "Test w kopii. Wdrożenie na main otwarte."
+  "work": "CF-02 • Zapis wyglądu zachowuje tożsamość bohatera i karwasze na niezależnych kopiach. Portret może mrugać po usunięciu skryptów gry.",
+  "tests": "Unity 6000.6.12f1 • kompilacja PASS, 150 EditMode i 7 PlayMode, zero błędów konsoli. URP zmniejszył rozdzielczość cieni dodatkowych świateł w teście. Bez zmiany ustawień.",
+  "evidence": "tests/integration.json",
+  "limits": "Integracja z UI Claude’a, mapa główna, build, wydajność i niezależna ocena SAVITAR • NOT RUN."
  }
 ]

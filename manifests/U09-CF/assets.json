@@ -1,5 +1,31 @@
 [
  {
+  "id": "CF3-ORC-ORC-ATLAS",
+  "name": "Orc • Atlas",
+  "category": "OTHER",
+  "version": "1.1-cp004",
+  "status": "NEEDS REPAIR",
+  "approved": false,
+  "source": "CF3-ORC-ORC CP003 + Blender cf3_finish --portrait + Unity AtlasReview",
+  "output": "Assets/DungeonSovereign/Art/CFMesh/Atlas/Orc/PF_Orc.prefab",
+  "license": "Użycie wewnętrzne. Nie publikować modeli, tekstur ani klipów źródłowych.",
+  "note": "",
+  "stage": "imported_unity"
+ },
+ {
+  "id": "CF3-TROLL-TROLL-ATLAS",
+  "name": "Troll • Atlas",
+  "category": "OTHER",
+  "version": "1.1-cp004",
+  "status": "NEEDS REPAIR",
+  "approved": false,
+  "source": "CF3-TROLL-TROLL CP003 + Blender cf3_finish --portrait + Unity AtlasReview",
+  "output": "Assets/DungeonSovereign/Art/CFMesh/Atlas/Troll/PF_Troll.prefab",
+  "license": "Użycie wewnętrzne. Nie publikować modeli, tekstur ani klipów źródłowych.",
+  "note": "",
+  "stage": "imported_unity"
+ },
+ {
   "id": "CF3-ORC-ORC",
   "name": "Orc",
   "category": "OTHER",

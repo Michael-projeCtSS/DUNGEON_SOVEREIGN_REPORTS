@@ -1,14 +1,14 @@
 {
   "sprint": "U09-CF",
-  "checkpoint": "CP003",
+  "checkpoint": "CP004",
   "stage": "INTERIM / IN PROGRESS",
-  "published_utc": "2026-12-15T10:09:33+00:00",
-  "package_generated_utc": "2026-12-15T10:08:29+00:00",
-  "production_commit": "98c14194ed671100c9ea137b39dcd2cd9b23f9c0",
-  "production_commit_subject": "U09-CF CP003 CODEX - bind two Meshy bases, fit rigid cuffs and validate Humanoid motion in EncounterView",
+  "published_utc": "2026-12-15T15:08:07+00:00",
+  "package_generated_utc": "2026-12-15T15:07:03+00:00",
+  "production_commit": "dae190f908ec41723982a3751337db3d94e18e30",
+  "production_commit_subject": "U09-CF CP004 CODEX - fit eyelids and fingers, replay hero appearance on stripped portrait clones",
   "game_repo": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN",
   "tests": {
-    "utc": "2026-12-15T10:05:15.3215661Z",
+    "utc": "2026-12-15T15:01:38.6201499Z",
     "steps": {
       "editor": {
         "status": "PASS",
@@ -20,7 +20,7 @@
       },
       "tests-editmode": {
         "status": "PASS",
-        "evidence": "142 passed, 0 failed"
+        "evidence": "150 passed, 0 failed"
       },
       "tests-playmode": {
         "status": "PASS",
@@ -39,187 +39,156 @@
     "package_warn": 0
   },
   "whats_new": {
-    "checkpoint": "CP003",
-    "previous": "CP002",
-    "title": "CODEX • Ork i trollka w ruchu",
+    "checkpoint": "CP004",
+    "previous": "CP003",
+    "title": "CODEX • Spojrzenie i dłonie",
     "date": "2026-12-15",
     "isolated": true,
     "native_media": true,
-    "evidence_subdir": "cp003",
-    "goal": "Porównaj sylwetki i twarze z wybranymi referencjami. Sprawdź ruch obu ras i zmianę karwaszy.",
+    "evidence_subdir": "cp004",
+    "nodes": [
+      "CF-01",
+      "CF-02"
+    ],
+    "production_commit": "dae190f908ec41723982a3751337db3d94e18e30",
+    "goal": "Sprawdź brzegi powiek w ruchu i oddzielną pracę palców. Obie bazy pozostają w naprawie.",
     "highlights": [
-      "Dwa nowe modele Meshy. Ork 2,20 m i trollka 2,40 m mają osobne oczy, trzy poziomy detalu ciała i sztywne karwasze na obu przedramionach.",
-      "Po przebudowie siatki liczba wierzchołków w drugim od dołu pasie wysokości trollki wzrosła z 30 do 2 954. Przywróciło to kształt łydek i stawów.",
-      "W Unity nagrano 18 sekund próby ruchu i 12 sekund potyczki. CombatSim i EncounterView z CP027 obsłużyły pięciu bohaterów i dwa szkielety. Wygrana po 8 s, 39 zdarzeń."
+      "Dwie poprawione postacie z CP003, bez generowania nowych baz. Trollka ma 46 zamiast 34 mapowań Humanoid. Ork zachował 52.",
+      "CF-01 • Poprawiono kształt i materiał powiek, tęczówki i ruch oczu. Obie postacie domykają oczy.",
+      "CF-02 • Zapis wyglądu zachowuje tożsamość bohatera i karwasze na niezależnych kopiach. Portret może mrugać po usunięciu skryptów gry."
     ],
     "done": [
-      "Dwa nowe modele Meshy. Ork 2,20 m i trollka 2,40 m mają osobne oczy, trzy poziomy detalu ciała i sztywne karwasze na obu przedramionach.",
-      "Po przebudowie siatki liczba wierzchołków w drugim od dołu pasie wysokości trollki wzrosła z 30 do 2 954. Przywróciło to kształt łydek i stawów.",
-      "W Unity nagrano 18 sekund próby ruchu i 12 sekund potyczki. CombatSim i EncounterView z CP027 obsłużyły pięciu bohaterów i dwa szkielety. Wygrana po 8 s, 39 zdarzeń."
+      "Dwie poprawione postacie z CP003, bez generowania nowych baz. Trollka ma 46 zamiast 34 mapowań Humanoid. Ork zachował 52.",
+      "CF-01 • Poprawiono kształt i materiał powiek, tęczówki i ruch oczu. Obie postacie domykają oczy.",
+      "CF-02 • Zapis wyglądu zachowuje tożsamość bohatera i karwasze na niezależnych kopiach. Portret może mrugać po usunięciu skryptów gry."
     ],
-    "meshy": "270 • zużycie 92",
+    "meshy": "270 • zużycie 0",
     "content": [
       {
-        "title": "Dwie nowe bazy",
+        "title": "Trollka • powieki i spojrzenie",
         "images": [
-          "reports/U09-CF/review/cp003/OrcFace.png",
-          "reports/U09-CF/review/cp003/TrollFace.png",
-          "reports/U09-CF/review/cp003/OrcKit.png",
-          "reports/U09-CF/review/cp003/TrollKit.png"
+          "reports/U09-CF/review/cp004/TrollAfter0.png",
+          "reports/U09-CF/review/cp004/TrollAfter55.png",
+          "reports/U09-CF/review/cp004/TrollAfter100.png",
+          "reports/U09-CF/review/cp004/TrollAfterSide.png"
         ],
-        "desc": "Próba w neutralnym świetle, bez mgły i postprocessingu. Niezależne gałki w przebudowanych oczodołach.",
-        "issues": "Sprawdź szerokość spojrzenia i kształt kłów.",
+        "desc": "Nowy obrys powiek i mniejsza tęczówka. Środek oka przy zamknięciu nie ma już jasnej wachlarzowej plamy.",
+        "issues": "Wciąż widoczny jasny brzeg pod okiem i zbyt równa dolna powieka.",
         "status": "NEEDS REPAIR"
       },
       {
-        "title": "Ork • proporcje i anatomia",
+        "title": "Ork • powieki i spojrzenie",
         "images": [
-          "reports/U09-CF/review/cp003/OrcCompare.png",
-          "reports/U09-CF/review/cp003/Orc0.png",
-          "reports/U09-CF/review/cp003/Orc90.png",
-          "reports/U09-CF/review/cp003/Orc180.png",
-          "reports/U09-CF/review/cp003/Orc35.png",
-          "reports/U09-CF/review/cp003/OrcProfile.png",
-          "reports/U09-CF/review/cp003/OrcHand.png",
-          "reports/U09-CF/review/cp003/OrcFeet.png",
-          "reports/U09-CF/review/cp003/OrcBlink.png",
-          "reports/U09-CF/review/cp003/OrcBracer.png"
+          "reports/U09-CF/review/cp004/OrcAfter0.png",
+          "reports/U09-CF/review/cp004/OrcAfter55.png",
+          "reports/U09-CF/review/cp004/OrcAfter100.png",
+          "reports/U09-CF/review/cp004/OrcAfterSide.png"
         ],
-        "desc": "Ork przyjął pozę A, trollka pozę T. Porównanie bez dodatków i z osobnym karwaszem.",
-        "issues": "Zwróć uwagę na palce, brzegi powiek i połączenie ubrania ze skórą.",
+        "desc": "Przy zamknięciu powiek zniknęły jasne kliny w kącikach. Spojrzenie jest węższe.",
+        "issues": "Cienka linia styku powiek przy silnym zbliżeniu. Sprawdź symetrię i wyraz twarzy.",
         "status": "NEEDS REPAIR"
       },
       {
-        "title": "Ork • od źródła do gry",
+        "title": "Trollka • niezależne palce",
         "images": [
-          "reports/U09-CF/review/cp003/OrcSource.png",
-          "reports/U09-CF/review/cp003/OrcBlender.png",
-          "reports/U09-CF/review/cp003/OrcUnity.png",
-          "reports/U09-CF/review/cp003/OrcGameplay.png"
+          "reports/U09-CF/review/cp004/LeftCurl0.png",
+          "reports/U09-CF/review/cp004/LeftCurl36.png",
+          "reports/U09-CF/review/cp004/RightCurl84.png"
         ],
-        "desc": "Od lewej oryginalny GLB Meshy, redukcja w Blenderze przed operacją oczu, Unity LOD0 i LOD1. Ten sam kadr 2560 × 1440.",
-        "issues": "Miejscami widać zmianę detalu na LOD1.",
-        "status": "NEEDS REPAIR"
+        "desc": "Wolne zgięcie trzech długich palców na obu dłoniach. Kciuk ma osobny łańcuch.",
+        "issues": "Próba nie obejmuje kontaktu dłoni z przedmiotem.",
+        "status": "ART REVIEW REQUIRED"
       },
       {
-        "title": "Trollka • proporcje i anatomia",
+        "title": "Odrzucona próba",
         "images": [
-          "reports/U09-CF/review/cp003/TrollCompare.png",
-          "reports/U09-CF/review/cp003/Troll0.png",
-          "reports/U09-CF/review/cp003/Troll90.png",
-          "reports/U09-CF/review/cp003/Troll180.png",
-          "reports/U09-CF/review/cp003/Troll35.png",
-          "reports/U09-CF/review/cp003/TrollProfile.png",
-          "reports/U09-CF/review/cp003/TrollHand.png",
-          "reports/U09-CF/review/cp003/TrollFeet.png",
-          "reports/U09-CF/review/cp003/TrollBlink.png",
-          "reports/U09-CF/review/cp003/TrollBracer.png"
+          "reports/U09-CF/review/cp004/LidRejected.png"
         ],
-        "desc": "Ork przyjął pozę A, trollka pozę T. Porównanie bez dodatków i z osobnym karwaszem.",
-        "issues": "Zwróć uwagę na palce, brzegi powiek i połączenie ubrania ze skórą.",
-        "status": "NEEDS REPAIR"
-      },
-      {
-        "title": "Trollka • od źródła do gry",
-        "images": [
-          "reports/U09-CF/review/cp003/TrollSource.png",
-          "reports/U09-CF/review/cp003/TrollBlender.png",
-          "reports/U09-CF/review/cp003/TrollUnity.png",
-          "reports/U09-CF/review/cp003/TrollGameplay.png"
-        ],
-        "desc": "Od lewej oryginalny GLB Meshy, redukcja w Blenderze przed operacją oczu, Unity LOD0 i LOD1. Ten sam kadr 2560 × 1440.",
-        "issues": "Miejscami widać zmianę detalu na LOD1.",
-        "status": "NEEDS REPAIR"
+        "desc": "Rozciągnięcie koloru z krawędzi tworzyło smugi. Ten wariant nie trafił do prefabów.",
+        "issues": "Zastąpiono osobnym fragmentem UV.",
+        "status": "REJECTED"
       }
     ],
     "improvements": [
       {
-        "title": "Ork • rozkład geometrii",
-        "before": "reports/U09-CF/review/cp003/OrcDistribution.png",
-        "after": "reports/U09-CF/review/cp003/Orc0.png",
-        "desc": "Zdjęto nadmierną ochronę wybranych obszarów. Porównaj kolana, łydki i ramiona.",
-        "status": "PARTIAL"
+        "title": "Trollka • otwarte oczy",
+        "before": "reports/U09-CF/review/cp004/TrollBefore0.png",
+        "after": "reports/U09-CF/review/cp004/TrollAfter0.png",
+        "desc": "Ta sama kamera i światło. Wciąż widoczny jasny brzeg pod okiem i zbyt równa dolna powieka.",
+        "status": "ART REVIEW REQUIRED"
       },
       {
-        "title": "Ork • oczy",
-        "before": "reports/U09-CF/review/cp003/OrcBefore.png",
-        "after": "reports/U09-CF/review/cp003/OrcFace.png",
-        "desc": "Rozdzielono klucze szczęki i powiek, poprawiono UV oraz osadzenie gałek.",
-        "status": "PARTIAL"
+        "title": "Trollka • zamknięte oczy",
+        "before": "reports/U09-CF/review/cp004/TrollBefore100.png",
+        "after": "reports/U09-CF/review/cp004/TrollAfter100.png",
+        "desc": "Ta sama kamera i światło. Wciąż widoczny jasny brzeg pod okiem i zbyt równa dolna powieka.",
+        "status": "ART REVIEW REQUIRED"
       },
       {
-        "title": "Trollka • rozkład geometrii",
-        "before": "reports/U09-CF/review/cp003/TrollDistribution.png",
-        "after": "reports/U09-CF/review/cp003/Troll0.png",
-        "desc": "Zdjęto nadmierną ochronę wybranych obszarów. Porównaj kolana, łydki i ramiona.",
-        "status": "PARTIAL"
+        "title": "Ork • otwarte oczy",
+        "before": "reports/U09-CF/review/cp004/OrcBefore0.png",
+        "after": "reports/U09-CF/review/cp004/OrcAfter0.png",
+        "desc": "Ta sama kamera i światło. Cienka linia styku powiek przy silnym zbliżeniu. Sprawdź symetrię i wyraz twarzy.",
+        "status": "ART REVIEW REQUIRED"
       },
       {
-        "title": "Trollka • oczy",
-        "before": "reports/U09-CF/review/cp003/TrollBefore.png",
-        "after": "reports/U09-CF/review/cp003/TrollFace.png",
-        "desc": "Rozdzielono klucze szczęki i powiek, poprawiono UV oraz osadzenie gałek.",
-        "status": "PARTIAL"
-      },
-      {
-        "title": "Sprint • klatka 140",
-        "before": "reports/U09-CF/review/cp003/SprintStart.png",
-        "after": "reports/U09-CF/review/cp003/SprintEnd.png",
-        "desc": "Klip z przesunięciem bioder powodował wybieganie z kadru. Zastąpiłem go po sprawdzeniu obu sylwetek. Tempo klipu orka 0,88, trollki 1,04. Oba filmy odtwarzają czas gry 1×.",
-        "status": "PARTIAL"
+        "title": "Ork • zamknięte oczy",
+        "before": "reports/U09-CF/review/cp004/OrcBefore100.png",
+        "after": "reports/U09-CF/review/cp004/OrcAfter100.png",
+        "desc": "Ta sama kamera i światło. Cienka linia styku powiek przy silnym zbliżeniu. Sprawdź symetrię i wyraz twarzy.",
+        "status": "ART REVIEW REQUIRED"
       }
     ],
     "gameplay": [
       {
-        "title": "Ruch i zmiana wyposażenia • 18 s",
-        "desc": "Klipy w miejscu. Karwasze, chód, bieg, sprint, obrót, atak, czar, blok, trafienie i upadek. Gesty bez przedmiotów testują ruch ciała.",
-        "status": "PARTIAL",
-        "video": "reports/U09-CF/review/cp003/Motion.mp4",
-        "video_title": "Ruch i zmiana wyposażenia • 18 s"
+        "video": "reports/U09-CF/review/cp004/Portrait.mp4",
+        "title": "Twarze i zmiana karwaszy",
+        "video_title": "Twarze i zmiana karwaszy",
+        "desc": "14 s • ork, od 7 s trollka. Zbliżenie, mruganie i odczyt wyposażenia podczas ruchu. Widok kontrolny, klient portretów czeka na test.",
+        "status": "ART REVIEW REQUIRED"
       },
       {
-        "title": "Potyczka w Play Mode • 12 s",
-        "desc": "Na istniejących profilach wojownika i maga widać orka i trollkę. Symulacja CP027 na wydzielonej scenie. Brak docelowego ekwipunku i mapy.",
-        "status": "PARTIAL",
-        "video": "reports/U09-CF/review/cp003/Combat.mp4",
-        "video_title": "Potyczka w Play Mode • 12 s"
+        "video": "reports/U09-CF/review/cp004/Fingers.mp4",
+        "title": "Palce obu dłoni",
+        "video_title": "Palce obu dłoni",
+        "desc": "8 s • najpierw lewa, potem prawa. Kolejno trzy palce i wspólne zgięcie. Próba sterowania szkieletem bez rekwizytu.",
+        "status": "ART REVIEW REQUIRED"
       }
     ],
     "fixed": [
-      "Po przebudowie siatki liczba wierzchołków w drugim od dołu pasie wysokości trollki wzrosła z 30 do 2 954. Przywróciło to kształt łydek i stawów."
+      "Rozdzielono łańcuchy i wagi palców trollki. Dodano 12 mapowań.",
+      "Usunięto smugi na powiekach. Kontroler mrugania działa także na pozbawionej skryptów kopii."
     ],
     "new_problems": [
-      "Ubranie jest częścią siatki. Anatomia pod nim nie jest potwierdzona. Palce są zbyt blisko siebie, trollka ma tylko łańcuchy kciuka i środkowego palca. Chwyt pozostaje otwarty.",
-      "Przy mruganiu widać jasne ślady na brzegach powiek, zwłaszcza u trollki. Spojrzenie nadal jest zbyt szerokie. JawFlex nie wystarcza do mowy. Szyja i uszy mają lokalne przejścia koloru.",
-      "Klipy w miejscu nie mierzą poślizgu podczas marszu w świecie. Do poprawy przejścia, praca rąk bez rekwizytów i upadek trollki. Test na właściwej mapie nekropolii i build NOT RUN."
+      "Ubranie jest częścią obu siatek. Pod nim nie potwierdzono kompletności anatomii. Pozostał jasny brzeg pod okiem trollki i ciemny styk powiek orka.",
+      "Chwyt, IK i test chodu z wyposażeniem na mapie pozostają otwarte. Brak gestów ust, dopasowanych włosów i wariantów głowy.",
+      "Integracja z UI Claude’a, mapa główna, build, wydajność i niezależna ocena SAVITAR • NOT RUN."
     ],
     "temporary": [
-      "Próba wyposażenia obejmuje wyłącznie karwasze. Profile z CP027."
+      "Ruch bez obciążenia. Karwasze testowe z CP003. Stały wariant głowy i skóry."
     ],
     "owner_decisions": [
-      "Obie referencje dopuszczone do produkcji. Oceń sylwetki, twarze i ruch niezależnie. Brak ACCEPT_ART modeli."
+      "Ocena spojrzenia i dłoni pozostaje po stronie właściciela. Bez ACCEPT_ART."
     ],
     "next": [
-      "Rozdzielić warstwę ubioru i odbudować brakujące powierzchnie. Rozdzielić palce i poprawić stawy przed dopasowaniem sprzętu.",
-      "Domknąć powieki, usunąć resztki dawnej tekstury oka i zweryfikować mimikę w ruchu.",
-      "Sprawdzić kontakt stóp i nadgarstków w przejściach na mapie. Warianty włosów i kolejne rasy po ustabilizowaniu baz."
+      "Odtworzyć anatomię pod ubiorem na kopii. Oddzielić materiał bez uszkodzenia skóry i skontrolować dolną powiekę trollki.",
+      "Zweryfikować odczyt wyglądu w kliencie portretowym. CF-03 czeka na CF-01. CF-04, CF-05 i CF-07 czekają na CF-03."
     ],
-    "tests_note": "Unity 6000.6.12f1 • PASS kompilacja, 142 EditMode, 7 PlayMode, 0 błędów konsoli. Ostrzeżenie URP o zmniejszeniu cieni dodatkowych świateł w teście projektu. Ocena artystyczna pozostaje otwarta.",
-    "cost_note": "Meshy 362 → 270. Zużyto 92 ze 100 kredytów, po 46 na rasę. Zakupy i dodatkowe API 0 zł. Migawka całego U09-CF 95 743 589 tokenów. Stawka Astra NOT AVAILABLE. Hipotetyczna suma znanych wycen projektu 2 708,80 zł.",
+    "tests_note": "Unity 6000.6.12f1 • kompilacja PASS, 150 EditMode i 7 PlayMode, zero błędów konsoli. URP zmniejszył rozdzielczość cieni dodatkowych świateł w teście. Bez zmiany ustawień.",
+    "cost_note": "0 nowych zadań Meshy, 0 kredytów. Odczyt salda 270. Dodatkowe API 0 zł. Migawka całego U09-CF obejmowała 122 606 426 tokenów. Stawka Astra NOT AVAILABLE. Suma znanych wycen projektu przy odczycie 2 867,31 zł, bez Astry.",
     "tech": [
-      "Meshy 7.5 • geometria 25, Meshy 7 • tekstury 10, kopia do rigowania 5, kontrola 1 i rig 5 na postać. Wykorzystano po jednym zatwierdzonym obrazie. Brak spójnych widoków bocznych. Dziesięć Task ID w tests/tasks.json.",
-      "Ork • 1 433 938 → 294 230 / 117 876 / 45 820 trójkątów ciała. Trollka • 886 972 → 240 624 / 96 460 / 37 550. Karwasz 11 926, po 1 216 pomiarów promienia na przedramię. Dopasowanie w pozie bazowej. Testy A/B/C/D pełnego stroju NOT RUN.",
-      "Źródło i Blender pokazują kolor z GLB bez oświetlenia. W Unity korpus ma materiał bez oświetlenia na planszy porównawczej, oczy pozostają osobne. Średni błąd RGB w środkowym wycinku 1280 × 720 w skali 0–255 między źródłem a Blenderem wynosi 0,89 i 1,99, a między Unity LOD0 i LOD1 wynosi 1,37 i 3,54. Na różnice wpływają też oczy i krawędzie. To nie jest pomiar ostrości.",
-      "Unity • kolor 4096 BC7 sRGB, normalna 4096 BC5 liniowa, metaliczność i gładkość 2048 BC7 liniowa, anizotropia 8, filtrowanie trójliniowe. Źródłowe mapy JPEG. Brak osobnego AO. Bez powiększania tekstur. Pełne twarze oceniaj w oświetleniu URP.",
-      "Kalibracja 11 klipów na postać po 49 faz. Test 352 faz pośrednich. Najgłębsze przecięcie siatki z podłożem po korekcie wynosi 9,42 mm przy upadku trollki. To wynik próbkowania pozycji, a nie ciągłego pomiaru w potyczce.",
-      "Pomiar w edytorze 1600 × 900 po 3 s na LOD, bez VSync i limitu. Dwie postacie podczas chodu. Liczniki UnityStats obejmują przebiegi edytora. Nie wyznaczają budżetu rajdu. Nagrania niezależnie w 1920 × 1080 przy kroku 1/24 s.",
-      "Gałąź codex/u09-cf-cp003 • 98c14194ed671100c9ea137b39dcd2cd9b23f9c0. Prywatny pakiet .local/CF3/CODEX_CF003_INTEGRATION_LOCAL.zip • CRC i SHA-256 PASS. Scena CF_Bases. Tab wybiera, F przybliża, Q/E obraca, G przełącza karwasze, B rozpoczyna walkę. Szczegóły w docs/U09-CF_CP003.md."
+      "CF-01 i CF-02 są częściowe. Gotowy kontrakt pilota CF-02. Dostępny tylko wariant bazowy, para karwaszy lub brak i maska None. Mowa przechodzi w neutralny Idle bez ruchu ust. Przy braku głowy lub śmierci pozostaje stan nieruchomy.",
+      "Blender • ork 294 196 / 117 922 / 45 806 trójkątów ciała, trollka 240 118 / 96 224 / 37 484. Brak wag ponad cztery na wierzchołek i UV poza zakresem w kontrolowanych siatkach. Nie wyklucza to nakładania wysp ani przenikania.",
+      "URP • kolor 4096 BC7 sRGB, normalne 4096 BC5 liniowe, metaliczność i gładkość 2048 BC7 liniowe, tęczówki 1024 BC7. Poza poprawkami powiek 76 × 76 i 38 × 38 pikseli mapy skóry identyczne z CP003 przed kompresją.",
+      "Play Mode • 336 i 192 klatki w stałym kroku 1/24 s. Analiza sekwencji i zapisu ruchu. W próbie pojedynczego palca początek kości dalszego paliczka przemieścił się o 104,365 mm, sąsiednie o 0,000 mm z dokładnością zapisu. Brak pomiaru kontaktu siatki z przedmiotem.",
+      "Wspólna blokada odroczyła powtórkę przy 0,47 GB wolnego RAM. Obie próby ukończono po zwolnieniu pamięci. Skille • 8 porównanych, rozszerzony ds-visual-review w obu klientach projektu. Nie instalowano drugiego zestawu.",
+      "Kod dae190f908ec41723982a3751337db3d94e18e30 • codex/u09-cf-cp004. Lokalny pakiet różnicowy CODEX_CF004_INTEGRATION_LOCAL.zip • CRC i SHA-256 PASS. Wymaga CP003. Źródła objęte ograniczeniami pozostają lokalne. Stan do scalenia per węzeł w tests/CODEX_CF_CP004.json."
     ],
     "checkpoint_cost_pln": null
   },
   "costs_pln": {
     "hypothetical_api_value_sprint": 0.0,
-    "hypothetical_api_value_total": 2708.8,
+    "hypothetical_api_value_total": 2867.31,
     "actual_extra_api_cost": 0.0,
     "note": "wartość hipotetyczna wg publicznego cennika API; faktyczny koszt: abonament, 0 PLN dodatkowo"
   },
@@ -229,11 +198,11 @@
   },
   "links": {
     "latest_md": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/CODEX_LATEST.md",
-    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09-CF/CP003",
+    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09-CF/CP004",
     "gallery": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/README.md",
-    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CF-CP003"
+    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CF-CP004"
   },
   "files_text": 74,
-  "gallery_images": 38,
+  "gallery_images": 16,
   "video_sheets": 2
 }

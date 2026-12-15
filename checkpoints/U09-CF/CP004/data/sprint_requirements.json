@@ -1,0 +1,20 @@
+[
+ {
+  "id": "CF-01",
+  "text": "Powieki i palce",
+  "status": "PARTIAL",
+  "work": "Dwie poprawione postacie z CP003, bez generowania nowych baz. Trollka ma 46 zamiast 34 mapowań Humanoid. Ork zachował 52. CF-01 • Poprawiono kształt i materiał powiek, tęczówki i ruch oczu. Obie postacie domykają oczy.",
+  "tests": "fingers.csv, materials.csv, patch.json",
+  "evidence": "tests/TrollBind.json",
+  "limits": "Ubranie jest częścią obu siatek. Pod nim nie potwierdzono kompletności anatomii. Pozostał jasny brzeg pod okiem trollki i ciemny styk powiek orka."
+ },
+ {
+  "id": "CF-02",
+  "text": "Tożsamość wyglądu",
+  "status": "PARTIAL",
+  "work": "CF-02 • Zapis wyglądu zachowuje tożsamość bohatera i karwasze na niezależnych kopiach. Portret może mrugać po usunięciu skryptów gry.",
+  "tests": "Unity 6000.6.12f1 • kompilacja PASS, 150 EditMode i 7 PlayMode, zero błędów konsoli. URP zmniejszył rozdzielczość cieni dodatkowych świateł w teście. Bez zmiany ustawień.",
+  "evidence": "tests/integration.json",
+  "limits": "Integracja z UI Claude’a, mapa główna, build, wydajność i niezależna ocena SAVITAR • NOT RUN."
+ }
+]

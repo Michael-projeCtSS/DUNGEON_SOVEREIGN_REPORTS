@@ -1,0 +1,74 @@
+{
+  "checkpoint": "U09-CF-CP004",
+  "commit": "dae190f908ec41723982a3751337db3d94e18e30",
+  "owner": "codex",
+  "branch": "codex/u09-cf-cp004",
+  "scoped_files": [
+    ".agents/skills/ds-visual-review/SKILL.md",
+    ".claude/skills/ds-visual-review/SKILL.md",
+    "Unity/DUNGEON SOVEREIGN/Assets/DungeonSovereign/Scripts/Editor/AtlasReview.cs",
+    "Unity/DUNGEON SOVEREIGN/Assets/DungeonSovereign/Scripts/Editor/AtlasReview.cs.meta",
+    "Unity/DUNGEON SOVEREIGN/Assets/DungeonSovereign/Scripts/Editor/BaseReview.cs",
+    "Unity/DUNGEON SOVEREIGN/Assets/DungeonSovereign/Scripts/Runtime/Characters/BasePerformance.cs",
+    "Unity/DUNGEON SOVEREIGN/Assets/DungeonSovereign/Scripts/Runtime/Characters/IdentityBinding.cs",
+    "Unity/DUNGEON SOVEREIGN/Assets/DungeonSovereign/Scripts/Runtime/Characters/IdentityBinding.cs.meta",
+    "Unity/DUNGEON SOVEREIGN/Assets/DungeonSovereign/Scripts/Runtime/Characters/VisualIdentity.cs",
+    "Unity/DUNGEON SOVEREIGN/Assets/DungeonSovereign/Scripts/Runtime/Characters/VisualIdentity.cs.meta",
+    "Unity/DUNGEON SOVEREIGN/Assets/DungeonSovereign/Tests/EditMode/IdentityTests.cs",
+    "Unity/DUNGEON SOVEREIGN/Assets/DungeonSovereign/Tests/EditMode/IdentityTests.cs.meta",
+    "docs/production/CF_SKILLS_CP004.md",
+    "docs/production/contracts/CF_PORTRAIT_CP004.md",
+    "skills/ds-visual-review/SKILL.md",
+    "tools/blender/cf3_finish.py",
+    "tools/blender/cf4_hand.py",
+    "tools/blender/cf4_margin.py",
+    "tools/local_ai/cf_guard.py"
+  ],
+  "local_only": [
+    "Art/CFMesh/Atlas",
+    "Scenes/Characters/CF_Atlas.unity"
+  ],
+  "manual_merge": [
+    "skills/ds-visual-review/SKILL.md",
+    "docs/production/CODEX_CF_CP004.json"
+  ],
+  "consumer": "Claude",
+  "protected": [
+    "main",
+    "UI/Portraits",
+    "ProjectSettings",
+    "URP",
+    "docs/production/state.json"
+  ],
+  "requires": {
+    "CF-01": [
+      "BASE",
+      "OPS-01"
+    ],
+    "CF-02": [
+      "OPS-01"
+    ]
+  },
+  "newly_unblocked": [],
+  "pending": {
+    "CF-03": [
+      "CF-01"
+    ],
+    "CF-04": [
+      "CF-03"
+    ],
+    "CF-05": [
+      "CF-03"
+    ],
+    "CF-07": [
+      "CF-03"
+    ]
+  },
+  "ops01_ack": true,
+  "guard": "CF004 shared GPU mutex. LowResources followed by successful CP004Play.",
+  "mesh_credits": 0,
+  "mesh_balance": 270,
+  "game_ready": false,
+  "savitar": "NOT RUN",
+  "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CF-CP004"
+}

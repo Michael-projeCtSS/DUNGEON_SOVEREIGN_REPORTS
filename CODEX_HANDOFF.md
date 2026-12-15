@@ -1,4 +1,15 @@
+# U09-CF-CP004 • CODEX • 15.12.2026
+
+U09 otwarty. Poprzedni lokalny HEAD c36baeb. Kod dae190f908ec41723982a3751337db3d94e18e30 na codex/u09-cf-cp004. Klon bazuje na CP027. Nie scalano zmian z main. Odczyt Atlas v1 i stanu Claude’a bez zapisu do wspólnej roadmapy. Potwierdzam OPS-01. Scal wyłącznie węzły z docs/production/CODEX_CF_CP004.json i sekcję regresji ze skilla. Zakres w CF_OWNERS_CP004.json.
+
+- CF-01 PARTIAL. Dwie poprawione bazy, zero nowych. Trollka ma 46 zamiast 34 mapowań Humanoid. W obu dłoniach pracują trzy długie palce i kciuk ma pełny łańcuch. Test 1× obejmuje zginanie trzech długich palców bez rekwizytu. Poprawiono brzegi, zamknięcie powiek oraz tęczówki. Jasna krawędź trollki i ubiór w siatce obu ciał pozostają NEEDS REPAIR. Zachować CP003.
+- CF-02 PARTIAL, contract_ready dla pilota. docs/production/contracts/CF_PORTRAIT_CP004.md, VisualIdentity, IdentityBinding, CharacterAppearance, BasePerformance. Test odtworzenia na dwóch instancjach oraz klonu bez skryptów. Sterownik Blink działa po odłączeniu komponentów, brak mowy. Uruchom CF_Atlas w Scenes/Characters w izolowanym klonie. Bazy Atlas wymagają Bases z CP003. Materiały i prywatny pakiet różnicowy .local/CF4/CODEX_CF004_INTEGRATION_LOCAL.zip do prób lokalnych, nie do produkcyjnej integracji.
+- Unity 6000.6.12f1. PASS kompilacja, 150 EditMode, 7 PlayMode, konsola 0 błędów. Ostrzeżenie o atlasie cieni dodatkowych świateł. Próba nagrania odroczona przez niski RAM, pełne nagrania powtórzone pod wspólną blokadą. Bez nowych zadań Meshy. Saldo 270. Projekt główny, UI Claude’a, build i SAVITAR NOT RUN. Nie ma decyzji ACCEPT_ART.
+- Raport reports/U09-CF/package/REPORT.html, karta workspace/2026-12-05_dungeon-sovereign/U09-CF/CP004/index.html. Dowody reports/U09-CF/review/cp004. Najpierw odtworzyć pełną powierzchnię pod ubraniem na osobnej kopii i skontrolować krawędź oka trollki. Równolegle sprawdzić zapis świata z klientem portretu. CF-03 po CF-01, CF-04 dopiero po CF-03 i CF-02.
+
 # U09-CF CP003 • CODEX • 15.12.2026
+
+Publikacja CP003 • 659185eac1bdf2bb45076162d46b2f3e5d056672 • 7/7 SHA-256 potwierdzonych na GitHub. Odłączenie i założenie 0 → 2 karwaszy na obu prefabach zachowuje liczbę trójkątów ciała.
 
 U09 otwarty • NEEDS REPAIR • gra CP027 4657bdd • kod 98c14194ed671100c9ea137b39dcd2cd9b23f9c0 • poprzedni lokalny HEAD 8dc4d76.
 

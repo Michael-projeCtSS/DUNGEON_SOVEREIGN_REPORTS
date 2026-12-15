@@ -1,0 +1,138 @@
+{
+  "id": "Troll",
+  "height": 2.4,
+  "bones": 58,
+  "lod": [
+    {
+      "heightBands": [
+        9146,
+        1081,
+        1793,
+        2311,
+        1753,
+        4146,
+        3319,
+        11263,
+        8471,
+        4821
+      ],
+      "lod": 1,
+      "tri": 96224,
+      "verts": 48104,
+      "uv": 1,
+      "over4": 0,
+      "unweighted": 0,
+      "badUV": 0
+    },
+    {
+      "heightBands": [
+        3554,
+        419,
+        691,
+        905,
+        685,
+        1597,
+        1274,
+        4386,
+        3288,
+        1935
+      ],
+      "lod": 2,
+      "tri": 37484,
+      "verts": 18734,
+      "uv": 1,
+      "over4": 0,
+      "unweighted": 0,
+      "badUV": 0
+    },
+    {
+      "heightBands": [
+        21322,
+        2954,
+        4704,
+        5725,
+        4842,
+        11211,
+        8271,
+        27662,
+        21040,
+        12320
+      ],
+      "lod": 0,
+      "tri": 240118,
+      "verts": 120051,
+      "uv": 1,
+      "over4": 0,
+      "unweighted": 0,
+      "badUV": 0
+    }
+  ],
+  "unweighted": 0,
+  "digits": {
+    "mixamorig:LeftHandIndex": {
+      "joints": [
+        1.095,
+        1.147,
+        1.206,
+        1.255
+      ],
+      "samples": 1374
+    },
+    "mixamorig:LeftHandMiddle": {
+      "joints": [
+        1.095,
+        1.147,
+        1.206,
+        1.27
+      ],
+      "samples": 1484
+    },
+    "mixamorig:LeftHandRing": {
+      "joints": [
+        1.095,
+        1.147,
+        1.206,
+        1.252
+      ],
+      "samples": 1499
+    },
+    "mixamorig:RightHandIndex": {
+      "joints": [
+        1.095,
+        1.147,
+        1.206,
+        1.255
+      ],
+      "samples": 1377
+    },
+    "mixamorig:RightHandMiddle": {
+      "joints": [
+        1.095,
+        1.147,
+        1.206,
+        1.27
+      ],
+      "samples": 1465
+    },
+    "mixamorig:RightHandRing": {
+      "joints": [
+        1.095,
+        1.147,
+        1.206,
+        1.252
+      ],
+      "samples": 1454
+    }
+  },
+  "eyes": [
+    0.049,
+    -0.0005,
+    2.243,
+    0.025
+  ],
+  "atlas_patch": [
+    1322,
+    4053,
+    78
+  ]
+}
