@@ -2,7 +2,7 @@
 
 _Stan bieżący (LATEST ONLY): najpierw „Co nowego”, potem aktualny stan. Historia: [checkpoints/U09](checkpoints/U09) i Releases._
 
-- **Opublikowano:** 2026-12-15T18:59:31+00:00
+- **Opublikowano:** 2026-12-15T19:01:02+00:00
 - **Commit produkcyjny:** `cc5c6e9b7ade9131d1078d4af8cc94af96446d76` — U09 checkpoint 31 (gameplay): role combat audit - boss no longer idle or kitable, healer kit, gear-scaled heals, retuned N/H/M and Mythic+
 - **Testy Unity:** 2026-12-15T18:55:49.7132543Z — editor PASS, csharp-compile PASS, tests-editmode PASS, tests-playmode PASS, console PASS
 - **Spójność:** intel 0 ERROR / 0 WARN; archiwa 0 ERROR / 0 WARN

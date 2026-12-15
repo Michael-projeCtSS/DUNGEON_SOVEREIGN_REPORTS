@@ -2,7 +2,7 @@
   "sprint": "U09",
   "checkpoint": "CP031",
   "stage": "INTERIM / IN PROGRESS",
-  "published_utc": "2026-12-15T18:59:31+00:00",
+  "published_utc": "2026-12-15T19:01:02+00:00",
   "package_generated_utc": "2026-12-15T18:57:27+00:00",
   "production_commit": "cc5c6e9b7ade9131d1078d4af8cc94af96446d76",
   "production_commit_subject": "U09 checkpoint 31 (gameplay): role combat audit - boss no longer idle or kitable, healer kit, gear-scaled heals, retuned N/H/M and Mythic+",
