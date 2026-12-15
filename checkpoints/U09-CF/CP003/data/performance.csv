@@ -1,0 +1,4 @@
+batches,draw_calls,fps_avg,frametime_ms,mode,notes,ram_mb,resolution,scene,tris,units,vram_mb
+NOT AVAILABLE,50,721.0,1.387,Chód LOD0,Play Mode • p99 1.954 ms • 3 s bez zapisu filmu,NOT AVAILABLE,1600 × 900,CF_Bases,2884104,2,NOT AVAILABLE
+NOT AVAILABLE,50,685.4,1.459,Chód LOD1,Play Mode • p99 2.292 ms • 3 s bez zapisu filmu,NOT AVAILABLE,1600 × 900,CF_Bases,1281514,2,NOT AVAILABLE
+NOT AVAILABLE,50,743.4,1.345,Chód LOD2,Play Mode • p99 1.954 ms • 3 s bez zapisu filmu,NOT AVAILABLE,1600 × 900,CF_Bases,626684,2,NOT AVAILABLE

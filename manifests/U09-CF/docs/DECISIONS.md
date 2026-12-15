@@ -516,3 +516,7 @@ Właściciel wymaga izolacji od pracy Claude i zerowego wydatku Meshy. CF09 pozo
 
 ## U09-CF CP002 • CODEX • 15.12.2026
 Właściciel utrzymuje priorytet rozgrywki, postaci i animacji. Cinematici wstrzymani. Brak ACCEPT_ART oraz zgody na podmianę modelu w main.
+
+## U09-CF CP003 • 15.12.2026
+
+Zgoda właściciela na oba wybrane obrazy do produkcji orka i trollki. Sunweave pozostaje odrzuconym eksperymentem. Brak ACCEPT_ART modeli. U09 otwarty.

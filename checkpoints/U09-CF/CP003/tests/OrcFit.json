@@ -1,0 +1,14 @@
+{
+  "Left": {
+    "tri": 11926,
+    "samples": 1216,
+    "minimumRadius": 0.06995113519951701,
+    "maximumRadius": 0.13030288368463516
+  },
+  "Right": {
+    "tri": 11926,
+    "samples": 1216,
+    "minimumRadius": 0.05618272442370653,
+    "maximumRadius": 0.13140935404226184
+  }
+}

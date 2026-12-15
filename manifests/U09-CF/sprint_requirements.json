@@ -1,56 +1,38 @@
 [
  {
-  "id": "CF2-1",
-  "text": "Przegląd biblioteki",
+  "id": "CF3-1",
+  "text": "Anatomia",
   "status": "PARTIAL",
-  "work": "Blender 5.3 • import 274 FBX bez błędu. Ze 126 postaci 10 kandydatów technicznych, 53 do naprawy lub sprawdzenia, 61 starszych, 2 odrzucone. Dodatkowo 37 modeli sprzętu i 111 otoczenia. 205 plików animacji tylko zinwentaryzowano. Ocena wyglądu całej biblioteki pozostaje otwarta.",
-  "tests": "audit.csv",
-  "evidence": "tests/audit.csv",
-  "limits": "Wygląd nieoceniony dla całej biblioteki."
+  "work": "Dwa nowe modele Meshy. Ork 2,20 m i trollka 2,40 m mają osobne oczy, trzy poziomy detalu ciała i sztywne karwasze na obu przedramionach.",
+  "tests": "tasks.json",
+  "evidence": "tests/tasks.json",
+  "limits": "Ubranie jest częścią siatki. Anatomia pod nim nie jest potwierdzona. Palce są zbyt blisko siebie, trollka ma tylko łańcuchy kciuka i środkowego palca. Chwyt pozostaje otwarty."
  },
  {
-  "id": "CF2-2",
-  "text": "Przeniesienie PBR",
-  "status": "COMPLETE",
-  "work": "2048² • BC7 sRGB kolor i włosy, BC5 normalna, BC7 liniowa maska. Anizotropia 8, 12 poziomów mip. Bez osobnej mapy AO w źródle. Starsze orki i trolle U03F wycofane. Ich tekstur nie obniżył importer. Źródła i błędy atlasu opisano w planie CF.",
-  "tests": "transfer.json",
-  "evidence": "tests/transfer.json",
-  "limits": "Źródło 2K."
- },
- {
-  "id": "CF2-3",
-  "text": "Odłączane dodatki",
-  "status": "ART REVIEW REQUIRED",
-  "work": "W Unity można zdjąć kok i pasma Sunweave oraz osobno diadem Meridian. Oryginał Meshy pozostaje nienaruszony.",
-  "tests": "fit.json",
-  "evidence": "tests/fit.json",
-  "limits": "Włosy z tyłu, szata i płyty barkowe wciąż tworzą część ciała. Zbyt równe bruzdy koka. Oczy są nakładkami bez ruchu powiek."
- },
- {
-  "id": "CF2-4",
-  "text": "Przejścia i podpora",
+  "id": "CF3-2",
+  "text": "Materiały",
   "status": "PARTIAL",
-  "work": "Najgłębsze przecięcie gruntu w 264 klatkach maga spadło z 64,60 do 1,28 mm po korekcie przejść. Nie ocenia to pozostałych postaci.",
-  "tests": "floor.csv",
-  "evidence": "tests/floor.csv",
-  "limits": "Odrzucam przewrót łotrzyka ze zbyt dużym prześwitem i chwyt z wysokości blatu do podnoszenia z ziemi. Młot i strzał z łuku NOT RUN."
+  "work": "Unity • kolor 4096 BC7 sRGB, normalna 4096 BC5 liniowa, metaliczność i gładkość 2048 BC7 liniowa, anizotropia 8, filtrowanie trójliniowe. Źródłowe mapy JPEG. Brak osobnego AO. Bez powiększania tekstur. Pełne twarze oceniaj w oświetleniu URP.",
+  "tests": "import.csv",
+  "evidence": "tests/import.csv",
+  "limits": "Przy mruganiu widać jasne ślady na brzegach powiek, zwłaszcza u trollki. Spojrzenie nadal jest zbyt szerokie. JawFlex nie wystarcza do mowy. Szyja i uszy mają lokalne przejścia koloru."
  },
  {
-  "id": "CF2-5",
-  "text": "Ruch i walka",
+  "id": "CF3-3",
+  "text": "Ruch",
   "status": "PARTIAL",
-  "work": "Na arenie walczy pięciu bohaterów z trzema szkieletami. 65 zdarzeń w CombatSim z CP027, wygrana po 10,7 s.",
-  "tests": "action_gates.csv",
-  "evidence": "tests/action_gates.csv",
-  "limits": "Chwyt, synchronizacja trafień, sztywność płyt, IK i testy A/B/C/D pozostają otwarte. Brak testu docelowej nekropolii i buildu."
+  "work": "Kalibracja 11 klipów na postać po 49 faz. Test 352 faz pośrednich. Najgłębsze przecięcie siatki z podłożem po korekcie wynosi 9,42 mm przy upadku trollki. To wynik próbkowania pozycji, a nie ciągłego pomiaru w potyczce.",
+  "tests": "support.csv",
+  "evidence": "tests/support.csv",
+  "limits": "Klipy w miejscu nie mierzą poślizgu podczas marszu w świecie. Do poprawy przejścia, praca rąk bez rekwizytów i upadek trollki. Test na właściwej mapie nekropolii i build NOT RUN."
  },
  {
-  "id": "CF2-6",
-  "text": "Profilowanie",
+  "id": "CF3-4",
+  "text": "Integracja",
   "status": "PARTIAL",
-  "work": "URP • skala 1, MSAA 1×, cienie 2048 do 50 m. Bez mgły i postprocessingu. Edytor 1600 × 900, VSync 0, brak limitu, po 4,001 s. Solo średnia 1,254 ms, p99 2,828 ms i 25 wywołań rysowania. Arena 1,550 ms, p99 3,575 ms i 86 wywołań. Liczniki edytora uwzględniają dodatkowe przebiegi.",
-  "tests": "profile.csv",
-  "evidence": "tests/profile.csv",
-  "limits": "Po próbie edytor zajmował 3589783552 B, cały GPU 7202 MiB także z innymi procesami. VRAM procesu NOT AVAILABLE. Bez prognozy wydajności rajdu."
+  "work": "W Unity nagrano 18 sekund próby ruchu i 12 sekund potyczki. CombatSim i EncounterView z CP027 obsłużyły pięciu bohaterów i dwa szkielety. Wygrana po 8 s, 39 zdarzeń.",
+  "tests": "events.txt",
+  "evidence": "tests/events.txt",
+  "limits": "Test w kopii. Wdrożenie na main otwarte."
  }
 ]

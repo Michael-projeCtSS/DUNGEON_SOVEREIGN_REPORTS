@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "name": "Troll.png",
+      "size": 1457066,
+      "sha256": "9d44ac296169dc05c5481d6a1271b1d64b89efe1e350e807e71c043cb386bf94"
+    },
+    {
+      "name": "TrollMaster.glb",
+      "size": 21288156,
+      "sha256": "1d91c448cf6ba2fafa8dafef0bfb1f392b67a48e2a590b36c99f12ef1554f53d"
+    },
+    {
+      "name": "TrollPBR.glb",
+      "size": 60568392,
+      "sha256": "b635795bde430890de263a3e82118d0b15a8f8020a822615ae14fa11be7af9e5"
+    },
+    {
+      "name": "TrollRig.fbx",
+      "size": 50108364,
+      "sha256": "901e843bc3f8ba822c9278e9b9198c125159adfd253dc398ccfc5ffcd607ce16"
+    }
+  ],
+  "faceMAE8": [
+    1.987,
+    6.27,
+    3.542
+  ],
+  "roi": [
+    640,
+    360,
+    1920,
+    1080
+  ]
+}

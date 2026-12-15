@@ -1,0 +1,74 @@
+{
+  "model": "Orc",
+  "sha256": "6fe9c86121038ec3714a63d0c617b815f0c49b733d4ab26d3336485dc60d6e96",
+  "bytes": 67824252,
+  "tri": 1433938,
+  "maps": {
+    "baseColorTexture": {
+      "dims": [
+        4096,
+        4096
+      ],
+      "format": "image/jpeg",
+      "span": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          239
+        ],
+        [
+          0,
+          184
+        ]
+      ],
+      "sha256": "de0b4b899ce624c541644cd0ee0f8e86a03144b2d89f464df676afbd4182fb79"
+    },
+    "normalTexture": {
+      "dims": [
+        4096,
+        4096
+      ],
+      "format": "image/png",
+      "span": [
+        [
+          52,
+          200
+        ],
+        [
+          51,
+          197
+        ],
+        [
+          224,
+          255
+        ]
+      ],
+      "sha256": "917038b8b59248ea010a38367d5b81f526dd594d10fa5ef2e6f6e1ff96673458"
+    },
+    "metallicRoughnessTexture": {
+      "dims": [
+        2048,
+        2048
+      ],
+      "format": "image/png",
+      "span": [
+        [
+          255,
+          255
+        ],
+        [
+          36,
+          185
+        ],
+        [
+          0,
+          139
+        ]
+      ],
+      "sha256": "b6c487ee6cc4427885c71203ff6196ebad0094d3cce95b774bf354028c970cc0"
+    }
+  }
+}

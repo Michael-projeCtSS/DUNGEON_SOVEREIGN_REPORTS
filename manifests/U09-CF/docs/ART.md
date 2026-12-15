@@ -262,3 +262,7 @@ Sprawdzać oryginał Meshy przed i po remeshu na zgodnych kadrach. Porównanie i
 
 ## U09-CF CP002 • CODEX • 15.12.2026
 Źródła i LOD przechowujemy osobno. Porównanie albedo i PBR w stałej kamerze poprzedza odbiór. Wytyczne i odstępstwa w U09-CF_PRODUCTION_PLAN.md.
+
+## U09-CF CP003 • 15.12.2026
+
+Ubranie jest częścią siatki. Anatomia pod nim nie jest potwierdzona. Palce są zbyt blisko siebie, trollka ma tylko łańcuchy kciuka i środkowego palca. Chwyt pozostaje otwarty. Przy mruganiu widać jasne ślady na brzegach powiek, zwłaszcza u trollki. Spojrzenie nadal jest zbyt szerokie. JawFlex nie wystarcza do mowy. Szyja i uszy mają lokalne przejścia koloru. Patrz U09-CF_CP003.md.

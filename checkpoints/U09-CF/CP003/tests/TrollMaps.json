@@ -1,0 +1,74 @@
+{
+  "model": "Troll",
+  "sha256": "b635795bde430890de263a3e82118d0b15a8f8020a822615ae14fa11be7af9e5",
+  "bytes": 60568392,
+  "tri": 886972,
+  "maps": {
+    "baseColorTexture": {
+      "dims": [
+        4096,
+        4096
+      ],
+      "format": "image/jpeg",
+      "span": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          254
+        ],
+        [
+          0,
+          254
+        ]
+      ],
+      "sha256": "1ec6f2d0806c8659e13d1ee9f277cb0ad15ea77d63cae3f2234707283cc7388e"
+    },
+    "normalTexture": {
+      "dims": [
+        4096,
+        4096
+      ],
+      "format": "image/png",
+      "span": [
+        [
+          57,
+          199
+        ],
+        [
+          55,
+          197
+        ],
+        [
+          228,
+          255
+        ]
+      ],
+      "sha256": "2eaf159f02e9fcd2358fe92f2452b8b11b7b4368285a11b34b3624269c7584b4"
+    },
+    "metallicRoughnessTexture": {
+      "dims": [
+        2048,
+        2048
+      ],
+      "format": "image/png",
+      "span": [
+        [
+          255,
+          255
+        ],
+        [
+          63,
+          205
+        ],
+        [
+          0,
+          130
+        ]
+      ],
+      "sha256": "662cd87bf3e600b44f594165d1eaed3f2630ca732f7f03407feaa316388d96f0"
+    }
+  }
+}

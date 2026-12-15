@@ -1,0 +1,39 @@
+  0,6s Attack Borin (Wojownik) → Szkielet wojownik: Uderzenie tarczą 73
+  0,8s Attack Sylwen (Łowca) → Szkielet wojownik: Strzał 66
+  1,0s Attack Szkielet wojownik → Borin (Wojownik): cios 18
+  1,2s Attack Kesh (Łotrzyk) → Szkielet wojownik: Cios 78
+  1,3s Attack Alda (Kapłan) → Szkielet wojownik: Pokuta 26
+  1,3s Attack Kesh (Łotrzyk) → Szkielet wojownik: Cios w plecy 173
+  1,3s Attack Szkielet wojownik → Borin (Wojownik): cios 19
+  1,5s Attack Borin (Wojownik) → Szkielet wojownik: Cios młotem 39
+  2,0s Attack Sylwen (Łowca) → Szkielet wojownik: Strzał 60
+  2,3s Attack Kesh (Łotrzyk) → Szkielet wojownik: Cios 67
+  2,3s Attack Ilmar (Mag) → Szkielet wojownik: Lodowy pocisk 137
+  2,7s Attack Szkielet wojownik → Borin (Wojownik): cios 17
+  2,9s Attack Alda (Kapłan) → Szkielet wojownik: Pokuta 26
+  3,0s Attack Borin (Wojownik) → Szkielet wojownik: Cios młotem 39
+  3,0s Attack Szkielet wojownik → Borin (Wojownik): cios 19
+  3,2s Attack Sylwen (Łowca) → Szkielet wojownik: Strzał 65
+  3,3s Attack Kesh (Łotrzyk) → Szkielet wojownik: Cios 67
+  4,3s Attack Kesh (Łotrzyk) → Szkielet wojownik: Cios 66
+  4,4s Attack Sylwen (Łowca) → Szkielet wojownik: Strzał 37
+  4,4s Death Szkielet wojownik ginie
+  4,5s Attack Borin (Wojownik) → Szkielet wojownik: Cios młotem 38
+  4,5s Attack Alda (Kapłan) → Szkielet wojownik: Pokuta 26
+  4,7s Attack Szkielet wojownik → Borin (Wojownik): cios 17
+  5,3s Attack Kesh (Łotrzyk) → Szkielet wojownik: Cios 80
+  5,6s Attack Sylwen (Łowca) → Szkielet wojownik: Strzał 59
+  6,0s Attack Borin (Wojownik) → Szkielet wojownik: Cios młotem 37
+  6,1s Attack Alda (Kapłan) → Szkielet wojownik: Pokuta 23
+  6,3s Attack Kesh (Łotrzyk) → Szkielet wojownik: Cios 80
+  6,4s Attack Kesh (Łotrzyk) → Szkielet wojownik: Cios w plecy 170
+  6,4s Attack Szkielet wojownik → Borin (Wojownik): cios 19
+  6,7s Attack Borin (Wojownik) → Szkielet wojownik: Uderzenie tarczą 83
+  6,8s Attack Sylwen (Łowca) → Szkielet wojownik: Strzał 58
+  6,9s Attack Ilmar (Mag) → Szkielet wojownik: Lodowy pocisk 137
+  7,4s Attack Kesh (Łotrzyk) → Szkielet wojownik: Cios 76
+  7,6s Attack Borin (Wojownik) → Szkielet wojownik: Cios młotem 38
+  7,7s Attack Alda (Kapłan) → Szkielet wojownik: Pokuta 24
+  8,0s Attack Sylwen (Łowca) → Szkielet wojownik: Strzał 13
+  8,0s Death Szkielet wojownik ginie
+  8,0s Victory Zwycięstwo: Próba baz (8,0 s)

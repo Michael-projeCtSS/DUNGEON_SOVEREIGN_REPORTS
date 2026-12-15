@@ -1,55 +1,53 @@
-# CODEX · U09-CF CP002
+# CODEX · U09-CF CP003
 
-[Pełny raport](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CF-CP002) · [Galeria](galleries/U09-CF/README.md) · [Dane techniczne](checkpoints/U09-CF/CP002)
+[Pełny raport](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CF-CP003) · [Galeria](galleries/U09-CF/README.md) · [Dane techniczne](checkpoints/U09-CF/CP003)
 
-[Kod gry](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN/commit/cc29081c35fd890ee61ebc3d22c3dc9c007c65f9)
+[Kod gry](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN/commit/98c14194ed671100c9ea137b39dcd2cd9b23f9c0)
 
-Unity 6000.6.12f1 • kompilacja, 142 EditMode i 7 PlayMode PASS. 0 błędów konsoli. Ocena ruchu PARTIAL.
+Unity 6000.6.12f1 • PASS kompilacja, 142 EditMode, 7 PlayMode, 0 błędów konsoli. Ostrzeżenie URP o zmniejszeniu cieni dodatkowych świateł w teście projektu. Ocena artystyczna pozostaje otwarta.
 
-Meshy 362 → 362. Wykorzystano 0 kredytów. Dodatkowe API 0 zł. Migawka całego U09-CF obejmuje 55 792 253 tokenów. Wycena Astra NOT AVAILABLE. Suma znanych wycen projektu 2677,28 zł, bez nieznanych stawek.
-# Co nowego · CP002 · U09-CF
-
-
-
-_Wygenerowano 2026-12-14T23:11:35+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+Meshy 362 → 270. Zużyto 92 ze 100 kredytów, po 46 na rasę. Zakupy i dodatkowe API 0 zł. Migawka całego U09-CF 95 743 589 tokenów. Stawka Astra NOT AVAILABLE. Hipotetyczna suma znanych wycen projektu 2 708,80 zł.
+# Co nowego · CP003 · U09-CF
 
 
 
-Aktualizacja 2026-12-14T23:11:35+00:00; poprzedni checkpoint CP001. LATEST ONLY: stan bieżący, historia w repozytorium raportów.
+_Wygenerowano 2026-12-15T10:08:29+00:00 przez tools/report_intel.py z danych projektu. Brak danych = NOT AVAILABLE, brak pomiaru = NOT RUN._
+
+
+
+Aktualizacja 2026-12-15T10:08:29+00:00; poprzedni checkpoint CP002. LATEST ONLY: stan bieżący, historia w repozytorium raportów.
 
 
 
 ## Wykonano od poprzedniego checkpointu
 
-- W Unity można zdjąć kok i pasma Sunweave oraz osobno diadem Meridian. Oryginał Meshy pozostaje nienaruszony.
+- Dwa nowe modele Meshy. Ork 2,20 m i trollka 2,40 m mają osobne oczy, trzy poziomy detalu ciała i sztywne karwasze na obu przedramionach.
 
-- Najgłębsze przecięcie gruntu w 264 klatkach maga spadło z 64,60 do 1,28 mm po korekcie przejść. Nie ocenia to pozostałych postaci.
+- Po przebudowie siatki liczba wierzchołków w drugim od dołu pasie wysokości trollki wzrosła z 30 do 2 954. Przywróciło to kształt łydek i stawów.
 
-- Na arenie walczy pięciu bohaterów z trzema szkieletami. 65 zdarzeń w CombatSim z CP027, wygrana po 10,7 s.
+- W Unity nagrano 18 sekund próby ruchu i 12 sekund potyczki. CombatSim i EncounterView z CP027 obsłużyły pięciu bohaterów i dwa szkielety. Wygrana po 8 s, 39 zdarzeń.
 
 
 
 ## Naprawione błędy
 
-- W Unity można zdjąć kok i pasma Sunweave oraz osobno diadem Meridian. Oryginał Meshy pozostaje nienaruszony.
-
-- Najgłębsze przecięcie gruntu w 264 klatkach maga spadło z 64,60 do 1,28 mm po korekcie przejść. Nie ocenia to pozostałych postaci.
+- Po przebudowie siatki liczba wierzchołków w drugim od dołu pasie wysokości trollki wzrosła z 30 do 2 954. Przywróciło to kształt łydek i stawów.
 
 
 
 ## Tymczasowe (do wymiany)
 
-- Wariant maga do oceny. Osobna arena i kontrola przejść tylko dla obserwowanej postaci.
+- Próba wyposażenia obejmuje wyłącznie karwasze. Profile z CP027.
 
 
 
 ## Nowo wykryte problemy
 
-- Włosy z tyłu, szata i płyty barkowe wciąż tworzą część ciała. Zbyt równe bruzdy koka. Oczy są nakładkami bez ruchu powiek.
+- Ubranie jest częścią siatki. Anatomia pod nim nie jest potwierdzona. Palce są zbyt blisko siebie, trollka ma tylko łańcuchy kciuka i środkowego palca. Chwyt pozostaje otwarty.
 
-- Odrzucam przewrót łotrzyka ze zbyt dużym prześwitem i chwyt z wysokości blatu do podnoszenia z ziemi. Młot i strzał z łuku NOT RUN.
+- Przy mruganiu widać jasne ślady na brzegach powiek, zwłaszcza u trollki. Spojrzenie nadal jest zbyt szerokie. JawFlex nie wystarcza do mowy. Szyja i uszy mają lokalne przejścia koloru.
 
-- Chwyt, synchronizacja trafień, sztywność płyt, IK i testy A/B/C/D pozostają otwarte. Brak testu docelowej nekropolii i buildu.
+- Klipy w miejscu nie mierzą poślizgu podczas marszu w świecie. Do poprawy przejścia, praca rąk bez rekwizytów i upadek trollki. Test na właściwej mapie nekropolii i build NOT RUN.
 
 
 
@@ -61,92 +59,106 @@ NOT AVAILABLE
 
 ## Wymaga decyzji właściciela
 
-- Ocena twarzy i dopasowania diademu niezależnie od oceny ruchu. Brak automatycznej akceptacji.
+- Obie referencje dopuszczone do produkcji. Oceń sylwetki, twarze i ruch niezależnie. Brak ACCEPT_ART modeli.
 
 
 
 ## Koszt ostatniego checkpointu
 
-NOT AVAILABLE (brak wpisu poprzedniego checkpointu w data/checkpoints.json). Meshy 362 → 362. Wykorzystano 0 kredytów. Dodatkowe API 0 zł. Migawka całego U09-CF obejmuje 55 792 253 tokenów. Wycena Astra NOT AVAILABLE. Suma znanych wycen projektu 2677,28 zł, bez nieznanych stawek.
+NOT AVAILABLE (brak wpisu poprzedniego checkpointu w data/checkpoints.json). Meshy 362 → 270. Zużyto 92 ze 100 kredytów, po 46 na rasę. Zakupy i dodatkowe API 0 zł. Migawka całego U09-CF 95 743 589 tokenów. Stawka Astra NOT AVAILABLE. Hipotetyczna suma znanych wycen projektu 2 708,80 zł.
 
 
 
 ## Następne zadania
 
-- Nowa, kompletna baza anatomiczna z osobnymi włosami i ubraniem po zatwierdzeniu projektu. Dwie sylwetki do sprawdzenia dopasowania.
+- Rozdzielić warstwę ubioru i odbudować brakujące powierzchnie. Rozdzielić palce i poprawić stawy przed dopasowaniem sprzętu.
 
-- Zastąpić przewrót, sprawdzić kontakt dłoni i zdarzenia w docelowej scenie. Nie przenosić BakeMesh na tłum.
+- Domknąć powieki, usunąć resztki dawnej tekstury oka i zweryfikować mimikę w ruchu.
+
+- Sprawdzić kontakt stóp i nadgarstków w przejściach na mapie. Warianty włosów i kolejne rasy po ustabilizowaniu baz.
 
 
 
-## Nowe modele, grafiki i nagrania (34)
+## Nowe modele, grafiki i nagrania (40)
 
-- [Po • Meridian](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_After.jpg) — characters
+- [Ork • Referencja i model Unity](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcCompare.jpg) — characters
 
-- [Profil](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Profile.jpg) — characters
+- [Ork • Przód](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_Orc0.jpg) — characters
 
-- [Kok i stara warstwa włosów](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Knot.jpg) — characters
+- [Ork • Bok](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_Orc90.jpg) — characters
 
-- [Twarz](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Close.jpg) — characters
+- [Ork • Tył](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_Orc180.jpg) — characters
 
-- [Strój](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Robe.jpg) — characters
+- [Ork • Trzy czwarte](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_Orc35.jpg) — characters
 
-- [Przód](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Mage0.jpg) — characters
+- [Ork • Twarz](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcFace.jpg) — characters
 
-- [Bok](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Mage90.jpg) — characters
+- [Ork • Profil](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcProfile.jpg) — characters
 
-- [Tył](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Mage180.jpg) — characters
+- [Ork • Domknięcie powiek](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcBlink.jpg) — characters
 
-- [Trzy czwarte](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Mage35.jpg) — characters
+- [Ork • Stopy](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcFeet.jpg) — characters
 
-- [GLB • Meshy](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Meshy.jpg) — characters
+- [Ork • Dłoń](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcHand.jpg) — characters
 
-- [FBX • Blender](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Blender.jpg) — characters
+- [Ork • Z karwaszami](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcKit.jpg) — characters
 
-- [Albedo • Unity](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Unity.jpg) — characters
+- [Ork • Karwasz](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcBracer.jpg) — characters
 
-- [LOD0](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_LOD0.jpg) — characters
+- [Ork • Pierwsze powieki](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcBefore.jpg) — characters
 
-- [LOD1](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_LOD1.jpg) — characters
+- [Ork • Meshy • oryginalny GLB](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcSource.jpg) — characters
 
-- [LOD2](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_LOD2.jpg) — characters
+- [Ork • Blender • po redukcji](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcBlender.jpg) — characters
 
-- [Przewrót](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Dodge10.jpg) — characters
+- [Ork • Unity • LOD0](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcUnity.jpg) — characters
 
-- [Chwyt](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Pickup10.jpg) — characters
+- [Ork • Unity • LOD1](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcGameplay.jpg) — characters
 
-- [Blok](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Block10.jpg) — characters
+- [Ork • Pierwsza redukcja](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_OrcDistribution.jpg) — characters
 
-- [Rytuał](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Rite10.jpg) — characters
+- [Trollka • Referencja i model Unity](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollCompare.jpg) — characters
 
-- [Tank](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Role0.jpg) — characters
+- [Trollka • Przód](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_Troll0.jpg) — characters
 
-- [Uzdrowiciel](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Role1.jpg) — characters
+- [Trollka • Bok](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_Troll90.jpg) — characters
 
-- [Łotrzyk](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Role2.jpg) — characters
+- [Trollka • Tył](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_Troll180.jpg) — characters
 
-- [Łowca](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Role3.jpg) — characters
+- [Trollka • Trzy czwarte](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_Troll35.jpg) — characters
 
-- [Mag](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Role4.jpg) — characters
+- [Trollka • Twarz](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollFace.jpg) — characters
 
-- [Arena](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Take2_101.jpg) — characters
+- [Trollka • Profil](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollProfile.jpg) — characters
 
-- [Twarz • ten sam kadr • Przed](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_Before.jpg) — characters
+- [Trollka • Domknięcie powiek](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollBlink.jpg) — characters
 
-- [Mag • kontakt w biegu • Przed](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_MAGEPre.jpg) — characters
+- [Trollka • Stopy](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollFeet.jpg) — characters
 
-- [Mag • kontakt w biegu • Po](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_MAGEPost.jpg) — characters
+- [Trollka • Dłoń](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollHand.jpg) — characters
 
-- [Ork • kontakt w biegu • Przed](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_LDR-ORCPre.jpg) — characters
+- [Trollka • Z karwaszami](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollKit.jpg) — characters
 
-- [Ork • kontakt w biegu • Po](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_LDR-ORCPost.jpg) — characters
+- [Trollka • Karwasz](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollBracer.jpg) — characters
 
-- [Troll • kontakt w biegu • Przed](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_LDR-TROLLPre.jpg) — characters
+- [Trollka • Pierwsze powieki](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollBefore.jpg) — characters
 
-- [Troll • kontakt w biegu • Po](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp002_LDR-TROLLPost.jpg) — characters
+- [Trollka • Meshy • oryginalny GLB](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollSource.jpg) — characters
 
-- [Zmiana dodatków i ruch • 11 s](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/download/U09-CF-CP002/CODEX_Meridian.mp4) — unity
+- [Trollka • Blender • po redukcji](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollBlender.jpg) — characters
 
-- [Walka 5 na 3 • 13 s](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/download/U09-CF-CP002/CODEX_CP027_Arena.mp4) — unity
+- [Trollka • Unity • LOD0](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollUnity.jpg) — characters
+
+- [Trollka • Unity • LOD1](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollGameplay.jpg) — characters
+
+- [Trollka • Pierwsza redukcja](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_TrollDistribution.jpg) — characters
+
+- [Sprint orka • przed](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_SprintStart.jpg) — characters
+
+- [Sprint orka • po](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/characters/cp003_SprintEnd.jpg) — characters
+
+- [Ruch i zmiana wyposażenia • 18 s](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/download/U09-CF-CP003/Motion.mp4) — unity
+
+- [Potyczka w Play Mode • 12 s](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/download/U09-CF-CP003/Combat.mp4) — unity
 
 ---

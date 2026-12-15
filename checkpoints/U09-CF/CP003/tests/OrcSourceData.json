@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "name": "Orc.png",
+      "size": 1551100,
+      "sha256": "c0c0e77b246a9fe752c62d1e780f0aec79fe00fea0ab9cd2781871236a9ed346"
+    },
+    {
+      "name": "OrcMaster.glb",
+      "size": 34415480,
+      "sha256": "38d8433db7a6a5d8c0fb0af84d6dd225076c8beb97cd673fee0b60220f7aec67"
+    },
+    {
+      "name": "OrcPBR.glb",
+      "size": 67824252,
+      "sha256": "6fe9c86121038ec3714a63d0c617b815f0c49b733d4ab26d3336485dc60d6e96"
+    },
+    {
+      "name": "OrcRig.fbx",
+      "size": 42232108,
+      "sha256": "2d867b2fee6357edf48de0893841d774a645e0a4a64aa7424ed350da1978cbb0"
+    }
+  ],
+  "faceMAE8": [
+    0.886,
+    4.64,
+    1.371
+  ],
+  "roi": [
+    640,
+    360,
+    1920,
+    1080
+  ]
+}

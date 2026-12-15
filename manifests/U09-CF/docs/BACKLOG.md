@@ -280,3 +280,7 @@ Kalibracja stóp, test odzieży i płyt przy ruchu. Potem dwie zatwierdzone bazy
 
 ## U09-CF CP002 • CODEX • 15.12.2026
 Nowa, kompletna baza anatomiczna z osobnymi włosami i ubraniem po zatwierdzeniu projektu. Dwie sylwetki do sprawdzenia dopasowania. Zastąpić przewrót, sprawdzić kontakt dłoni i zdarzenia w docelowej scenie. Nie przenosić BakeMesh na tłum.
+
+## U09-CF CP003 • 15.12.2026
+
+Rozdzielić warstwę ubioru i odbudować brakujące powierzchnie. Rozdzielić palce i poprawić stawy przed dopasowaniem sprzętu. Domknąć powieki, usunąć resztki dawnej tekstury oka i zweryfikować mimikę w ruchu. Sprawdzić kontakt stóp i nadgarstków w przejściach na mapie. Warianty włosów i kolejne rasy po ustabilizowaniu baz.

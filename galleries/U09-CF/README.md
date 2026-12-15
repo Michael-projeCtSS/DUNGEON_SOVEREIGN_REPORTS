@@ -1,149 +1,173 @@
-# Galeria U09-CF · stan aktualny po CP002 (LATEST ONLY)
+# Galeria U09-CF · stan aktualny po CP003 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG do 2560 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CF-CP002](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CF-CP002). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG do 2560 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CF-CP003](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CF-CP003). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
-### Walka 5 na 3 • 13 s
+### Potyczka w Play Mode • 12 s
 
-`media/unity/cp002_CODEX_CP027_Arena.mp4`
+`media/unity/cp003_Combat.mp4`
 
-![Walka 5 na 3 • 13 s](video_sheets/cp002_CODEX_CP027_Arena.jpg)
+![Potyczka w Play Mode • 12 s](video_sheets/cp003_Combat.jpg)
 
-### Zmiana dodatków i ruch • 11 s
+### Ruch i zmiana wyposażenia • 18 s
 
-`media/unity/cp002_CODEX_Meridian.mp4`
+`media/unity/cp003_Motion.mp4`
 
-![Zmiana dodatków i ruch • 11 s](video_sheets/cp002_CODEX_Meridian.jpg)
+![Ruch i zmiana wyposażenia • 18 s](video_sheets/cp003_Motion.jpg)
 
 ## Obrazy
 
-### characters (32)
+### characters (38)
 
-**Po • Meridian** — CODEX • Unity 6 • URP
+**Ork • Przód** — Unity 6 • URP
 
-![Po • Meridian](characters/cp002_After.jpg)
+![Ork • Przód](characters/cp003_Orc0.jpg)
 
-**Twarz • ten sam kadr • Przed** — CODEX • Unity 6 • URP
+**Ork • Tył** — Unity 6 • URP
 
-![Twarz • ten sam kadr • Przed](characters/cp002_Before.jpg)
+![Ork • Tył](characters/cp003_Orc180.jpg)
 
-**FBX • Blender** — CODEX • Blender • kolor bez światła
+**Ork • Trzy czwarte** — Unity 6 • URP
 
-![FBX • Blender](characters/cp002_Blender.jpg)
+![Ork • Trzy czwarte](characters/cp003_Orc35.jpg)
 
-**Blok** — CODEX • Unity 6 • URP
+**Ork • Bok** — Unity 6 • URP
 
-![Blok](characters/cp002_Block10.jpg)
+![Ork • Bok](characters/cp003_Orc90.jpg)
 
-**Twarz** — CODEX • Unity 6 • URP
+**Ork • Pierwsze powieki** — Unity 6 • URP
 
-![Twarz](characters/cp002_Close.jpg)
+![Ork • Pierwsze powieki](characters/cp003_OrcBefore.jpg)
 
-**Przewrót** — CODEX • Unity 6 • URP
+**Ork • Blender • po redukcji** — Blender • kolor bazowy
 
-![Przewrót](characters/cp002_Dodge10.jpg)
+![Ork • Blender • po redukcji](characters/cp003_OrcBlender.jpg)
 
-**Kok i stara warstwa włosów** — CODEX • Unity 6 • URP
+**Ork • Domknięcie powiek** — Unity 6 • URP
 
-![Kok i stara warstwa włosów](characters/cp002_Knot.jpg)
+![Ork • Domknięcie powiek](characters/cp003_OrcBlink.jpg)
 
-**Ork • kontakt w biegu • Po** — CODEX • Unity 6 • URP
+**Ork • Karwasz** — Unity 6 • URP
 
-![Ork • kontakt w biegu • Po](characters/cp002_LDR-ORCPost.jpg)
+![Ork • Karwasz](characters/cp003_OrcBracer.jpg)
 
-**Ork • kontakt w biegu • Przed** — CODEX • Unity 6 • URP
+**Ork • Referencja i model Unity** — Koncept i Unity
 
-![Ork • kontakt w biegu • Przed](characters/cp002_LDR-ORCPre.jpg)
+![Ork • Referencja i model Unity](characters/cp003_OrcCompare.jpg)
 
-**Troll • kontakt w biegu • Po** — CODEX • Unity 6 • URP
+**Ork • Pierwsza redukcja** — Unity 6 • URP
 
-![Troll • kontakt w biegu • Po](characters/cp002_LDR-TROLLPost.jpg)
+![Ork • Pierwsza redukcja](characters/cp003_OrcDistribution.jpg)
 
-**Troll • kontakt w biegu • Przed** — CODEX • Unity 6 • URP
+**Ork • Twarz** — Unity 6 • URP
 
-![Troll • kontakt w biegu • Przed](characters/cp002_LDR-TROLLPre.jpg)
+![Ork • Twarz](characters/cp003_OrcFace.jpg)
 
-**LOD0** — CODEX • Unity 6 • URP
+**Ork • Stopy** — Unity 6 • URP
 
-![LOD0](characters/cp002_LOD0.jpg)
+![Ork • Stopy](characters/cp003_OrcFeet.jpg)
 
-**LOD1** — CODEX • Unity 6 • URP
+**Ork • Unity • LOD1** — Unity 6 • URP
 
-![LOD1](characters/cp002_LOD1.jpg)
+![Ork • Unity • LOD1](characters/cp003_OrcGameplay.jpg)
 
-**LOD2** — CODEX • Unity 6 • URP
+**Ork • Dłoń** — Unity 6 • URP
 
-![LOD2](characters/cp002_LOD2.jpg)
+![Ork • Dłoń](characters/cp003_OrcHand.jpg)
 
-**Przód** — CODEX • Unity 6 • URP
+**Ork • Z karwaszami** — Unity 6 • URP
 
-![Przód](characters/cp002_Mage0.jpg)
+![Ork • Z karwaszami](characters/cp003_OrcKit.jpg)
 
-**Tył** — CODEX • Unity 6 • URP
+**Ork • Profil** — Unity 6 • URP
 
-![Tył](characters/cp002_Mage180.jpg)
+![Ork • Profil](characters/cp003_OrcProfile.jpg)
 
-**Trzy czwarte** — CODEX • Unity 6 • URP
+**Ork • Meshy • oryginalny GLB** — Blender • kolor bazowy
 
-![Trzy czwarte](characters/cp002_Mage35.jpg)
+![Ork • Meshy • oryginalny GLB](characters/cp003_OrcSource.jpg)
 
-**Bok** — CODEX • Unity 6 • URP
+**Ork • Unity • LOD0** — Unity 6 • URP
 
-![Bok](characters/cp002_Mage90.jpg)
+![Ork • Unity • LOD0](characters/cp003_OrcUnity.jpg)
 
-**Mag • kontakt w biegu • Po** — CODEX • Unity 6 • URP
+**Sprint orka • po** — Unity • klatka 140
 
-![Mag • kontakt w biegu • Po](characters/cp002_MAGEPost.jpg)
+![Sprint orka • po](characters/cp003_SprintEnd.jpg)
 
-**Mag • kontakt w biegu • Przed** — CODEX • Unity 6 • URP
+**Sprint orka • przed** — Unity • klatka 140
 
-![Mag • kontakt w biegu • Przed](characters/cp002_MAGEPre.jpg)
+![Sprint orka • przed](characters/cp003_SprintStart.jpg)
 
-**GLB • Meshy** — CODEX • Blender • kolor bez światła
+**Trollka • Przód** — Unity 6 • URP
 
-![GLB • Meshy](characters/cp002_Meshy.jpg)
+![Trollka • Przód](characters/cp003_Troll0.jpg)
 
-**Chwyt** — CODEX • Unity 6 • URP
+**Trollka • Tył** — Unity 6 • URP
 
-![Chwyt](characters/cp002_Pickup10.jpg)
+![Trollka • Tył](characters/cp003_Troll180.jpg)
 
-**Profil** — CODEX • Unity 6 • URP
+**Trollka • Trzy czwarte** — Unity 6 • URP
 
-![Profil](characters/cp002_Profile.jpg)
+![Trollka • Trzy czwarte](characters/cp003_Troll35.jpg)
 
-**Rytuał** — CODEX • Unity 6 • URP
+**Trollka • Bok** — Unity 6 • URP
 
-![Rytuał](characters/cp002_Rite10.jpg)
+![Trollka • Bok](characters/cp003_Troll90.jpg)
 
-**Strój** — CODEX • Unity 6 • URP
+**Trollka • Pierwsze powieki** — Unity 6 • URP
 
-![Strój](characters/cp002_Robe.jpg)
+![Trollka • Pierwsze powieki](characters/cp003_TrollBefore.jpg)
 
-**Tank** — CODEX • Unity 6 • URP
+**Trollka • Blender • po redukcji** — Blender • kolor bazowy
 
-![Tank](characters/cp002_Role0.jpg)
+![Trollka • Blender • po redukcji](characters/cp003_TrollBlender.jpg)
 
-**Uzdrowiciel** — CODEX • Unity 6 • URP
+**Trollka • Domknięcie powiek** — Unity 6 • URP
 
-![Uzdrowiciel](characters/cp002_Role1.jpg)
+![Trollka • Domknięcie powiek](characters/cp003_TrollBlink.jpg)
 
-**Łotrzyk** — CODEX • Unity 6 • URP
+**Trollka • Karwasz** — Unity 6 • URP
 
-![Łotrzyk](characters/cp002_Role2.jpg)
+![Trollka • Karwasz](characters/cp003_TrollBracer.jpg)
 
-**Łowca** — CODEX • Unity 6 • URP
+**Trollka • Referencja i model Unity** — Koncept i Unity
 
-![Łowca](characters/cp002_Role3.jpg)
+![Trollka • Referencja i model Unity](characters/cp003_TrollCompare.jpg)
 
-**Mag** — CODEX • Unity 6 • URP
+**Trollka • Pierwsza redukcja** — Unity 6 • URP
 
-![Mag](characters/cp002_Role4.jpg)
+![Trollka • Pierwsza redukcja](characters/cp003_TrollDistribution.jpg)
 
-**Arena** — CODEX • Unity 6 • URP
+**Trollka • Twarz** — Unity 6 • URP
 
-![Arena](characters/cp002_Take2_101.jpg)
+![Trollka • Twarz](characters/cp003_TrollFace.jpg)
 
-**Albedo • Unity** — CODEX • Unity 6 • URP
+**Trollka • Stopy** — Unity 6 • URP
 
-![Albedo • Unity](characters/cp002_Unity.jpg)
+![Trollka • Stopy](characters/cp003_TrollFeet.jpg)
+
+**Trollka • Unity • LOD1** — Unity 6 • URP
+
+![Trollka • Unity • LOD1](characters/cp003_TrollGameplay.jpg)
+
+**Trollka • Dłoń** — Unity 6 • URP
+
+![Trollka • Dłoń](characters/cp003_TrollHand.jpg)
+
+**Trollka • Z karwaszami** — Unity 6 • URP
+
+![Trollka • Z karwaszami](characters/cp003_TrollKit.jpg)
+
+**Trollka • Profil** — Unity 6 • URP
+
+![Trollka • Profil](characters/cp003_TrollProfile.jpg)
+
+**Trollka • Meshy • oryginalny GLB** — Blender • kolor bazowy
+
+![Trollka • Meshy • oryginalny GLB](characters/cp003_TrollSource.jpg)
+
+**Trollka • Unity • LOD0** — Unity 6 • URP
+
+![Trollka • Unity • LOD0](characters/cp003_TrollUnity.jpg)
