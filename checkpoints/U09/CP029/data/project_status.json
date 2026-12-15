@@ -1,0 +1,422 @@
+[
+ {
+  "area": "Silnik i infrastruktura Unity 6 URP",
+  "maturity": 4,
+  "works": "projekt, asmdef, CLI, builder AgentScripts",
+  "placeholder": "",
+  "improve": "AgentScripts poza repo (kopie w tools/unity)",
+  "missing": "CI",
+  "deps": "",
+  "next": "przenieść stabilne buildery do Editor/"
+ },
+ {
+  "area": "Pipeline testów",
+  "maturity": 4,
+  "works": "test-unity.ps1: kompilacja, EditMode (w tym U09Combat/Spatial/World), PlayMode, konsola",
+  "placeholder": "",
+  "improve": "mało testów PlayMode scen",
+  "missing": "testy wydajności automatyczne",
+  "deps": "",
+  "next": "testy wydajności buildu (CP028 harness -dsPerf)"
+ },
+ {
+  "area": "Kamera strategiczna 2.5D",
+  "maturity": 3,
+  "works": "NecropolisDirector: podążanie, zoom 12–60 m, obrót; OcclusionFader semantyczny (klasy, histereza, schody zawsze widoczne), GraphicsProfile SMAA ×1,5",
+  "placeholder": "",
+  "improve": "płynne zanikanie (dithering)",
+  "missing": "tryb cinematic",
+  "deps": "",
+  "next": "dithering okluzji, śledzenie bossa"
+ },
+ {
+  "area": "Dungeon Architect (budowanie)",
+  "maturity": 3,
+  "works": "ArchitectCore/Ops/View, VerticalSlice → połączona nekropolia (CP027), progresja węzłów, bramy",
+  "placeholder": "prefaby pomieszczeń U05",
+  "improve": "integracja z monumentalnymi salami",
+  "missing": "edytor gracza w nowych lokacjach",
+  "deps": "RoomTemplateDefinition",
+  "next": "CP030: piętra, odnogi, ukryte sale, walidacja + NavMesh, koszty"
+ },
+ {
+  "area": "Szablony pomieszczeń",
+  "maturity": 2,
+  "works": "RoomTemplateDefinition (dane)",
+  "placeholder": "",
+  "improve": "",
+  "missing": "lokacje U09 jako szablony",
+  "deps": "kit NK",
+  "next": "U09/U10"
+ },
+ {
+  "area": "Synergie pomieszczeń",
+  "maturity": 2,
+  "works": "SynergyEvaluator + testy",
+  "placeholder": "",
+  "improve": "",
+  "missing": "wizualizacja synergii",
+  "deps": "",
+  "next": "—"
+ },
+ {
+  "area": "Symulacja bohaterów MMO",
+  "maturity": 3,
+  "works": "CP028 HeroWorld: 120 bohaterów z rasą, płcią, klasą, poziomem, umiejętnością, celami, relacjami, gildiami, frakcjami; sezon poza ekranem",
+  "placeholder": "",
+  "improve": "",
+  "missing": "cele, pamięć, ryzyko",
+  "deps": "GDD",
+  "next": "skalowanie populacji wg pomiaru; talenty i handel"
+ },
+ {
+  "area": "Drużyny i raidy",
+  "maturity": 3,
+  "works": "CP028: kolejki frakcyjne, automatyczne drużyny 5 (tank/heal/3 DPS), runy gildyjne, ponowienia po porażce, lockouty",
+  "placeholder": "",
+  "improve": "",
+  "missing": "raid 40, kompozycje",
+  "deps": "symulacja",
+  "next": "raidy 10/20/40"
+ },
+ {
+  "area": "AI walki",
+  "maturity": 4,
+  "works": "CombatSim + ArenaGrid (CP027): zasięgi, LOS, kolizje, unikanie stref, plecy, dystans, leczenie zależne od LOS, przerwania, CC; 2 poziomy symulacji zgodne (CP028: 84% vs 81%)",
+  "placeholder": "",
+  "improve": "",
+  "missing": "threat, role, interrupty",
+  "deps": "symulacja",
+  "next": "synchronizacja zdarzeń z animacją, bogatsze rotacje klas"
+ },
+ {
+  "area": "Threat / aggro i role",
+  "maturity": 3,
+  "works": "threat, taunt, retargeting, reakcja na śmierć (CombatSim)",
+  "placeholder": "",
+  "improve": "",
+  "missing": "implementacja",
+  "deps": "AI walki",
+  "next": "wizualizacja threat w HUD"
+ },
+ {
+  "area": "Pułapki i placeables",
+  "maturity": 3,
+  "works": "pułapki w CombatSim i planie lorda; te same ofiary na obu poziomach symulacji (CP028)",
+  "placeholder": "",
+  "improve": "",
+  "missing": "pułapki działające w scenie",
+  "deps": "Architect",
+  "next": "placeables w Architekcie"
+ },
+ {
+  "area": "Jednostki lorda (moby)",
+  "maturity": 3,
+  "works": "szkielety, upiory, elity, Meshy skins w nekropolii, wzmocnienia (plan lorda)",
+  "placeholder": "",
+  "improve": "modele mobów",
+  "missing": "moby CREATURE_VARIANTS",
+  "deps": "art",
+  "next": "więcej typów, ulepszenia"
+ },
+ {
+  "area": "Bossowie i areny",
+  "maturity": 4,
+  "works": "DSM i Kościany Władca: fazy, telegrafy, enrage; trudność zmienia tempo, czasy rzucania i enrage (CP028)",
+  "placeholder": "",
+  "improve": "",
+  "missing": "boss w scenie U09",
+  "deps": "DS rig",
+  "next": "nowe mechaniki Mythic+"
+ },
+ {
+  "area": "Ekonomia łupów",
+  "maturity": 4,
+  "works": "Loot + BiS, wersje przedmiotów Heroic/Mythic (+ilvl), koszt łupu dla lorda, ekonomia dusz/utrzymania (CP028)",
+  "placeholder": "",
+  "improve": "",
+  "missing": "pętla nagród",
+  "deps": "symulacja",
+  "next": "handel i wymiana między bohaterami"
+ },
+ {
+  "area": "Ekwipunek (dane)",
+  "maturity": 3,
+  "works": "EquipmentDefinition/Set/Slot, testy U07",
+  "placeholder": "",
+  "improve": "",
+  "missing": "modularny ekwipunek wizualny",
+  "deps": "art",
+  "next": "U09-EQ"
+ },
+ {
+  "area": "Polityka, frakcje, wpływ",
+  "maturity": 2,
+  "works": "CP028: 2 frakcje bohaterów + 8 gildii, reputacja lorda wpływa na wybór lochu; konkurencyjne lochy",
+  "placeholder": "",
+  "improve": "",
+  "missing": "rywale, wydarzenia",
+  "deps": "GDD",
+  "next": "regiony i biomy, trzecia frakcja Władców Krypty jako gracze"
+ },
+ {
+  "area": "Kampania rozgałęziona",
+  "maturity": 1,
+  "works": "opis GDD",
+  "placeholder": "",
+  "improve": "",
+  "missing": "misje, flagi",
+  "deps": "—",
+  "next": "—"
+ },
+ {
+  "area": "Trudność HYBRID (D-010)",
+  "maturity": 3,
+  "works": "CP028: Normal/Heroic/Mythic + Mythic+ (klucze, afiksy) z bramkami odblokowania; sukces zależy od gearu, umiejętności, wiedzy, składu",
+  "placeholder": "",
+  "improve": "",
+  "missing": "implementacja",
+  "deps": "—",
+  "next": "HYBRID kampanii (D-010) później"
+ },
+ {
+  "area": "Zapis gry",
+  "maturity": 3,
+  "works": "DungeonSave (wersjonowany)",
+  "placeholder": "",
+  "improve": "",
+  "missing": "zapis świata",
+  "deps": "—",
+  "next": "—"
+ },
+ {
+  "area": "UI / HUD",
+  "maturity": 2,
+  "works": "EncounterView OnGUI (paski, log), DungeonDemoHud",
+  "placeholder": "HUD demo",
+  "improve": "",
+  "missing": "UI produkcyjne",
+  "deps": "—",
+  "next": "CP028: funkcjonalny fantasy HUD powiązany z systemami"
+ },
+ {
+  "area": "Lokalizacja PL/EN",
+  "maturity": 1,
+  "works": "tekst PL w danych",
+  "placeholder": "",
+  "improve": "",
+  "missing": "pakiet Localization",
+  "deps": "—",
+  "next": "—"
+ },
+ {
+  "area": "Rasy bazowe (ciała)",
+  "maturity": 3,
+  "works": "RaceBase, ciała U03F, rigi Humanoid",
+  "placeholder": "",
+  "improve": "audyt ras U08",
+  "missing": "Dwarf/Troll (WIP właściciela)",
+  "deps": "art",
+  "next": "U09-RACE"
+ },
+ {
+  "area": "Bohaterowie modularni (wygląd)",
+  "maturity": 3,
+  "works": "drużyna 5 (U08), CharacterAppearance",
+  "placeholder": "",
+  "improve": "twarze, włosy",
+  "missing": "wymiana pełnych zestawów",
+  "deps": "ekwipunek",
+  "next": "U09-EQ"
+ },
+ {
+  "area": "Postacie UNIQUE_FIXED",
+  "maturity": 2,
+  "works": "DS v1 (bez rigu)",
+  "placeholder": "",
+  "improve": "jakość mesha",
+  "missing": "rig DS, legendy",
+  "deps": "TRELLIS",
+  "next": "U09-CHR-DS"
+ },
+ {
+  "area": "Stwory CREATURE_VARIANTS",
+  "maturity": 1,
+  "works": "kategoria zdefiniowana",
+  "placeholder": "",
+  "improve": "",
+  "missing": "modele",
+  "deps": "art",
+  "next": "U09-CHR-LEG"
+ },
+ {
+  "area": "Animacje humanoidalne",
+  "maturity": 3,
+  "works": "AnimationCatalog, kontrolery ras U03F",
+  "placeholder": "",
+  "improve": "HumanMale potwierdzenie wideo",
+  "missing": "klipy walki pełne",
+  "deps": "źródła",
+  "next": "U09-CHR-HM"
+ },
+ {
+  "area": "Animacje UNIQUE/stworów",
+  "maturity": 1,
+  "works": "—",
+  "placeholder": "",
+  "improve": "",
+  "missing": "rig DS, rig stworów",
+  "deps": "rig",
+  "next": "U09-CHR-DS"
+ },
+ {
+  "area": "Kit środowiska nekropolii",
+  "maturity": 4,
+  "works": "moduły NK_*, kontrakt importu (normalne liniowe, aniso 16), geometria bez z-fightingu na posadzkach/schodach/mostach (CP029)",
+  "placeholder": "",
+  "improve": "przenikające się segmenty sklepień; brak trim sheets i ornamentów",
+  "missing": "trim/decale ornamentu",
+  "deps": "",
+  "next": "nowe moduły Vault/Floor, trim sheets (sala modelowa)"
+ },
+ {
+  "area": "Monumenty unikalne",
+  "maturity": 3,
+  "works": "9 TRELLIS z LOD i kolizjami",
+  "placeholder": "",
+  "improve": "krawędzie żałobnika",
+  "missing": "relief, funerary",
+  "deps": "GPU",
+  "next": "U09-MON"
+ },
+ {
+  "area": "Lokacje GD (sceny)",
+  "maturity": 3,
+  "works": "4 sceny GD + połączona nekropolia U09_Necropolis_World (CP027)",
+  "placeholder": "godła posadzek",
+  "improve": "szkło, przepaść, ornament",
+  "missing": "rozgrywka w scenach",
+  "deps": "kit, monumenty",
+  "next": "CP029 jakość świata: sala modelowa"
+ },
+ {
+  "area": "Oświetlenie i post-process",
+  "maturity": 3,
+  "works": "światło na pomieszczenie, ekspozycja −0,25 EV, bloom ×0,55, odbarwione światła; Wielka Hala prześwietlona od nowa (CP029)",
+  "placeholder": "",
+  "improve": "pozostałe sale do prześwietlenia pod poprawne normalne",
+  "missing": "bake/GI",
+  "deps": "",
+  "next": "prześwietlenie Ossuarium, Krypty, Sanktuarium"
+ },
+ {
+  "area": "VFX",
+  "maturity": 2,
+  "works": "U05 VFX, ogień dusz",
+  "placeholder": "mgła jako płaszczyzny",
+  "improve": "",
+  "missing": "wiry dusz, aura tronu",
+  "deps": "—",
+  "next": "—"
+ },
+ {
+  "area": "Nawigacja (NavMesh)",
+  "maturity": 4,
+  "works": "NavMeshSurface, ścieżki 43–174 m",
+  "placeholder": "",
+  "improve": "",
+  "missing": "off-mesh links, schody galerii",
+  "deps": "",
+  "next": "—"
+ },
+ {
+  "area": "Muzyka",
+  "maturity": 2,
+  "works": "MusicDirector, ShuffleBag, katalog OST (lokalny)",
+  "placeholder": "utwory o nieustalonych prawach tylko lokalnie",
+  "improve": "",
+  "missing": "prawa do publikacji",
+  "deps": "właściciel",
+  "next": "—"
+ },
+ {
+  "area": "Głosy i dubbing",
+  "maturity": 2,
+  "works": "DS 80+80 kwestii × 4 warianty, 8 tożsamości",
+  "placeholder": "",
+  "improve": "",
+  "missing": "odsłuch człowieka, nowe postacie",
+  "deps": "TTS lokalny",
+  "next": "U09-VO"
+ },
+ {
+  "area": "SFX i ambient",
+  "maturity": 1,
+  "works": "AudioBuses",
+  "placeholder": "",
+  "improve": "",
+  "missing": "biblioteka SFX",
+  "deps": "—",
+  "next": "—"
+ },
+ {
+  "area": "Wydajność",
+  "maturity": 3,
+  "works": "build Windows zmierzony 5/20/40 w 1080p i 1440p z SMAA ×1,5 (CP029)",
+  "placeholder": "",
+  "improve": "",
+  "missing": "scenariusze 40 bohaterów, build",
+  "deps": "postacie w scenach",
+  "next": "cienie/LOD/instancing wg pomiaru"
+ },
+ {
+  "area": "Build gracza",
+  "maturity": 3,
+  "works": "build dev PASS (U08); CP028 build Windows nekropolii",
+  "placeholder": "",
+  "improve": "",
+  "missing": "build release",
+  "deps": "—",
+  "next": "build release"
+ },
+ {
+  "area": "Pipeline grafiki lokalnej (GPU)",
+  "maturity": 4,
+  "works": "FLUX, TRELLIS, gpu_guard, kolejki z checkpointem",
+  "placeholder": "",
+  "improve": "ręczne kroki",
+  "missing": "automatyczna recenzja",
+  "deps": "—",
+  "next": "—"
+ },
+ {
+  "area": "Raportowanie i paczka GD",
+  "maturity": 3,
+  "works": "report_intel.py, export-review, koszty",
+  "placeholder": "",
+  "improve": "sekcje NOT RUN",
+  "missing": "wideo automatyczne",
+  "deps": "—",
+  "next": "U09-REP"
+ },
+ {
+  "area": "Koszty i telemetria produkcji",
+  "maturity": 4,
+  "works": "cost_report.py, gpu_jobs.jsonl, energia",
+  "placeholder": "",
+  "improve": "",
+  "missing": "koszt wg obszaru",
+  "deps": "—",
+  "next": "—"
+ },
+ {
+  "area": "Dokumentacja i decyzje",
+  "maturity": 4,
+  "works": "GDD, TDD, ART, DECISIONS, HANDOFF",
+  "placeholder": "",
+  "improve": "GDD 0.2 krótki",
+  "missing": "pełna specyfikacja vertical slice",
+  "deps": "—",
+  "next": "—"
+ }
+]

@@ -1,14 +1,38 @@
-# Galeria U09 · stan aktualny po CP028 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP029 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP028](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP028). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP029](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP029). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
+
+### CP029 · Migotanie BEFORE CP028 | AFTER CP029
+
+`media/comparisons/cp029_CP029_FLICKER_BEFORE_AFTER_3840x1080.mp4`
+
+![CP029 · Migotanie BEFORE CP028 | AFTER CP029](video_sheets/cp029_CP029_FLICKER_BEFORE_AFTER_3840x1080.jpg)
 
 ### CP028 · Walka z Królem Śmierci z fantasy HUD (1×)
 
 `media/unity/cp028_CP028_HUD_KING_FIGHT_1080p.mp4`
 
 ![CP028 · Walka z Królem Śmierci z fantasy HUD (1×)](video_sheets/cp028_CP028_HUD_KING_FIGHT_1080p.jpg)
+
+### CP029 · Kamera nad posadzką i zoom
+
+`media/unity/cp029_CP029_FLOOR_CAMERA_1080p.mp4`
+
+![CP029 · Kamera nad posadzką i zoom](video_sheets/cp029_CP029_FLOOR_CAMERA_1080p.jpg)
+
+### CP029 · Walka w Wielkiej Hali (1×)
+
+`media/unity/cp029_CP029_HALL_FIGHT_1x_1080p.mp4`
+
+![CP029 · Walka w Wielkiej Hali (1×)](video_sheets/cp029_CP029_HALL_FIGHT_1x_1080p.jpg)
+
+### CP029 · Schody w górę i w dół z okluzją semantyczną
+
+`media/unity/cp029_CP029_STAIRS_UP_DOWN_1080p.mp4`
+
+![CP029 · Schody w górę i w dół z okluzją semantyczną](video_sheets/cp029_CP029_STAIRS_UP_DOWN_1080p.jpg)
 
 ### CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry
 
@@ -124,7 +148,27 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (17)
+### comparisons (22)
+
+**CP029 · Porównanie AA i Render Scale (1080p)** — [Claude] Off, FXAA, SMAA, MSAA 4×, TAA, SMAA ×1,25/×1,5, TAA ×1,25
+
+![CP029 · Porównanie AA i Render Scale (1080p)](comparisons/cp029_CP029_AA_COMPARE_1080p.jpg)
+
+**CP029 · Porównanie AA i Render Scale (1440p)** — [Claude] Off, SMAA ×1/×1,25/×1,5, TAA ×1/×1,25; ta sama kamera, cienkie inkrustacje posadzki
+
+![CP029 · Porównanie AA i Render Scale (1440p)](comparisons/cp029_CP029_AA_COMPARE_1440p.jpg)
+
+**CP029 · BEFORE/AFTER: posadzka Wielkiej Hali** — [Claude] te same klatki ścieżki kamery: CP028 (lewo) | CP029 (prawo)
+
+![CP029 · BEFORE/AFTER: posadzka Wielkiej Hali](comparisons/cp029_CP029_BA_FLOOR.jpg)
+
+**CP029 · BEFORE/AFTER: schody bramy** — [Claude] CP028 fader chował biegi schodów; CP029 schody widoczne
+
+![CP029 · BEFORE/AFTER: schody bramy](comparisons/cp029_CP029_BA_STAIRS.jpg)
+
+**CP029 · BEFORE/AFTER: schody sali tronowej** — [Claude] te same klatki ścieżki kamery
+
+![CP029 · BEFORE/AFTER: schody sali tronowej](comparisons/cp029_CP029_BA_THRONE.jpg)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
@@ -522,7 +566,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (12)
+### unity (17)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -531,10 +575,6 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP027 · Plany Władcy × trudność** — [Claude] 40 wypraw na wariant
 
 ![CP027 · Plany Władcy × trudność](unity/cp027_CP027_LORD_STRATEGIES.jpg)
-
-**CP027 · Nekropolia: Wielka Hala od bramy** — [Claude] render Unity 2560×1440
-
-![CP027 · Nekropolia: Wielka Hala od bramy](unity/cp027_hall_from_gate.jpg)
 
 **CP027 · Nekropolia: Ossuarium** — [Claude] render Unity 2560×1440
 
@@ -571,3 +611,27 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP028 · Wydajność buildu Windows** — [Claude] 5/20/40 bohaterów, 1920×1080
 
 ![CP028 · Wydajność buildu Windows](unity/cp028_cp028_perf_build.jpg)
+
+**CP029 · Sala modelowa – Wielka Hala, ujęcie 1 (1440p)** — [Claude] kamera rozgrywki, SMAA ×1,5, poprawione normalne i światło; ART REVIEW REQUIRED
+
+![CP029 · Sala modelowa – Wielka Hala, ujęcie 1 (1440p)](unity/cp029_CP029_HALL_1_1440p.jpg)
+
+**CP029 · Sala modelowa – Wielka Hala, ujęcie 2 (1440p)** — [Claude] kamera rozgrywki, SMAA ×1,5, poprawione normalne i światło; ART REVIEW REQUIRED
+
+![CP029 · Sala modelowa – Wielka Hala, ujęcie 2 (1440p)](unity/cp029_CP029_HALL_2_1440p.jpg)
+
+**CP029 · Sala modelowa – Wielka Hala, ujęcie 3 (1440p)** — [Claude] kamera rozgrywki, SMAA ×1,5, poprawione normalne i światło; ART REVIEW REQUIRED
+
+![CP029 · Sala modelowa – Wielka Hala, ujęcie 3 (1440p)](unity/cp029_CP029_HALL_3_1440p.jpg)
+
+**CP029 · Sala modelowa – Wielka Hala, ujęcie 4 (1440p)** — [Claude] kamera rozgrywki, SMAA ×1,5, poprawione normalne i światło; ART REVIEW REQUIRED
+
+![CP029 · Sala modelowa – Wielka Hala, ujęcie 4 (1440p)](unity/cp029_CP029_HALL_4_1440p.jpg)
+
+**CP029 · Sala modelowa – Wielka Hala, ujęcie 5 (1440p)** — [Claude] kamera rozgrywki, SMAA ×1,5, poprawione normalne i światło; ART REVIEW REQUIRED
+
+![CP029 · Sala modelowa – Wielka Hala, ujęcie 5 (1440p)](unity/cp029_CP029_HALL_5_1440p.jpg)
+
+**CP029 · Kadry walki w Wielkiej Hali** — [Claude] kadry z nagrania 1920×1080
+
+![CP029 · Kadry walki w Wielkiej Hali](unity/cp029_CP029_HALL_FIGHT_FRAMES.jpg)
