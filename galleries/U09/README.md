@@ -1,8 +1,14 @@
-# Galeria U09 · stan aktualny po CP027 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP028 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP027](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP027). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP028](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP028). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
+
+### CP028 · Walka z Królem Śmierci z fantasy HUD (1×)
+
+`media/unity/cp028_CP028_HUD_KING_FIGHT_1080p.mp4`
+
+![CP028 · Walka z Królem Śmierci z fantasy HUD (1×)](video_sheets/cp028_CP028_HUD_KING_FIGHT_1080p.jpg)
 
 ### CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry
 
@@ -516,7 +522,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (7)
+### unity (12)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -545,3 +551,23 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP027 · Nekropolia: Sanktuarium pieczęci** — [Claude] render Unity 2560×1440
 
 ![CP027 · Nekropolia: Sanktuarium pieczęci](unity/cp027_sanktuarium_top.jpg)
+
+**CP028 · Macierz trudności** — [Claude] 10 ziaren na komórkę
+
+![CP028 · Macierz trudności](unity/cp028_cp028_balance_matrix.jpg)
+
+**CP028 · Fantasy HUD (1920×1080)** — [Claude] kadr z Play Mode, dane z CombatSim, LordPlan i HeroWorld
+
+![CP028 · Fantasy HUD (1920×1080)](unity/cp028_CP028_HUD_1080p.jpg)
+
+**CP028 · Kadry HUD w walce** — [Claude] 4 kadry z nagrania 1920×1080
+
+![CP028 · Kadry HUD w walce](unity/cp028_CP028_HUD_FRAMES.jpg)
+
+**CP028 · Sezon Władcy** — [Claude] 28 dni, 120 bohaterów, 3 lochy
+
+![CP028 · Sezon Władcy](unity/cp028_cp028_lord_season.jpg)
+
+**CP028 · Wydajność buildu Windows** — [Claude] 5/20/40 bohaterów, 1920×1080
+
+![CP028 · Wydajność buildu Windows](unity/cp028_cp028_perf_build.jpg)

@@ -1,0 +1,14 @@
+{
+  "archive": "DUNGEON_SOVEREIGN_U09_REVIEW_VIDEOS.zip",
+  "files": [
+    "media/unity/cp028_CP028_HUD_KING_FIGHT_1080p.mp4",
+    "media/videos/cp026_CP026_TANK_C_STATES.mp4",
+    "media/videos/cp027_CP027_NECROPOLIS_EXPEDITION_1080p.mp4",
+    "media/videos/ds_DSM_anim_review_reel.mp4",
+    "media/videos/ds_DSM_throne_intro_v5_EN.mp4",
+    "media/videos/ds_DSM_throne_intro_v5_PL.mp4"
+  ],
+  "count": 6,
+  "archive_sha256": "557a36246b688dfefdaca8f03ee227ceb72ac2cb7f5ba4cb2e557a4ec353cc87",
+  "archive_bytes": 206671677
+}
