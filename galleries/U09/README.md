@@ -1,20 +1,8 @@
-# Galeria U09 · stan aktualny po CP029 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP030 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP029](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP029). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP030](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP030). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
-
-### CP029 · Migotanie BEFORE CP028 | AFTER CP029
-
-`media/comparisons/cp029_CP029_FLICKER_BEFORE_AFTER_3840x1080.mp4`
-
-![CP029 · Migotanie BEFORE CP028 | AFTER CP029](video_sheets/cp029_CP029_FLICKER_BEFORE_AFTER_3840x1080.jpg)
-
-### CP028 · Walka z Królem Śmierci z fantasy HUD (1×)
-
-`media/unity/cp028_CP028_HUD_KING_FIGHT_1080p.mp4`
-
-![CP028 · Walka z Królem Śmierci z fantasy HUD (1×)](video_sheets/cp028_CP028_HUD_KING_FIGHT_1080p.jpg)
 
 ### CP029 · Kamera nad posadzką i zoom
 
@@ -33,6 +21,12 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/unity/cp029_CP029_STAIRS_UP_DOWN_1080p.mp4`
 
 ![CP029 · Schody w górę i w dół z okluzją semantyczną](video_sheets/cp029_CP029_STAIRS_UP_DOWN_1080p.jpg)
+
+### CP030 · Walka z Królem Śmierci 1× z głosem i Talking Head
+
+`media/unity/cp030_CP030_BOSS_VOICE_HUD_1x_1080p.mp4`
+
+![CP030 · Walka z Królem Śmierci 1× z głosem i Talking Head](video_sheets/cp030_CP030_BOSS_VOICE_HUD_1x_1080p.jpg)
 
 ### CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry
 
@@ -148,7 +142,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (22)
+### comparisons (20)
 
 **CP029 · Porównanie AA i Render Scale (1080p)** — [Claude] Off, FXAA, SMAA, MSAA 4×, TAA, SMAA ×1,25/×1,5, TAA ×1,25
 
@@ -158,17 +152,9 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![CP029 · Porównanie AA i Render Scale (1440p)](comparisons/cp029_CP029_AA_COMPARE_1440p.jpg)
 
-**CP029 · BEFORE/AFTER: posadzka Wielkiej Hali** — [Claude] te same klatki ścieżki kamery: CP028 (lewo) | CP029 (prawo)
+**CP030 · HUD A / B / C na tej samej klatce** — [Claude] bez HUD | A Konsola | B Złocone karty | C Żelazna szyna; ART REVIEW REQUIRED (PD-003)
 
-![CP029 · BEFORE/AFTER: posadzka Wielkiej Hali](comparisons/cp029_CP029_BA_FLOOR.jpg)
-
-**CP029 · BEFORE/AFTER: schody bramy** — [Claude] CP028 fader chował biegi schodów; CP029 schody widoczne
-
-![CP029 · BEFORE/AFTER: schody bramy](comparisons/cp029_CP029_BA_STAIRS.jpg)
-
-**CP029 · BEFORE/AFTER: schody sali tronowej** — [Claude] te same klatki ścieżki kamery
-
-![CP029 · BEFORE/AFTER: schody sali tronowej](comparisons/cp029_CP029_BA_THRONE.jpg)
+![CP030 · HUD A / B / C na tej samej klatce](comparisons/cp030_CP030_HUD_COMPARE_SAME_FRAME_3840x2160.jpg)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
@@ -566,7 +552,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (17)
+### unity (25)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -595,14 +581,6 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP028 · Macierz trudności** — [Claude] 10 ziaren na komórkę
 
 ![CP028 · Macierz trudności](unity/cp028_cp028_balance_matrix.jpg)
-
-**CP028 · Fantasy HUD (1920×1080)** — [Claude] kadr z Play Mode, dane z CombatSim, LordPlan i HeroWorld
-
-![CP028 · Fantasy HUD (1920×1080)](unity/cp028_CP028_HUD_1080p.jpg)
-
-**CP028 · Kadry HUD w walce** — [Claude] 4 kadry z nagrania 1920×1080
-
-![CP028 · Kadry HUD w walce](unity/cp028_CP028_HUD_FRAMES.jpg)
 
 **CP028 · Sezon Władcy** — [Claude] 28 dni, 120 bohaterów, 3 lochy
 
@@ -635,3 +613,43 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP029 · Kadry walki w Wielkiej Hali** — [Claude] kadry z nagrania 1920×1080
 
 ![CP029 · Kadry walki w Wielkiej Hali](unity/cp029_CP029_HALL_FIGHT_FRAMES.jpg)
+
+**CP030 · HUD A (1080p)** — [Claude] test skali 1080p
+
+![CP030 · HUD A (1080p)](unity/cp030_CP030_HUD_A_1080p.jpg)
+
+**CP030 · HUD A „Konsola” (1440p)** — [Claude] kamienna konsola z brązem; ramki proceduralne
+
+![CP030 · HUD A „Konsola” (1440p)](unity/cp030_CP030_HUD_A_1440p.jpg)
+
+**CP030 · HUD B (1080p)** — [Claude] test skali 1080p
+
+![CP030 · HUD B (1080p)](unity/cp030_CP030_HUD_B_1080p.jpg)
+
+**CP030 · HUD B „Złocone karty” (1440p)** — [Claude] pływające złocone karty, najwięcej pola walki
+
+![CP030 · HUD B „Złocone karty” (1440p)](unity/cp030_CP030_HUD_B_1440p.jpg)
+
+**CP030 · HUD C (1080p)** — [Claude] test skali 1080p
+
+![CP030 · HUD C (1080p)](unity/cp030_CP030_HUD_C_1080p.jpg)
+
+**CP030 · HUD C „Żelazna szyna” (1440p)** — [Claude] cienka szyna, kompaktowe portrety
+
+![CP030 · HUD C „Żelazna szyna” (1440p)](unity/cp030_CP030_HUD_C_1440p.jpg)
+
+**CP030 · Ramki 9-slice A/B/C (placeholder)** — [Claude] tools/ui/gen_hud_frames.py; TECHNICAL PLACEHOLDER
+
+![CP030 · Ramki 9-slice A/B/C (placeholder)](unity/cp030_CP030_HUD_FRAMES_PLACEHOLDER_SHEET.jpg)
+
+**CP030 · Ta sama klatka bez HUD (1440p)** — [Claude] odniesienie widoczności pola walki
+
+![CP030 · Ta sama klatka bez HUD (1440p)](unity/cp030_CP030_HUD_NONE_1440p.jpg)
+
+**CP030 · Żywe portrety 3D – zbliżenie** — [Claude] klon prawdziwego aktora, warstwa izolowana, 1440p
+
+![CP030 · Żywe portrety 3D – zbliżenie](unity/cp030_CP030_PORTRAITS_TALKING_HEAD_ZOOM.jpg)
+
+**CP030 · Talking Head: 1 s / 9 s / 10 s / 39 s** — [Claude] panel znika po końcu klipu, walka trwa; kwestia fazy z telegrafem
+
+![CP030 · Talking Head: 1 s / 9 s / 10 s / 39 s](unity/cp030_CP030_TALKING_HEAD_SEQUENCE.jpg)
