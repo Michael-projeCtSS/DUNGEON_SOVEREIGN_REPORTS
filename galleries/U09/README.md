@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP030 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP031 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP030](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP030). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP031](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP031). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -27,6 +27,12 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/unity/cp030_CP030_BOSS_VOICE_HUD_1x_1080p.mp4`
 
 ![CP030 · Walka z Królem Śmierci 1× z głosem i Talking Head](video_sheets/cp030_CP030_BOSS_VOICE_HUD_1x_1080p.jpg)
+
+### CP031 · Król Śmierci 1× – role w walce
+
+`media/unity/cp031_CP031_DEATH_KING_ROLES_1x_1080p.mp4`
+
+![CP031 · Król Śmierci 1× – role w walce](video_sheets/cp031_CP031_DEATH_KING_ROLES_1x_1080p.jpg)
 
 ### CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry
 
@@ -552,7 +558,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (25)
+### unity (27)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -653,3 +659,11 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP030 · Talking Head: 1 s / 9 s / 10 s / 39 s** — [Claude] panel znika po końcu klipu, walka trwa; kwestia fazy z telegrafem
 
 ![CP030 · Talking Head: 1 s / 9 s / 10 s / 39 s](unity/cp030_CP030_TALKING_HEAD_SEQUENCE.jpg)
+
+**CP031 · Audyt ról przed/po** — [Claude] U09CombatAudit, 12 wypraw × 4 trudności
+
+![CP031 · Audyt ról przed/po](unity/cp031_CP031_COMBAT_AUDIT_BEFORE_AFTER.jpg)
+
+**CP031 · Sekwencja walki 2–166 s** — [Claude] prowokacja, faza, Modlitwa skupienia, cast do przerwania, zwycięstwo
+
+![CP031 · Sekwencja walki 2–166 s](unity/cp031_CP031_DEATH_KING_ROLES_SEQUENCE.jpg)
