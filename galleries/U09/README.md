@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP036 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP037 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP036](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP036). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP037](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP037). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -184,9 +184,9 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![CP032 vs CP031 · te same sekundy walki](comparisons/cp032_CP032_VS_CP031_DEATH_KING.jpg)
 
-**CP036 · Kadrowanie kamery przed/po** — [Claude] te same sekundy walki; poza obszarem 76,5% → 2,6% klatek
+**CP037 · Światło sala po sali przed/po** — [Claude] ten sam kadr gry; czerń Sanktuarium 71% → 37%
 
-![CP036 · Kadrowanie kamery przed/po](comparisons/cp036_CP036_CAMERA_FRAMING_BEFORE_AFTER.jpg)
+![CP037 · Światło sala po sali przed/po](comparisons/cp037_CP037_ROOM_LIGHT_BEFORE_AFTER.jpg)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
