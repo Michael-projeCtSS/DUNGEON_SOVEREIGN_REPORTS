@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP032 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP033 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP032](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP032). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP033](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP033). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -160,7 +160,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (21)
+### comparisons (22)
 
 **CP029 · Porównanie AA i Render Scale (1080p)** — [Claude] Off, FXAA, SMAA, MSAA 4×, TAA, SMAA ×1,25/×1,5, TAA ×1,25
 
@@ -177,6 +177,10 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP032 vs CP031 · te same sekundy walki** — [Claude] 2 / 41 / 92 / 122 s
 
 ![CP032 vs CP031 · te same sekundy walki](comparisons/cp032_CP032_VS_CP031_DEATH_KING.jpg)
+
+**CP033 · Kapłan i dystansowi a Nowa śmierci – przed/po** — [Claude] symulacja, te same seedy, Mythic ilvl 20; kapłan w zasięgu 9,1% → 4,2% czasu
+
+![CP033 · Kapłan i dystansowi a Nowa śmierci – przed/po](comparisons/cp033_CP033_NOVA_POSITIONS_BEFORE_AFTER.jpg)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
@@ -574,7 +578,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (29)
+### unity (30)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -691,3 +695,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP032 · Sekwencja VFX (inscenizacja)** — [Claude] 0,7 / 1,3 / 2,5 / 3,3 / 5 / 7,2 s
 
 ![CP032 · Sekwencja VFX (inscenizacja)](unity/cp032_CP032_VFX_KIT_STAGED_SEQUENCE.jpg)
+
+**CP033 · Parzystość Króla Śmierci (S/D, 120 sparowanych seedów)** — [Claude] CP032 / CP033 domyślnie / kandydat PD-009
+
+![CP033 · Parzystość Króla Śmierci (S/D, 120 sparowanych seedów)](unity/cp033_CP033_PARITY_DEATH_KING.jpg)
