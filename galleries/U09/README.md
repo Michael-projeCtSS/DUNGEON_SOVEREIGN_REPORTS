@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP034 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP035 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP034](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP034). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP035](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP035). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -184,9 +184,9 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![CP032 vs CP031 · te same sekundy walki](comparisons/cp032_CP032_VS_CP031_DEATH_KING.jpg)
 
-**CP034 · Miks walki przed/po (ta sama walka)** — [Claude] czytelność ostrzeżeń −4,7 → +5,1 dB; pomiar, odsłuch NOT RUN
+**CP035 · Telegraf Nowej śmierci przed/po** — [Claude] ta sama klatka i kamera
 
-![CP034 · Miks walki przed/po (ta sama walka)](comparisons/cp034_CP034_COMBAT_MIX_BEFORE_AFTER.jpg)
+![CP035 · Telegraf Nowej śmierci przed/po](comparisons/cp035_CP035_TELEGRAPH_OUTLINE_BEFORE_AFTER.jpg)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
@@ -256,7 +256,11 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Bramka v3 · obrót głowy: źródło | CP022 (regresja) | CP023 (3/3)](comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_3of3.jpg)
 
-### concepts (7)
+### concepts (8)
+
+**CP035 · Pancerz wiary A / B / C** — [Claude] do wyboru przez właściciela (PD-010)
+
+![CP035 · Pancerz wiary A / B / C](concepts/cp035_CP035_FAITH_WARD_VARIANTS_ABC.jpg)
 
 **DS3 · zbroja** — koncept 2D z U07 (ART-004: wybór właściciela), referencja dla DS v2
 
