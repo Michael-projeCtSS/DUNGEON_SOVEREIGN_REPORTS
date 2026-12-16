@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP041 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP042 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP041](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP041). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP042](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP042). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -594,7 +594,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (33)
+### unity (34)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -727,3 +727,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP041 · Król Śmierci: świat a symulacja** — [Claude] przyczyna, determinizm 60/60, naprawa, balans bez zmian
 
 ![CP041 · Król Śmierci: świat a symulacja](unity/cp041_CP041_PARITY_WORLD_SIM.jpg)
+
+**CP042 · Przycięcia klatek BEFORE / AFTER** — [Claude] portret Króla klonował PhysX Cloth; 1440p >50 ms 7 → 0
+
+![CP042 · Przycięcia klatek BEFORE / AFTER](unity/cp042_CP042_HITCH_BEFORE_AFTER.jpg)
