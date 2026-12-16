@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP047 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP048 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP047](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP047). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP048](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP048). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -52,29 +52,29 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![CP034 · Król Śmierci 1× – poprawiona AI, VFX w walce](video_sheets/cp034_CP034_DEATH_KING_1x_1080p.jpg)
 
-### CP046 · Borin – mrugnięcie (film)
+### CP048 · Borin – mrugnięcie (MP4)
 
-`media/unity/cp046_BORIN_BLINK.mp4`
+`media/unity/cp048_BORIN_BLINK.mp4`
 
-![CP046 · Borin – mrugnięcie (film)](video_sheets/cp046_BORIN_BLINK.jpg)
+![CP048 · Borin – mrugnięcie (MP4)](video_sheets/cp048_BORIN_BLINK.jpg)
 
-### CP046 · Borin – combat idle (film)
+### CP048 · Borin – combat idle (MP4)
 
-`media/unity/cp046_BORIN_COMBAT_IDLE.mp4`
+`media/unity/cp048_BORIN_COMBAT_IDLE.mp4`
 
-![CP046 · Borin – combat idle (film)](video_sheets/cp046_BORIN_COMBAT_IDLE.jpg)
+![CP048 · Borin – combat idle (MP4)](video_sheets/cp048_BORIN_COMBAT_IDLE.jpg)
 
-### CP046 · Borin – obrót głowy (film)
+### CP048 · Borin – obrót głowy (MP4)
 
-`media/unity/cp046_BORIN_HEAD_TURN.mp4`
+`media/unity/cp048_BORIN_HEAD_TURN.mp4`
 
-![CP046 · Borin – obrót głowy (film)](video_sheets/cp046_BORIN_HEAD_TURN.jpg)
+![CP048 · Borin – obrót głowy (MP4)](video_sheets/cp048_BORIN_HEAD_TURN.jpg)
 
-### CP046 · Borin – szczęka (film)
+### CP048 · Borin – szczęka (MP4)
 
-`media/unity/cp046_BORIN_JAW.mp4`
+`media/unity/cp048_BORIN_JAW.mp4`
 
-![CP046 · Borin – szczęka (film)](video_sheets/cp046_BORIN_JAW.jpg)
+![CP048 · Borin – szczęka (MP4)](video_sheets/cp048_BORIN_JAW.jpg)
 
 ### CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry
 
@@ -618,7 +618,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (54)
+### unity (58)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -796,38 +796,6 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![CP046 · A2 – bohaterowie U09 vs U08](unity/cp046_A2_HEROES_VARIANTS.jpg)
 
-**CP046 · Borin – zbroja i sylwetka PRZED / PO** — [Claude] zbroja CF bez zmian
-
-![CP046 · Borin – zbroja i sylwetka PRZED / PO](unity/cp046_BORIN_BEFORE_AFTER_ARMOR.jpg)
-
-**CP046 · Borin – twarz PRZED / PO** — [Claude] TANK-C-MOD vs kandydat RECON v2 (twarz TANK-B, oczy, powieki); ART REVIEW REQUIRED
-
-![CP046 · Borin – twarz PRZED / PO](unity/cp046_BORIN_BEFORE_AFTER_FACE.jpg)
-
-**CP046 · Borin – profil PRZED / PO** — [Claude] profil i 3/4, z hełmem i bez
-
-![CP046 · Borin – profil PRZED / PO](unity/cp046_BORIN_BEFORE_AFTER_PROFILE.jpg)
-
-**CP046 · Borin – mrugnięcie (Blink)** — [Claude] PRZED bez powiek; PO powieki z kształtem Blink
-
-![CP046 · Borin – mrugnięcie (Blink)](unity/cp046_BORIN_BLINK.jpg)
-
-**CP046 · Borin – combat idle** — [Claude] kontroler gry AOC_U09_HeroTank_SS
-
-![CP046 · Borin – combat idle](unity/cp046_BORIN_COMBAT_IDLE.jpg)
-
-**CP046 · Borin – kamera gry** — [Claude] ujęcie RTS (studio) + Borin w nekropolii (PRZED)
-
-![CP046 · Borin – kamera gry](unity/cp046_BORIN_GAME_CAMERA.jpg)
-
-**CP046 · Borin – obrót głowy** — [Claude] kość Head ±35°
-
-![CP046 · Borin – obrót głowy](unity/cp046_BORIN_HEAD_TURN.jpg)
-
-**CP046 · Borin – szczęka (Jaw)** — [Claude] kość Jaw w Humanoid, wagi brody
-
-![CP046 · Borin – szczęka (Jaw)](unity/cp046_BORIN_JAW.jpg)
-
 **CP047 · Katalog Meshy (zadania projektu)** — [Claude] 105 zadań, numery jak w docs/production/MESHY_CATALOG.md
 
 ![CP047 · Katalog Meshy (zadania projektu)](unity/cp047_MESHY_CATALOG.jpg)
@@ -835,3 +803,51 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP047 · Visual Gold Standard** — [Claude] najlepsze istniejące assety, Unity, to samo studio; wybór roboczy do oceny
 
 ![CP047 · Visual Gold Standard](unity/cp047_VISUAL_GOLD_STANDARD.jpg)
+
+**CP048 · Diagnoza czarnych obszarów zbroi** — [Claude] A/B: cienie / Cull Off
+
+![CP048 · Diagnoza czarnych obszarów zbroi](unity/cp048_BORIN_ARMOR_DIAG.jpg)
+
+**CP048 · Borin – sylwetka v2 → v3** — [Claude] zbroja CF bez zmian
+
+![CP048 · Borin – sylwetka v2 → v3](unity/cp048_BORIN_BEFORE_AFTER_ARMOR.jpg)
+
+**CP048 · Borin – twarz v2 → v3** — [Claude] Unity, to samo studio; ART REVIEW REQUIRED
+
+![CP048 · Borin – twarz v2 → v3](unity/cp048_BORIN_BEFORE_AFTER_FACE.jpg)
+
+**CP048 · Borin – profil v2 → v3** — [Claude] profil i 3/4
+
+![CP048 · Borin – profil v2 → v3](unity/cp048_BORIN_BEFORE_AFTER_PROFILE.jpg)
+
+**CP048 · Borin – mrugnięcie v2 → v3** — [Claude] smugi v2 usunięte
+
+![CP048 · Borin – mrugnięcie v2 → v3](unity/cp048_BORIN_BLINK.jpg)
+
+**CP048 · Borin – combat idle v2 → v3** — [Claude] kontroler gry
+
+![CP048 · Borin – combat idle v2 → v3](unity/cp048_BORIN_COMBAT_IDLE.jpg)
+
+**CP048 · Borin – kamera gry v2 → v3** — [Claude] ujęcie RTS w studiu (nie integracja w świecie)
+
+![CP048 · Borin – kamera gry v2 → v3](unity/cp048_BORIN_GAME_CAMERA.jpg)
+
+**CP048 · Borin – obrót głowy v2 → v3** — [Claude] kość Head ±35°
+
+![CP048 · Borin – obrót głowy v2 → v3](unity/cp048_BORIN_HEAD_TURN.jpg)
+
+**CP048 · Borin – szczęka v2 → v3** — [Claude] broda z fartuchami
+
+![CP048 · Borin – szczęka v2 → v3](unity/cp048_BORIN_JAW.jpg)
+
+**CP048 · Borin v3 – powieki 0–100 % i spojrzenie** — [Claude] Blink bez smug, kości oczu
+
+![CP048 · Borin v3 – powieki 0–100 % i spojrzenie](unity/cp048_BORIN_V3_BLINK_GAZE.jpg)
+
+**CP048 · Borin v3 – włosy A/B × hełm A/B/C** — [Claude] warianty do wyboru właściciela
+
+![CP048 · Borin v3 – włosy A/B × hełm A/B/C](unity/cp048_BORIN_V3_VARIANTS.jpg)
+
+**CP048 · Borin v3 vs Visual Gold Standard** — [Claude] LDR-DWARF jako poziom wykonania
+
+![CP048 · Borin v3 vs Visual Gold Standard](unity/cp048_BORIN_V3_VS_GOLD.jpg)
