@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP035 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP036 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP035](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP035). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP036](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP036). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -184,9 +184,9 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![CP032 vs CP031 · te same sekundy walki](comparisons/cp032_CP032_VS_CP031_DEATH_KING.jpg)
 
-**CP035 · Telegraf Nowej śmierci przed/po** — [Claude] ta sama klatka i kamera
+**CP036 · Kadrowanie kamery przed/po** — [Claude] te same sekundy walki; poza obszarem 76,5% → 2,6% klatek
 
-![CP035 · Telegraf Nowej śmierci przed/po](comparisons/cp035_CP035_TELEGRAPH_OUTLINE_BEFORE_AFTER.jpg)
+![CP036 · Kadrowanie kamery przed/po](comparisons/cp036_CP036_CAMERA_FRAMING_BEFORE_AFTER.jpg)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
@@ -588,7 +588,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (30)
+### unity (31)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -709,3 +709,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP033 · Parzystość Króla Śmierci (S/D, 120 sparowanych seedów)** — [Claude] CP032 / CP033 domyślnie / kandydat PD-009
 
 ![CP033 · Parzystość Króla Śmierci (S/D, 120 sparowanych seedów)](unity/cp033_CP033_PARITY_DEATH_KING.jpg)
+
+**CP036 · HUD A / B / C na jednej klatce** — [Claude] PD-003 – wybór właściciela
+
+![CP036 · HUD A / B / C na jednej klatce](unity/cp036_CP036_HUD_THEMES_ABC.jpg)
