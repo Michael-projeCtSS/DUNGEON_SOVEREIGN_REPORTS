@@ -1,14 +1,14 @@
 {
   "sprint": "U09",
-  "checkpoint": "CP043",
+  "checkpoint": "CP044",
   "stage": "INTERIM / IN PROGRESS",
-  "published_utc": "2026-12-16T16:47:44+00:00",
-  "package_generated_utc": "2026-12-16T16:45:48+00:00",
-  "production_commit": "5894162feecb4dfd96da7fa9c43586b9241a75ef",
-  "production_commit_subject": "U09 checkpoint 43 (VIS-01..04, OPERATION VISUAL OVERHAUL): three HUD V2 prototypes on live game data + UI kit",
+  "published_utc": "2026-12-16T17:10:59+00:00",
+  "package_generated_utc": "2026-12-16T17:09:02+00:00",
+  "production_commit": "7584e8ae341a8d5cb53933ca8d471408c591bc30",
+  "production_commit_subject": "U09 checkpoint 44 (VIS-D/E): class loadout preview for the slice heroes (F6, off by default)",
   "game_repo": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN",
   "tests": {
-    "utc": "2026-12-16T16:41:19.5527373Z",
+    "utc": "2026-12-16T17:05:21.9768090Z",
     "steps": {
       "editor": {
         "status": "PASS",
@@ -20,7 +20,7 @@
       },
       "tests-editmode": {
         "status": "PASS",
-        "evidence": "189 passed, 0 failed"
+        "evidence": "190 passed, 0 failed"
       },
       "tests-playmode": {
         "status": "PASS",
@@ -39,76 +39,55 @@
     "package_warn": 0
   },
   "whats_new": {
-    "checkpoint": "CP043",
-    "previous": "CP042",
+    "checkpoint": "CP044",
+    "previous": "CP043",
     "date": "2026-12-16",
-    "title": "OPERATION VISUAL OVERHAUL: trzy prototypy HUD V2 (A/B/C) działają w Unity na żywych danych walki, z systemem komponentów i trzema motywami frakcji",
-    "goal": "U09-CP043 (OPERATION VISUAL OVERHAUL, VIS-01–04): analiza 10 koncepcji UI właściciela, trzy strukturalnie różne prototypy HUD na wspólnym systemie komponentów, motywy frakcji, 1080p i 1440p.",
+    "title": "Podgląd wyposażenia klas (F6): broń U07 i klasowe animacje dla bohaterów slice – bez zmian w plikach Codexa i mechanice",
+    "goal": "U09-CP044 (OPERATION VISUAL OVERHAUL, VIS-D/E, faza B/D/E): audyt 5 bohaterów slice, wsparcie potoku Codexa, klasowa broń i klipy w grze, BEFORE/AFTER.",
     "highlights": [
-      "[Claude] VIS-01: analiza 10 koncepcji UI – co przejąć, czego unikać; koncepcje zostają lokalnie, nie są kopiowane ani używane jako tło.",
-      "[Claude] VIS-02/03: trzy układy w grze – A CLASSIC STRATEGY (dolna konsola dowodzenia z żywym portretem wybranej postaci), B DUNGEON OVERLORD (filar Władcy, karty intruzów, pieczęcie mocy, alerty), C SOVEREIGN TACTICAL (kompaktowa drużyna, zegar szału, tracker faz, panel bieżących mechanik).",
-      "[Claude] Tylko prawdziwe dane i istniejące komendy: drużyna 5, HP, zasoby, role, cooldowny, casty, boss z fazami i szałem, minimapa z układu sal, stan wyprawy, śmierć bohatera, komendy Władcy, kamera, pauza.",
-      "[Claude] VIS-04: biblioteka komponentów z 8 stanami przycisku, 46 ikon z lokalnego FLUX (0 PLN), ramki 9-slice dla Władców Krypty, Związku Wolnych Królestw i Zjednoczonych Plemion.",
-      "[Claude] Zero regresji: dotychczasowy HUD pozostaje domyślny; prototypy pod F4 (układ) i F5 (frakcja). PD-003 otwarta – wybór należy do właściciela."
+      "[Claude] Audyt 5 bohaterów slice: tank ma osobny hełm, tarczę i broń (18 części); uzdrowicielka, łotrzyca, łowczyni i mag to pojedyncze siatki ~80k trójkątów bez broni, ze wspólnym zestawem 7 klipów UAL – każdemu brakuje 11 z 19 wymaganych ruchów.",
+      "[Claude] Warstwa prezentacji klas w kodzie Claude: broń z istniejących zestawów U07 dołączana w runtime do gniazd, chwyt liczony z kości palców (różne osie dłoni w riggach Meshy), laska maga na plecach.",
+      "[Claude] Klasowe klipy przez runtime AnimatorOverrideController na tych samych stanach: łowczyni – łuk Mixamo (idle/chód/bieg/strzał/trafienie/śmierć), mag – lokomocja magiczna i ataki, uzdrowicielka – rzucanie zaklęć, łotrzyca – szybsze pchnięcie UAL2.",
+      "[Claude] Domyślnie WYŁĄCZONE (zero regresji), F6 przełącza na żywo. Prefaby, kontrolery i broń Codexa bez zmian; logika i czasy walki bez zmian.",
+      "[Claude] Problemy potoku opisane bez obwiniania wykonawcy: docs/production/VIS_CODEX_SUPPORT.md (priorytety, nieprzypisana biblioteka klipów, nieużyta broń U07, stary klon Codexa, ryzyko stylu)."
     ],
     "done": [
-      "[Claude] SovHud (układy A/B/C) i SovElements (komponenty), USS wspólny + 3 układy + kit frakcji",
-      "[Claude] Ikony FLUX: 92 warianty → 46 wybranych technicznie; 16 tekstur materiałów",
-      "[Claude] Generator ramek 9-slice 3 frakcji (panel, konsola, boss, portret, minimapa, narożnik, przyciski 8 stanów, paski)",
-      "[Claude] Sonda U09VisHud: ta sama klatka walki z Królem – bez HUD, obecny HUD, A/B/C × 3 frakcje, 1080p i 1440p",
-      "[Claude] Decision Center: karta PD-003 z nowymi prototypami, motywy CP036 archiwalne; dyrektywa w DECISIONS.md"
+      "[Claude] Sonda U09HeroAudit (trójkąty, części, kości, kontrolery, klipy, brakujące ruchy)",
+      "[Claude] ClassLoadouts + ClassLoadoutState + przełącznik F6; dane Resources/Presentation/ClassLoadouts.asset (U09BuildLoadouts)",
+      "[Claude] Pakiety Mixamo Pro Longbow i Longbow Locomotion dodane do lokalnej, gitignorowanej biblioteki (bez redystrybucji)",
+      "[Claude] Sonda U09LoadoutProbe: ta sama kamera, spoczynek i akcja, przed/po; tablica tools/report/loadout_board.py",
+      "[Claude] Test U09ClassLoadoutTests (domyślnie wyłączone, wskazania na realne prefaby i broń)"
     ],
     "new_media": [
-      "VIS_HUD_V2_ABC_1080.jpg – bez HUD | obecny | A | B | C, ta sama klatka",
-      "VIS_HUD_V2_ABC_1440.jpg – A | B | C | obecny w 2560×1440",
-      "VIS_HUD_V2_FACTIONS.jpg – 3 układy × 3 frakcje",
-      "VIS_UI_KIT.jpg – ikony, ramki, stany przycisków, paski"
+      "CP044_CLASS_LOADOUT_BEFORE_AFTER.jpg – 5 bohaterów, przed/po, spoczynek i akcja, ta sama kamera w nekropolii"
     ],
-    "fixed": [
-      "Prototyp: ramki 9-slice zasłaniały portrety (skala slice per komponent)",
-      "Prototyp: fałszywy ślad obrażeń na świeżo zbudowanych paskach",
-      "Ramka bossa: gniazdo herbu rozciągnięte przez 9-slice usunięte"
-    ],
+    "fixed": [],
     "temporary": [
-      "Władca bez modelu – w układzie B pieczęć zamiast portretu",
-      "Domyślny font UI Toolkit – kandydaci OFL wymagają zgody właściciela na pobranie",
-      "Ikony kamery/pauzy jako znaki tekstowe (brak dedykowanych ikon)"
+      "Warstwa runtime jest tymczasowym mostem: po akceptacji mapowania Codex może przenieść je do własnych AOC/prefabów"
     ],
     "new_problems": [
-      "Wydajność HUD V2 w buildzie NOT RUN (pomiar w edytorze przy wstrzymanej grze niemiarodajny)",
-      "Ikona boss_phase ma drobny artefakt podpisu FLUX w rogu – do wymiany przy wyborze kierunku"
+      "Łuk bez cięciwy i strzały w animacji; łotrzyca ma tylko jeden nowy klip; block/dodge/turn/stagger nie mają stanów w kontrolerze współdzielonym (plik Codexa – do uzgodnienia)",
+      "Ujęcie z kamery gry 1080p/1440p i nagranie Play Mode z F6: NOT RUN"
     ],
     "regressions": [],
     "owner_decisions": [
-      "PD-003 (HUD): wybór A / B / C / MIX i motywu frakcji – karta w zakładce DECISIONS",
-      "Zgoda na pobranie fontu OFL do nagłówków (opcjonalnie)",
-      "Pozostałe otwarte: PD-004, PD-005, PD-006, PD-007, PD-009, PD-010, PD-011"
+      "Bez nowych decyzji. Do oceny właściciela: podgląd wyposażenia klas (ART REVIEW REQUIRED). Otwarte: PD-003, PD-004, PD-005, PD-006, PD-007, PD-009, PD-010, PD-011"
     ],
     "next": [
-      "[Claude] VIS: film z Play Mode trzech układów, pomiar HUD V2 w buildzie Windows",
-      "[Claude] Faza B: przegląd modeli i raportu Codexa (tylko odczyt), podział pracy per model",
-      "[Claude] VIS-05: żywe portrety – reakcje (mrugnięcie, ruch głowy) i budżet dla rajdu"
+      "[Claude] Nagranie Play Mode walki z F6 i HUD V2 A/B/C; pomiar wydajności HUD V2 w buildzie",
+      "[Claude] VIS-05 żywe portrety: mruganie, ruch głowy, reakcje low-HP/śmierć/cast, budżet dla rajdu",
+      "[Codex] CF-11 animacje archetypów klas – mapowanie z CP044 do przejęcia w AOC Codexa po akceptacji"
     ],
-    "cost_note": "CP043 ≈ 21,25 PLN hipotetycznej wartości tokenów Claude (3356,13 − 3334,88); faktyczny dodatkowy koszt API 0 PLN; FLUX lokalnie 0 PLN; Meshy 0 kredytów; wartość kumulatywna projektu 3356,13 PLN",
+    "cost_note": "CP044 ≈ 28,75 PLN hipotetycznej wartości tokenów Claude (3384,88 − 3356,13); faktyczny dodatkowy koszt API 0 PLN; Meshy 0 kredytów; wartość kumulatywna projektu 3384,88 PLN",
     "meshy": "0 kredytów (Claude) · saldo nie mierzone – NOT RUN",
-    "tests_note": "test-unity PASS: kompilacja, EditMode 189/189, PlayMode 7/7, konsola 0. Zrzuty Play Mode 1080p i 1440p (16 ujęć tej samej klatki).",
+    "tests_note": "test-unity PASS: kompilacja, EditMode 190/190 (nowy U09ClassLoadoutTests), PlayMode 7/7, konsola 0.",
     "gameplay": [
       {
-        "title": "[Claude] HUD V2: A CLASSIC STRATEGY · B DUNGEON OVERLORD · C SOVEREIGN TACTICAL",
+        "title": "[Claude] Wyposażenie i animacje klas: PRZED / PO (F6)",
         "status": "ART REVIEW REQUIRED",
-        "desc": "Ta sama klatka walki z Królem Śmierci w Unity: bez HUD, obecny HUD i trzy prototypy; 1080p i 1440p.",
+        "desc": "Pięciu bohaterów slice w nekropolii, ta sama kamera: spoczynek i akcja (Attack/Cast) bez i z warstwą klas. Tank bez zmian (komplet Codexa).",
         "images": [
-          "reports/U09/review/cp043/VIS_HUD_V2_ABC_1080.jpg",
-          "reports/U09/review/cp043/VIS_HUD_V2_ABC_1440.jpg"
-        ]
-      },
-      {
-        "title": "[Claude] Motywy frakcji i system komponentów",
-        "status": "ART REVIEW REQUIRED",
-        "desc": "Władcy Krypty, Związek Wolnych Królestw, Zjednoczone Plemiona na jednym systemie; ikony, ramki 9-slice, 8 stanów.",
-        "images": [
-          "reports/U09/review/cp043/VIS_HUD_V2_FACTIONS.jpg",
-          "reports/U09/review/cp043/VIS_UI_KIT.jpg"
+          "reports/U09/review/cp044/CP044_CLASS_LOADOUT_BEFORE_AFTER.jpg"
         ]
       }
     ],
@@ -157,36 +136,33 @@
       }
     ],
     "tech": [
-      "Kod: UI/Hud/SovHud.cs, SovElements.cs; DsHud (wyłączenie przy aktywnym V2, blokada wejścia), NecropolisDirector (dodanie SovHud)",
-      "USS: Resources/UI/V2/SovHud_Common.uss, SovHud_Layout{A,B,C}.uss, SovHud_Kit.uss (generowany)",
-      "Narzędzia: tools/local_ai/vis_ui_icons.py (FLUX przez gpu_guard), tools/ui/vis_frames.py, tools/report/vis_hud_board.py, sonda tools/unity/u09/U09VisHud.cs",
-      "Analiza: docs/production/VIS01_UI_CONCEPT_ANALYSIS.md; karta PD-003: docs/production/decision_center.json"
+      "Kod: Scripts/Runtime/Presentation/ClassLoadouts.cs (ClassLoadouts SO, ClassLoadoutState, ClassLoadoutToggle), rejestracja w PartyRunner, przełącznik w NecropolisDirector",
+      "Dane: Resources/Presentation/ClassLoadouts.asset (generator tools/unity/u09/U09BuildLoadouts.cs); klipy Mixamo lokalnie – na maszynie bez biblioteki zostaje klip współdzielony",
+      "Sondy: tools/unity/u09/U09HeroAudit.cs, U09LoadoutProbe.cs; tablica tools/report/loadout_board.py",
+      "Chwyt: oś najdłuższego wymiaru broni wzdłuż linii palec wskazujący–mały, środek dłoni z kości palców; plecy: przekątna bark–biodro w układzie postaci"
     ],
     "branch": "main",
     "commits": [
-      "5894162"
+      "7584e8a"
     ],
     "current_task": {
-      "title": "VIS-01–04 prototypy HUD V2",
-      "state": "COMPLETE",
+      "title": "VIS-D/E podgląd wyposażenia i animacji klas",
+      "state": "TECHNICAL PASS",
       "nodes": [
-        "UI-02",
-        "UI-04",
-        "UI-06"
+        "UI-04"
       ]
     },
     "status_tech": "TECHNICAL PASS",
     "status_art": "ART REVIEW REQUIRED",
     "changed": [
-      "Nowy HUD V2 (prototyp, domyślnie wyłączony, F4/F5)",
-      "Dotychczasowy HUD chowa się, gdy prototyp jest aktywny (nigdy dwa HUD naraz)"
+      "Nowy przełącznik F6 (domyślnie wyłączony): broń U07 i klasowe klipy dla uzdrowicielki, łotrzycy, łowczyni i maga"
     ],
-    "coordination": "Codex: DS_CF_U09 HEAD 2b91363 (stan CP032) + 69 niezacommitowanych plików – bez pakietu do integracji; Grok: AUDIO-CP047 661d117 – bez integracji w tym CP. SAVITAR QA: NOT RUN.",
-    "checkpoint_cost_pln": 21.26
+    "coordination": "Codex: DS_CF_U09 na gałęzi codex/u09-cf-cp005, HEAD 2b91363, 69 niezacommitowanych plików (CP005 w toku) – drzewo tylko do odczytu, bez integracji. Grok: AUDIO-CP047 661d117 – bez zmian. Podział pracy per model: docs/production/VIS_CODEX_SUPPORT.md.",
+    "checkpoint_cost_pln": 28.74
   },
   "costs_pln": {
-    "hypothetical_api_value_sprint": 2195.85,
-    "hypothetical_api_value_total": 3356.13,
+    "hypothetical_api_value_sprint": 2224.59,
+    "hypothetical_api_value_total": 3384.88,
     "actual_extra_api_cost": 0.0,
     "note": "wartość hipotetyczna wg publicznego cennika API; faktyczny koszt: abonament, 0 PLN dodatkowo"
   },
@@ -196,11 +172,11 @@
   },
   "links": {
     "latest_md": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/LATEST.md",
-    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP043",
+    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09/CP044",
     "gallery": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09/README.md",
-    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP043"
+    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP044"
   },
   "files_text": 74,
-  "gallery_images": 160,
+  "gallery_images": 161,
   "video_sheets": 13
 }
