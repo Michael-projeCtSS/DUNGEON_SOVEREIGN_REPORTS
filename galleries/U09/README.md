@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP037 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP038 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP037](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP037). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP038](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP038). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -100,6 +100,12 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![NIGHT · Armory / Weapon Factory · 17 przedmiotów w Unity obok bazy człowieka](armor/armory_armory_v1_front.jpg)
 
+### audio (1)
+
+**CP038 · Partia 2 dźwięków w prawdziwej walce** — [Claude] odtworzenia na klucz; braki w banku 0
+
+![CP038 · Partia 2 dźwięków w prawdziwej walce](audio/cp038_CP038_SFX_BATCH2_IN_GAME.jpg)
+
 ### characters (16)
 
 **bridge_v2_bridge_party_close**
@@ -166,7 +172,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![throne_v3_throne_A_party_close](characters/throne_v3_throne_A_party_close.jpg)
 
-### comparisons (22)
+### comparisons (21)
 
 **CP029 · Porównanie AA i Render Scale (1080p)** — [Claude] Off, FXAA, SMAA, MSAA 4×, TAA, SMAA ×1,25/×1,5, TAA ×1,25
 
@@ -183,10 +189,6 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP032 vs CP031 · te same sekundy walki** — [Claude] 2 / 41 / 92 / 122 s
 
 ![CP032 vs CP031 · te same sekundy walki](comparisons/cp032_CP032_VS_CP031_DEATH_KING.jpg)
-
-**CP037 · Światło sala po sali przed/po** — [Claude] ten sam kadr gry; czerń Sanktuarium 71% → 37%
-
-![CP037 · Światło sala po sali przed/po](comparisons/cp037_CP037_ROOM_LIGHT_BEFORE_AFTER.jpg)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
