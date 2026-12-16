@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP049 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP050 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP049](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP049). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP050](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP050). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -111,6 +111,30 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/videos/cp049_ALDA_JAW.mp4`
 
 ![CP049 · Alda – szczęka (MP4)](video_sheets/cp049_ALDA_JAW.jpg)
+
+### CP050 · Kesh – mrugnięcie (MP4)
+
+`media/videos/cp050_KESH_BLINK.mp4`
+
+![CP050 · Kesh – mrugnięcie (MP4)](video_sheets/cp050_KESH_BLINK.jpg)
+
+### CP050 · Kesh – obrót głowy (MP4)
+
+`media/videos/cp050_KESH_HEAD_TURN.mp4`
+
+![CP050 · Kesh – obrót głowy (MP4)](video_sheets/cp050_KESH_HEAD_TURN.jpg)
+
+### CP050 · Kesh – idle (MP4)
+
+`media/videos/cp050_KESH_IDLE.mp4`
+
+![CP050 · Kesh – idle (MP4)](video_sheets/cp050_KESH_IDLE.jpg)
+
+### CP050 · Kesh – szczęka (MP4)
+
+`media/videos/cp050_KESH_JAW.mp4`
+
+![CP050 · Kesh – szczęka (MP4)](video_sheets/cp050_KESH_JAW.jpg)
 
 ### DSM · reel przeglądu wybranych animacji
 
@@ -642,7 +666,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (64)
+### unity (69)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -899,3 +923,23 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP049 · Alda – różdżka w dłoni (diagnoza)** — [Claude] ukryta w torbie, przed i po
 
 ![CP049 · Alda – różdżka w dłoni (diagnoza)](unity/cp049_ALDA_WAND_DIAG.jpg)
+
+**CP050 · Kesh – twarz PRZED / PO** — [Claude] Unity, to samo studio; ART REVIEW REQUIRED
+
+![CP050 · Kesh – twarz PRZED / PO](unity/cp050_KESH_BEFORE_AFTER_FACE.jpg)
+
+**CP050 · Kesh – powieki 0–100 %, spojrzenie, szczęka** — [Claude] Blink, kości oczu i szczęki
+
+![CP050 · Kesh – powieki 0–100 %, spojrzenie, szczęka](unity/cp050_KESH_BLINK_GAZE.jpg)
+
+**CP050 · Kesh – dwa sztylety w dłoniach** — [Claude] chwyt w obu pięściach
+
+![CP050 · Kesh – dwa sztylety w dłoniach](unity/cp050_KESH_DAGGER_DIAG.jpg)
+
+**CP050 · Kesh – obrót głowy, mrugnięcie, szczęka** — [Claude] klatki z sekwencji 20 fps
+
+![CP050 · Kesh – obrót głowy, mrugnięcie, szczęka](unity/cp050_KESH_HEAD_TURN.jpg)
+
+**CP050 · Kesh – sylwetka PRZED / PO** — [Claude] strój CF bez zmian
+
+![CP050 · Kesh – sylwetka PRZED / PO](unity/cp050_KESH_SILHOUETTE.jpg)
