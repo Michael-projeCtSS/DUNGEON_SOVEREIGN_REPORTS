@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP048 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP049 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP048](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP048). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP049](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP049). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -87,6 +87,30 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/videos/cp027_CP027_NECROPOLIS_EXPEDITION_1080p.mp4`
 
 ![CP027 · Wyprawa przez monumentalną nekropolię (1080p)](video_sheets/cp027_CP027_NECROPOLIS_EXPEDITION_1080p.jpg)
+
+### CP049 · Alda – mrugnięcie (MP4)
+
+`media/videos/cp049_ALDA_BLINK.mp4`
+
+![CP049 · Alda – mrugnięcie (MP4)](video_sheets/cp049_ALDA_BLINK.jpg)
+
+### CP049 · Alda – obrót głowy (MP4)
+
+`media/videos/cp049_ALDA_HEAD_TURN.mp4`
+
+![CP049 · Alda – obrót głowy (MP4)](video_sheets/cp049_ALDA_HEAD_TURN.jpg)
+
+### CP049 · Alda – idle (MP4)
+
+`media/videos/cp049_ALDA_IDLE.mp4`
+
+![CP049 · Alda – idle (MP4)](video_sheets/cp049_ALDA_IDLE.jpg)
+
+### CP049 · Alda – szczęka (MP4)
+
+`media/videos/cp049_ALDA_JAW.mp4`
+
+![CP049 · Alda – szczęka (MP4)](video_sheets/cp049_ALDA_JAW.jpg)
 
 ### DSM · reel przeglądu wybranych animacji
 
@@ -618,7 +642,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (58)
+### unity (64)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -851,3 +875,27 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP048 · Borin v3 vs Visual Gold Standard** — [Claude] LDR-DWARF jako poziom wykonania
 
 ![CP048 · Borin v3 vs Visual Gold Standard](unity/cp048_BORIN_V3_VS_GOLD.jpg)
+
+**CP049 · Alda – twarz PRZED / PO** — [Claude] Unity, to samo studio; ART REVIEW REQUIRED
+
+![CP049 · Alda – twarz PRZED / PO](unity/cp049_ALDA_BEFORE_AFTER_FACE.jpg)
+
+**CP049 · Alda – powieki 0–100 %, spojrzenie, szczęka** — [Claude] Blink bez smug, kości oczu i szczęki
+
+![CP049 · Alda – powieki 0–100 %, spojrzenie, szczęka](unity/cp049_ALDA_BLINK_GAZE.jpg)
+
+**CP049 · Alda – włosy jako osobna siatka** — [Claude] Blender + Unity
+
+![CP049 · Alda – włosy jako osobna siatka](unity/cp049_ALDA_HAIR_SEPARATE.jpg)
+
+**CP049 · Alda – obrót głowy, mrugnięcie, szczęka** — [Claude] klatki z sekwencji 20 fps
+
+![CP049 · Alda – obrót głowy, mrugnięcie, szczęka](unity/cp049_ALDA_HEAD_TURN.jpg)
+
+**CP049 · Alda – sylwetka PRZED / PO** — [Claude] strój CF bez zmian
+
+![CP049 · Alda – sylwetka PRZED / PO](unity/cp049_ALDA_SILHOUETTE.jpg)
+
+**CP049 · Alda – różdżka w dłoni (diagnoza)** — [Claude] ukryta w torbie, przed i po
+
+![CP049 · Alda – różdżka w dłoni (diagnoza)](unity/cp049_ALDA_WAND_DIAG.jpg)
