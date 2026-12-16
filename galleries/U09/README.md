@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP044 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP045 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP044](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP044). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP045](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP045). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -594,7 +594,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (39)
+### unity (40)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -751,3 +751,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP044 · Wyposażenie i animacje klas PRZED / PO** — [Claude] F6, domyślnie wyłączone; ART REVIEW REQUIRED
 
 ![CP044 · Wyposażenie i animacje klas PRZED / PO](unity/cp044_CP044_CLASS_LOADOUT_BEFORE_AFTER.jpg)
+
+**CP045 · Żywe portrety PRZED / PO** — [Claude] reakcje low-HP / rzucanie / śmierć, kadr tanka; ART REVIEW REQUIRED
+
+![CP045 · Żywe portrety PRZED / PO](unity/cp045_CP045_LIVE_PORTRAITS_BEFORE_AFTER.jpg)
