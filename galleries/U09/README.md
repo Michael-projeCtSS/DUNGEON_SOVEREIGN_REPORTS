@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP045 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP046 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP045](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP045). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP046](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP046). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -51,6 +51,30 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/unity/cp034_CP034_DEATH_KING_1x_1080p.mp4`
 
 ![CP034 · Król Śmierci 1× – poprawiona AI, VFX w walce](video_sheets/cp034_CP034_DEATH_KING_1x_1080p.jpg)
+
+### CP046 · Borin – mrugnięcie (film)
+
+`media/unity/cp046_BORIN_BLINK.mp4`
+
+![CP046 · Borin – mrugnięcie (film)](video_sheets/cp046_BORIN_BLINK.jpg)
+
+### CP046 · Borin – combat idle (film)
+
+`media/unity/cp046_BORIN_COMBAT_IDLE.mp4`
+
+![CP046 · Borin – combat idle (film)](video_sheets/cp046_BORIN_COMBAT_IDLE.jpg)
+
+### CP046 · Borin – obrót głowy (film)
+
+`media/unity/cp046_BORIN_HEAD_TURN.mp4`
+
+![CP046 · Borin – obrót głowy (film)](video_sheets/cp046_BORIN_HEAD_TURN.jpg)
+
+### CP046 · Borin – szczęka (film)
+
+`media/unity/cp046_BORIN_JAW.mp4`
+
+![CP046 · Borin – szczęka (film)](video_sheets/cp046_BORIN_JAW.jpg)
 
 ### CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry
 
@@ -594,7 +618,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (40)
+### unity (52)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -755,3 +779,51 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP045 · Żywe portrety PRZED / PO** — [Claude] reakcje low-HP / rzucanie / śmierć, kadr tanka; ART REVIEW REQUIRED
 
 ![CP045 · Żywe portrety PRZED / PO](unity/cp045_CP045_LIVE_PORTRAITS_BEFORE_AFTER.jpg)
+
+**CP046 · A2 – warianty Borina** — [Claude] C-MOD / B-MOD / B / A / U08 / LDR-DWARF, to samo studio
+
+![CP046 · A2 – warianty Borina](unity/cp046_A2_BORIN_VARIANTS.jpg)
+
+**CP046 · A2 – bossowie** — [Claude] DSM / DSN / DS v4; rycerz mrozu / szkielet / U03
+
+![CP046 · A2 – bossowie](unity/cp046_A2_BOSSES_VARIANTS.jpg)
+
+**CP046 · A2 – krasnoludy** — [Claude] LDR-DWARF, U03, TANK-C-MOD, TANK-B-MOD
+
+![CP046 · A2 – krasnoludy](unity/cp046_A2_DWARF_BASES.jpg)
+
+**CP046 · A2 – bohaterowie U09 vs U08** — [Claude] Alda, Kesh, Sylwen, Ilmar
+
+![CP046 · A2 – bohaterowie U09 vs U08](unity/cp046_A2_HEROES_VARIANTS.jpg)
+
+**CP046 · Borin – zbroja i sylwetka PRZED / PO** — [Claude] zbroja CF bez zmian
+
+![CP046 · Borin – zbroja i sylwetka PRZED / PO](unity/cp046_BORIN_BEFORE_AFTER_ARMOR.jpg)
+
+**CP046 · Borin – twarz PRZED / PO** — [Claude] TANK-C-MOD vs kandydat RECON v2 (twarz TANK-B, oczy, powieki); ART REVIEW REQUIRED
+
+![CP046 · Borin – twarz PRZED / PO](unity/cp046_BORIN_BEFORE_AFTER_FACE.jpg)
+
+**CP046 · Borin – profil PRZED / PO** — [Claude] profil i 3/4, z hełmem i bez
+
+![CP046 · Borin – profil PRZED / PO](unity/cp046_BORIN_BEFORE_AFTER_PROFILE.jpg)
+
+**CP046 · Borin – mrugnięcie (Blink)** — [Claude] PRZED bez powiek; PO powieki z kształtem Blink
+
+![CP046 · Borin – mrugnięcie (Blink)](unity/cp046_BORIN_BLINK.jpg)
+
+**CP046 · Borin – combat idle** — [Claude] kontroler gry AOC_U09_HeroTank_SS
+
+![CP046 · Borin – combat idle](unity/cp046_BORIN_COMBAT_IDLE.jpg)
+
+**CP046 · Borin – kamera gry** — [Claude] ujęcie RTS (studio) + Borin w nekropolii (PRZED)
+
+![CP046 · Borin – kamera gry](unity/cp046_BORIN_GAME_CAMERA.jpg)
+
+**CP046 · Borin – obrót głowy** — [Claude] kość Head ±35°
+
+![CP046 · Borin – obrót głowy](unity/cp046_BORIN_HEAD_TURN.jpg)
+
+**CP046 · Borin – szczęka (Jaw)** — [Claude] kość Jaw w Humanoid, wagi brody
+
+![CP046 · Borin – szczęka (Jaw)](unity/cp046_BORIN_JAW.jpg)
