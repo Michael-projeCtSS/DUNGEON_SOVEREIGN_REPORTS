@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP033 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP034 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP033](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP033). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP034](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP034). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -45,6 +45,12 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/unity/cp032_CP032_VFX_KIT_STAGED_1x_1080p.mp4`
 
 ![CP032 · VFX zestawu bossa i healera (inscenizacja)](video_sheets/cp032_CP032_VFX_KIT_STAGED_1x_1080p.jpg)
+
+### CP034 · Król Śmierci 1× – poprawiona AI, VFX w walce
+
+`media/unity/cp034_CP034_DEATH_KING_1x_1080p.mp4`
+
+![CP034 · Król Śmierci 1× – poprawiona AI, VFX w walce](video_sheets/cp034_CP034_DEATH_KING_1x_1080p.jpg)
 
 ### CP026 · HERO-TANK-C MOD w Play Mode: masa B, matowy metal, atak młotem z góry
 
@@ -178,9 +184,9 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![CP032 vs CP031 · te same sekundy walki](comparisons/cp032_CP032_VS_CP031_DEATH_KING.jpg)
 
-**CP033 · Kapłan i dystansowi a Nowa śmierci – przed/po** — [Claude] symulacja, te same seedy, Mythic ilvl 20; kapłan w zasięgu 9,1% → 4,2% czasu
+**CP034 · Miks walki przed/po (ta sama walka)** — [Claude] czytelność ostrzeżeń −4,7 → +5,1 dB; pomiar, odsłuch NOT RUN
 
-![CP033 · Kapłan i dystansowi a Nowa śmierci – przed/po](comparisons/cp033_CP033_NOVA_POSITIONS_BEFORE_AFTER.jpg)
+![CP034 · Miks walki przed/po (ta sama walka)](comparisons/cp034_CP034_COMBAT_MIX_BEFORE_AFTER.jpg)
 
 **NIGHT · DS HP vs gameplay 150k (zbliżenie)** — ta sama kamera i światło
 
