@@ -2,7 +2,7 @@
 
 Repozytorium raportów dla właściciela i Game Directora. Kod gry: [Michael-projeCtSS/DUNGEON_SOVEREIGN](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN).
 
-**Najnowszy checkpoint:** U09 CP046 (INTERIM / IN PROGRESS) — [LATEST.md](LATEST.md) · [LATEST.json](LATEST.json) · [galeria](galleries/U09/README.md) · [Release](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP046)
+**Najnowszy checkpoint:** U09 CP047 (INTERIM / IN PROGRESS) — [LATEST.md](LATEST.md) · [LATEST.json](LATEST.json) · [galeria](galleries/U09/README.md) · [Release](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP047)
 
 ## Struktura
 
@@ -18,6 +18,7 @@ Treść: dowody produkcji, metryki i dokumentacja. Bez surowych modeli Meshy/Mix
 
 ## Checkpointy
 
+- [U09/CP047](checkpoints/U09/CP047)
 - [U09/CP046](checkpoints/U09/CP046)
 - [U09/CP045](checkpoints/U09/CP045)
 - [U09/CP044](checkpoints/U09/CP044)

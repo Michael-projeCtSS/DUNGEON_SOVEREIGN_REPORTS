@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP046 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP047 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP046](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP046). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP047](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP047). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -618,7 +618,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (52)
+### unity (54)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -827,3 +827,11 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP046 · Borin – szczęka (Jaw)** — [Claude] kość Jaw w Humanoid, wagi brody
 
 ![CP046 · Borin – szczęka (Jaw)](unity/cp046_BORIN_JAW.jpg)
+
+**CP047 · Katalog Meshy (zadania projektu)** — [Claude] 105 zadań, numery jak w docs/production/MESHY_CATALOG.md
+
+![CP047 · Katalog Meshy (zadania projektu)](unity/cp047_MESHY_CATALOG.jpg)
+
+**CP047 · Visual Gold Standard** — [Claude] najlepsze istniejące assety, Unity, to samo studio; wybór roboczy do oceny
+
+![CP047 · Visual Gold Standard](unity/cp047_VISUAL_GOLD_STANDARD.jpg)
