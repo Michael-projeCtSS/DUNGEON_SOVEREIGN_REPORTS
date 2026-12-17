@@ -1,0 +1,612 @@
+[
+ {
+  "hash": "ff352b3",
+  "date": "2026-12-17",
+  "subject": "U09 checkpoint 56 (KESH v1.1 + ALDA v1.1): Kesh cheek streak, hair split from the hood, daggers in game clips; Alda warm skin, wand grip, wand out of the bag"
+ },
+ {
+  "hash": "ca7f46a",
+  "date": "2026-12-17",
+  "subject": "U09 CP055: report data (latest CP055 - Borin v3.1: beard holds at 0-100 % jaw, head turn without cheek tear; node CHR-01; tests from CP054 (no runtime change); Mr. Mak tab U09-CP055 under CLAUDE; costs)"
+ },
+ {
+  "hash": "77160d9",
+  "date": "2026-12-17",
+  "subject": "U09 checkpoint 55 (BORIN v3.1 polish): beard jaw weights across plates, orphan Bone_016 head weights, face cleanup; jaw 0-100 % and head-turn evidence"
+ },
+ {
+  "hash": "cf037f6",
+  "date": "2026-12-17",
+  "subject": "U09 CP054: report data (latest CP054 - Ilmar STAFF v1: staff in the fist with arm IK, wrist, grip, balance; pose matrix; 1x video; node CHR-01; test-unity 197/5/0; Mr. Mak tab U09-CP054 under CLAUDE; costs)"
+ },
+ {
+  "hash": "cd401d0",
+  "date": "2026-12-17",
+  "subject": "U09 checkpoint 54 (ILMAR STAFF v1): staff in the fist - arm IK, wrist, finger grip, loose-fist balance; pose matrix and 1x video"
+ },
+ {
+  "hash": "68fd780",
+  "date": "2026-12-17",
+  "subject": "U09 CP053: report data (latest CP053 - Sylwen RECON v1: eyes/lids/jaw, hand-chain repair, live-string bow, quiver, shot sequence 1x; node CHR-01; test-unity 192/5/0; Mr. Mak tab U09-CP053 under CLAUDE; costs)"
+ },
+ {
+  "hash": "e48e0fb",
+  "date": "2026-12-17",
+  "subject": "U09 checkpoint 53 (SYLWEN RECON v1): eyes, lids, jaw, SmartRig hand-chain repair, live-string bow, separate quiver and arrow, full shot sequence"
+ },
+ {
+  "hash": "e77c20d",
+  "date": "2026-12-17",
+  "subject": "U09 CP052: report data (latest CP052 - Legacy Purge batches B/B2/C, 674 files 181.1 MB archived and removed in CP051-CP052; node CHR-01; test-unity 190/5/0; Mr. Mak tab U09-CP052 under CLAUDE; costs; handoff)"
+ },
+ {
+  "hash": "c8af3b6",
+  "date": "2026-12-17",
+  "subject": "U09 checkpoint 52 (LEGACY PURGE): batches B, B2 and C - lab scenes, superseded Borin candidates, unused U03 race bases"
+ },
+ {
+  "hash": "dbf7015",
+  "date": "2026-12-17",
+  "subject": "U09 CP051: report data (latest CP051 - canonical character registry, pre-work gate, Legacy Purge batch A 38 files backed up; node CHR-01; test-unity 193/7/0; Mr. Mak tab U09-CP051 under CLAUDE; costs; handoff)"
+ },
+ {
+  "hash": "865bd77",
+  "date": "2026-12-17",
+  "subject": "U09 checkpoint 51 (CHARACTER FACTORY CONSOLIDATION): canonical character registry, pre-work gate, Legacy Purge batch A"
+ },
+ {
+  "hash": "e363598",
+  "date": "2026-12-16",
+  "subject": "U09: Claude session end (CHARACTER RECONSTRUCTION REV.3, CP047-CP050) - handoff and resume"
+ },
+ {
+  "hash": "59eebd3",
+  "date": "2026-12-16",
+  "subject": "U09 CP050: report data (latest CP050 - Kesh RECON v1: real eyes, Blink lids 0-100, Jaw bone, both daggers in the fists; node CHR-01; test-unity 193/7/0; Mr. Mak tab U09-CP050 under CLAUDE; costs; handoff)"
+ },
+ {
+  "hash": "9ec4b3b",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 50 (CHARACTER RECONSTRUCTION REV.3): Kesh RECON v1 candidate - real eyes, Blink lids, Jaw; both daggers checked"
+ },
+ {
+  "hash": "b12cb53",
+  "date": "2026-12-16",
+  "subject": "U09 CP049: report data (latest CP049 - Alda RECON v1: real eyes, Blink lids 0-100, Jaw bone, braids as separate SK_ALDA_HAIR, wand diagnosis; node CHR-01; test-unity 193/7/0; Mr. Mak tab U09-CP049 under CLAUDE; costs; handoff)"
+ },
+ {
+  "hash": "f3bf018",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 49 (CHARACTER RECONSTRUCTION REV.3): Alda RECON v1 candidate - real eyes, Blink lids, Jaw, separate hair"
+ },
+ {
+  "hash": "a10a880",
+  "date": "2026-12-16",
+  "subject": "U09 CP048: report data (latest CP048 - Borin RECON v3: dwarf proportions, streak-free lids, beard skirts, warm skin, hair A/B, helmet A/B/C, armour black-area diagnosis; portrait budget hard cap + portrait helmet setting; node CHR-01; test-unity 193/7/0; Mr. Mak tab U09-CP048 under CLAUDE; costs; handoff)"
+ },
+ {
+  "hash": "e707da5",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 48 (CHARACTER RECONSTRUCTION REV.3): Borin RECON v3 candidate + portrait budget hard cap + per-portrait helmet visibility"
+ },
+ {
+  "hash": "9f478e3",
+  "date": "2026-12-16",
+  "subject": "U09 CP047: report data (latest CP047 - ONE GAME ONE VISUAL QUALITY STANDARD: contract + skills, Visual Gold Standard board, Meshy catalog 105 tasks / 270 credits / 0 spent, IP-distance risk; node CHR-00; Mr. Mak tab U09-CP047 under CLAUDE; costs; handoff)"
+ },
+ {
+  "hash": "2dbc6b5",
+  "date": "2026-12-16",
+  "subject": "U09 CP047 (part 2): IP-distance risk noted for DS_FROSTBLADE/DS_BODY and LDR-TROLL in the Meshy catalog and Visual Gold Standard"
+ },
+ {
+  "hash": "422dd2b",
+  "date": "2026-12-16",
+  "subject": "U09 CP047 (part 1): ONE GAME - ONE VISUAL QUALITY STANDARD in the geometry contract and skills, Visual Gold Standard references, Meshy catalog (read-only MCP, 0 credits)"
+ },
+ {
+  "hash": "dffbc57",
+  "date": "2026-12-16",
+  "subject": "U09 session end (Claude): resume after CP046 (CHARACTER RECONSTRUCTION A/C), next task named"
+ },
+ {
+  "hash": "e695ff0",
+  "date": "2026-12-16",
+  "subject": "U09 CP046: report data (latest CP046 - CHARACTER RECONSTRUCTION A/C: source audit of 137 character prefabs, Borin RECON v2 candidate with eyeballs, Blink eyelids and Jaw - isolated, ART REVIEW REQUIRED; Mr. Mak tab U09-CP046 under CLAUDE; graph CHR-01; test-unity 191/7/0; costs; handoff)"
+ },
+ {
+  "hash": "ee45038",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 46 (CHARACTER RECONSTRUCTION A/C): character source audit + Borin face reconstruction candidate"
+ },
+ {
+  "hash": "41abdc4",
+  "date": "2026-12-16",
+  "subject": "U09 session end (Claude): handoff + resume after CP043-CP045 (VISUAL OVERHAUL), next task named, costs"
+ },
+ {
+  "hash": "0c4197e",
+  "date": "2026-12-16",
+  "subject": "U09 CP045: report data (latest CP045 - VIS-05 live portraits: low-HP/cast/death/glance reactions, tank framing fixed, raid render budget 8 with animator stepping, blink only with eyelids (none on slice heroes); Mr. Mak tab U09-CP045 under CLAUDE; graph UI-03; test-unity 191/7/0; costs; handoff)"
+ },
+ {
+  "hash": "804ae4b",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 45 (VIS-05): live portraits - reactions, posed framing, raid render budget"
+ },
+ {
+  "hash": "ddd7f3a",
+  "date": "2026-12-16",
+  "subject": "U09 CP044: report data (latest CP044 - VIS-D/E class loadout preview F6: U07 weapons + class clips for healer/rogue/hunter/mage via runtime AOC, Codex files untouched, ART REVIEW REQUIRED; slice hero audit + Codex pipeline support doc; Mr. Mak tab U09-CP044 under CLAUDE; graph UI-04; test-unity 190/7/0; costs; handoff)"
+ },
+ {
+  "hash": "7584e8a",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 44 (VIS-D/E): class loadout preview for the slice heroes (F6, off by default)"
+ },
+ {
+  "hash": "705fee9",
+  "date": "2026-12-16",
+  "subject": "U09 CP043: report data (latest CP043 - VIS-01..04 three HUD V2 prototypes A/B/C on live data, UI kit with FLUX icons and 3 faction 9-slice themes, PD-003 card updated (CP036 themes archival, decision open); Mr. Mak tab U09-CP043 under CLAUDE; graph UI-02/04/06; test-unity 189/7/0; costs; handoff)"
+ },
+ {
+  "hash": "5894162",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 43 (VIS-01..04, OPERATION VISUAL OVERHAUL): three HUD V2 prototypes on live game data + UI kit"
+ },
+ {
+  "hash": "8dc90e8",
+  "date": "2026-12-16",
+  "subject": "U09 CP042: report data (latest CP042 - ISS-007 King-fight hitch fixed: portrait clones no longer copy PhysX Cloth, build 1440p >50 ms 7 -> 0, ISS-013 startup hitch P3; Mr. Mak tab U09-CP042 under CLAUDE; graph OPS-04; test-unity 189/7/0; costs; handoff)"
+ },
+ {
+  "hash": "6935fbb",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 42 (ISS-007): King-fight hitch fixed - portrait clones no longer copy PhysX Cloth"
+ },
+ {
+  "hash": "f44defa",
+  "date": "2026-12-16",
+  "subject": "U09 CP041: report data (latest CP041 - ISS-006 world vs simulation parity resolved: one XP/boss/Lord rule, world 18/20, simulation 165/200, determinism 60/60, balance unchanged, PD-011 open; Mr. Mak tab U09-CP041 under CLAUDE; graph COM-07; test-unity 189/7/0; costs; handoff)"
+ },
+ {
+  "hash": "b733069",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 41 (ISS-006): world vs simulation parity - one experience, boss and Lord rule for both paths"
+ },
+ {
+  "hash": "4f8d82e",
+  "date": "2026-12-16",
+  "subject": "U09 CP040: report data (latest CP040 - RC review, RC TECHNICAL PASS with open decisions, U09 left open; Mr. Mak tab U09-CP040 under CLAUDE; area maturity from evidence; test-unity 187/7/0; RESUME_CLAUDE.md; session costs; handoff)"
+ },
+ {
+  "hash": "73cc7c7",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 40 (RC review): release-candidate review of the U09 vertical slice without closing the sprint"
+ },
+ {
+  "hash": "ef377ea",
+  "date": "2026-12-16",
+  "subject": "U09 CP039: report data (latest CP039 - full 1x playthrough Cleared with clean console, Windows build perf without regression, 200-expedition sample, P0-P3 list; Mr. Mak tab U09-CP039 under CLAUDE; graph OPS-04/COM-07 evidence; issues ISS-006..012; costs; handoff)"
+ },
+ {
+  "hash": "602ef36",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 39 (QA): full 1x playthrough, Windows build performance, 200-expedition sample, P0-P3 list"
+ },
+ {
+  "hash": "12e6a80",
+  "date": "2026-12-16",
+  "subject": "U09 CP038: report data (latest CP038 - Audio Factory batch 2 in game from real events, skeleton step fix, Codex gate dry run with INT-01 blocked; Mr. Mak tab U09-CP038 under CLAUDE; graph AUD-07/INT-01; test-unity 187/7/0; sfx gate and probe; costs; handoff)"
+ },
+ {
+  "hash": "77e611f",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 38 (integration gates): Audio Factory batch 2 in the game from real combat events; Codex Character Factory gate dry run"
+ },
+ {
+  "hash": "67b5d2c",
+  "date": "2026-12-16",
+  "subject": "U09 CP037: report data (latest CP037 - room ambience from Audio Factory loops, room-by-room light pass measured in game; Mr. Mak tab U09-CP037 under CLAUDE; graph ENV-02/AUD-07 with evidence; test-unity 185/7/0; amb gate, room light data; request to Grok; costs; handoff)"
+ },
+ {
+  "hash": "9a6164d",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 37 (world/audio): room ambience from the Audio Factory loops, room-by-room light pass measured in the real game"
+ },
+ {
+  "hash": "e884b46",
+  "date": "2026-12-16",
+  "subject": "U09 CP036: report data (latest CP036 - combat camera framing V2, HUD A/B/C on one frame for PD-003; Mr. Mak tab U09-CP036 under CLAUDE; graph UI-04 with evidence; test-unity 182/7/0; camera probes; costs; handoff)"
+ },
+ {
+  "hash": "8cb38ad",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 36 (camera/UX): combat framing V2 - living heroes only, side margins, zoom-out when the party does not fit, theme-aware safe area"
+ },
+ {
+  "hash": "9fba832",
+  "date": "2026-12-16",
+  "subject": "U09 CP035: report data (latest CP035 - telegraph outlines, Faith Ward A/B/C for PD-010, spear hit sync; Mr. Mak tab U09-CP035 under CLAUDE; graph COM-04 with evidence, PD-010 open; test-unity 182/7/0; costs; handoff)"
+ },
+ {
+  "hash": "4b2e7eb",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 35 (VFX): telegraph outlines, Faith Ward variants A/B/C for the owner's choice, bone spear hit synced with its flight"
+ },
+ {
+  "hash": "ee256ea",
+  "date": "2026-12-16",
+  "subject": "U09 CP034: report data (latest CP034 - combat mix V2, A/B audit of one recorded fight, voice-only 1x video; Mr. Mak tab U09-CP034 under CLAUDE; graph AUD-07 with evidence; test-unity 180/7/0; mix audits, recording data; costs; handoff)"
+ },
+ {
+  "hash": "1617c3f",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 34 (audio): combat mix V2 - boss warnings audible over weapons, duck under warnings and dialogue, A/B audit of one recorded fight"
+ },
+ {
+  "hash": "aa346b3",
+  "date": "2026-12-16",
+  "subject": "U09 CP033: report data (latest CP033 - Death King parity diagnosis, healer/ranged keep out of the Death Nova, M+4 60 seeds; Mr. Mak tab U09-CP033 under CLAUDE; graph COM-05/07/08 with evidence, PD-009 open; test-unity 177/7/0; parity, AI behaviour, economy probes; costs incl. CP032 correction 94.07 PLN; handoff)"
+ },
+ {
+  "hash": "545715a",
+  "date": "2026-12-16",
+  "subject": "U09 checkpoint 33 (gameplay): Death King parity diagnosis, healer and ranged keep out of the Death Nova, M+4 on 60 seeds"
+ },
+ {
+  "hash": "2b91363",
+  "date": "2026-12-16",
+  "subject": "U09 CP032: handoff, backlog, decisions (merge approved, MCP isolation, SFX licence rule, interrupt model), final cost note"
+ },
+ {
+  "hash": "59e5ba5",
+  "date": "2026-12-16",
+  "subject": "U09 CP032: report data (latest CP032 - interrupts, SFX director, throne combat lighting, camera safe area, VFX kit; Mr. Mak tab U09-CP032 under CLAUDE; graph COM-03/04/07, AUD-07, UI-04, ENV-02 with evidence; test-unity 175/7/0; parity, economy and SFX gate data; costs, history)"
+ },
+ {
+  "hash": "461229c",
+  "date": "2026-12-15",
+  "subject": "U09 checkpoint 32 (gameplay): realistic interrupts, combat SFX director, throne combat lighting, camera safe area, VFX for bone spear / faith ward / focus prayer"
+ },
+ {
+  "hash": "3a91288",
+  "date": "2026-12-15",
+  "subject": "U09 CP032 (ops): Mr. Mak GROK tab reads DS_AUDIO_FACTORY, Codex tech report links, safe sync plan for Codex/Grok workspaces, handoff"
+ },
+ {
+  "hash": "0c40326",
+  "date": "2026-12-15",
+  "subject": "U09 CP032 (ops): merge integration/ops-cleanup-001 (cce086d, Grok OPS-CLEANUP-001/002 after review) into main - owner/GD approved"
+ },
+ {
+  "hash": "ff20fc6",
+  "date": "2026-12-15",
+  "subject": "U09 CP031: handoff, backlog, decisions (GD-2026-12-15-003-A) and release key video"
+ },
+ {
+  "hash": "d4b86b3",
+  "date": "2026-12-15",
+  "subject": "U09 CP031: report data (latest CP031 - three-agent ops + role combat audit, Mr. Mak tab U09-CP031 under CLAUDE, graph COM-03/05/07/08 ECO-02 with evidence, test-unity 169/7/0, costs, history)"
+ },
+ {
+  "hash": "cc5c6e9",
+  "date": "2026-12-15",
+  "subject": "U09 checkpoint 31 (gameplay): role combat audit - boss no longer idle or kitable, healer kit, gear-scaled heals, retuned N/H/M and Mythic+"
+ },
+ {
+  "hash": "2d4b317",
+  "date": "2026-12-15",
+  "subject": "U09 checkpoint 31 (ops): three-agent coordination, Mr. Mak agent tabs, audio events contract"
+ },
+ {
+  "hash": "5de6e35",
+  "date": "2026-12-15",
+  "subject": "U09 CP030: handoff and publication record"
+ },
+ {
+  "hash": "29fc638",
+  "date": "2026-12-15",
+  "subject": "U09 CP030: report data (latest CP030, Mr. Mak tab U09-CP030, HUD A/B/C same-frame review, talking head 1x video, graph state with commits, Codex CF-01/CF-02 merged, costs, history)"
+ },
+ {
+  "hash": "3279b8b",
+  "date": "2026-12-15",
+  "subject": "U09 checkpoint 30: Production Atlas active - single UI Toolkit HUD, 3D portraits, voice director, talking head"
+ },
+ {
+  "hash": "c036354",
+  "date": "2026-12-15",
+  "subject": "U09 CP029: handoff and publication record"
+ },
+ {
+  "hash": "3c31902",
+  "date": "2026-12-15",
+  "subject": "U09 CP029: report data (latest CP029, Mr. Mak tab U09-CP029, z-fight audit, AA comparison, build perf 1080p/1440p, Meshy balance 270 verified, costs, history)"
+ },
+ {
+  "hash": "352db94",
+  "date": "2026-12-15",
+  "subject": "U09 checkpoint 29: world graphics fix - z-fighting, semantic occlusion, texture import, AA, lighting"
+ },
+ {
+  "hash": "bf19910",
+  "date": "2026-12-15",
+  "subject": "U09 CP028: handoff and publication record"
+ },
+ {
+  "hash": "16e8024",
+  "date": "2026-12-15",
+  "subject": "U09 CP028: report data (latest CP028, Mr. Mak tab U09-CP028, project panel state after CP028, media, balance/season/perf charts, costs, history)"
+ },
+ {
+  "hash": "0982572",
+  "date": "2026-12-15",
+  "subject": "U09 checkpoint 28: living hero world, difficulty and lord economy, fantasy HUD, Windows build perf"
+ },
+ {
+  "hash": "4657bdd",
+  "date": "2026-12-14",
+  "subject": "U09 CP027: handoff and publication record"
+ },
+ {
+  "hash": "41985db",
+  "date": "2026-12-14",
+  "subject": "U09 CP027: report data (latest CP027, Mr. Mak tab U09-CP027, media, lord strategies, costs, history)"
+ },
+ {
+  "hash": "4ea0ca6",
+  "date": "2026-12-14",
+  "subject": "U09 checkpoint 27: monumental connected necropolis + spatial combat AI"
+ },
+ {
+  "hash": "b945a79",
+  "date": "2026-12-11",
+  "subject": "U09 CP026: handoff and publication record"
+ },
+ {
+  "hash": "36400f6",
+  "date": "2026-12-11",
+  "subject": "U09 CP026: report data (latest CP026, Mr. Mak tab U09-CP026 with Gameplay, media, key videos, catalog, overview, history)"
+ },
+ {
+  "hash": "1239128",
+  "date": "2026-12-11",
+  "subject": "U09 checkpoint 26: first vertical slice (5 autonomous heroes, connected necropolis, threat/heal/interrupts, boss phases, lord will, loot), dwarf C with B mass, armour metal wear, body LOD in ModularOutfit, hammer profile, clip guard"
+ },
+ {
+  "hash": "9390f9d",
+  "date": "2026-12-11",
+  "subject": "U09 CP025: handoff and publication record"
+ },
+ {
+  "hash": "9c0e39f",
+  "date": "2026-12-11",
+  "subject": "U09 CP025: register CP025 media (key video, comparisons), supersede CP024 modular media"
+ },
+ {
+  "hash": "88a98cd",
+  "date": "2026-12-11",
+  "subject": "U09 CP025: report data (latest CP025, Mr. Mak tab U09-CP025, project overview, costs, history)"
+ },
+ {
+  "hash": "1c7af69",
+  "date": "2026-12-11",
+  "subject": "U09 checkpoint 25: modular HERO-TANK-C pipeline (independent Meshy parts, beard, hair), helmet hides hair, LowerFace jaw fix, LOD, tank combat AOC, Animation Factory QA of 312 clips, U05 flaky fix"
+ },
+ {
+  "hash": "f5a230b",
+  "date": "2026-12-11",
+  "subject": "U09 CP025 (part 1): Mr. Mak redesign - one checkpoint = one tab, project overview, visual model catalogue; ModularOutfit readable-body fix"
+ },
+ {
+  "hash": "591d56b",
+  "date": "2026-12-10",
+  "subject": "U09 CP024: handoff and publication record"
+ },
+ {
+  "hash": "db7b9a4",
+  "date": "2026-12-10",
+  "subject": "U09 CP024: report data (modular HERO-TANK-B, three states, DS 3 m, heights SSOT re-measure, gate v3 audit, tests, costs, history)"
+ },
+ {
+  "hash": "7f8d25b",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 24: GD review CP023 (modular HERO-TANK-B pattern, ModularOutfit, DS 3 m, heights re-measured, leader sexes, honest gate v3 audit)"
+ },
+ {
+  "hash": "c720e8d",
+  "date": "2026-12-10",
+  "subject": "U09 CP023: handoff and publication record"
+ },
+ {
+  "hash": "e774892",
+  "date": "2026-12-10",
+  "subject": "U09 CP023: report data (gate v3, helmet, heights SSOT, LATEST ONLY intel, tests, costs, history)"
+ },
+ {
+  "hash": "f465b4f",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 23: GD review CP022 (rig gate v3 rollback, TANK-B helmet, head joints, height SSOT, head posture profiles, LATEST ONLY reports)"
+ },
+ {
+  "hash": "e716383",
+  "date": "2026-12-10",
+  "subject": "U09 CP022: handoff and publication record"
+ },
+ {
+  "hash": "eb90caf",
+  "date": "2026-12-10",
+  "subject": "U09 CP022: report data (rig/head/scale intel, tests, costs, history)"
+ },
+ {
+  "hash": "e00a050",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 22: GD review CP021 (shared hero controller, HeadPosture, scale fix, rigid region repair)"
+ },
+ {
+  "hash": "4c01c5c",
+  "date": "2026-12-10",
+  "subject": "U09 CP021: handoff and publication record"
+ },
+ {
+  "hash": "a9f9477",
+  "date": "2026-12-10",
+  "subject": "U09 CP021: report data (equipment standard intel, audit, tests, costs, history)"
+ },
+ {
+  "hash": "973e0ab",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 21: global character equipment standard (independent equipment geometry)"
+ },
+ {
+  "hash": "aa6c854",
+  "date": "2026-12-10",
+  "subject": "U09 CP020: handoff and publish key videos (intro v5, animation review reel)"
+ },
+ {
+  "hash": "cbf511a",
+  "date": "2026-12-10",
+  "subject": "U09 CP020: report data (DSM cape fit + animation gate intel, tests, costs, history)"
+ },
+ {
+  "hash": "ee241f4",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 20: DSM cape fit and animation quality gate (GD critical fix)"
+ },
+ {
+  "hash": "8d74f22",
+  "date": "2026-12-10",
+  "subject": "U09 CP019: report data after package rebuild (history, cumulative, package consistency)"
+ },
+ {
+  "hash": "ef4b8f3",
+  "date": "2026-12-10",
+  "subject": "U09: GitHub Reports publishing, archive-level consistency checks, report source fixes after GD review of CP19"
+ },
+ {
+  "hash": "31da5fa",
+  "date": "2026-12-10",
+  "subject": "U09 checkpoint 19: DSM integration - Death grounded, cape floor collision, throne room boss intro"
+ },
+ {
+  "hash": "8c340a1",
+  "date": "2026-12-10",
+  "subject": "U09: report history after checkpoint 18 package rebuild"
+ },
+ {
+  "hash": "d58e6f4",
+  "date": "2026-12-10",
+  "subject": "U09 night checkpoint 18: Void Lord (CRYPT-007) via Meshy, standalone night production report, REVIEW package hook"
+ },
+ {
+  "hash": "cc61a86",
+  "date": "2026-12-10",
+  "subject": "U09 night checkpoint 17: Armory/Weapon Factory (17 props) and Hero Factory (U08 party, 5 heroes) via Meshy, neutral-light QA"
+ },
+ {
+  "hash": "028d7d3",
+  "date": "2026-12-10",
+  "subject": "U09 night checkpoint 16: Meshy factory - 13 leaders/Crypt Lords rigged and in Unity, 12 creatures generated"
+ },
+ {
+  "hash": "f63bb80",
+  "date": "2026-12-09",
+  "subject": "U09: interim report data after checkpoint 15 (costs, history, cumulative)"
+ },
+ {
+  "hash": "e89d9fe",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 15: Character Factory V2, new Death Sovereign body (DSN v1) with finger rig, sword test, cape concepts"
+ },
+ {
+  "hash": "663b327",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 14: Death Sovereign mesh correction, body v4 cleaned, independent cape V4 on Unity Cloth"
+ },
+ {
+  "hash": "89e6f79",
+  "date": "2026-12-09",
+  "subject": "U09: handoff after checkpoint 13, Quality Gate builder (Warrior/Mage, in progress)"
+ },
+ {
+  "hash": "7bcb92a",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 13: Animation Factory, Death Sovereign V2 animations, solved sword grip"
+ },
+ {
+  "hash": "9fe9c3a",
+  "date": "2026-12-09",
+  "subject": "U09 animation audit report data: audit doc, owner decisions, cape A/B media, interim report"
+ },
+ {
+  "hash": "5184af7",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 12: Death Sovereign cape V3 (A/B), leg block removed, upright avatar in the v3 rig"
+ },
+ {
+  "hash": "f141b52",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 11: animation audit, root cause of the crouched pose, upright avatar for DS"
+ },
+ {
+  "hash": "0c3d673",
+  "date": "2026-12-09",
+  "subject": "U09 reporting fix: Mr. Mak integration, one generator, interim REVIEW.zip"
+ },
+ {
+  "hash": "41c9eed",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 10: Death Sovereign seated on the throne, scripted entrance with voice B"
+ },
+ {
+  "hash": "cdefa3f",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 9: character regression tests and planted-sword IK fix"
+ },
+ {
+  "hash": "8f106b3",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 8: dedicated Death Sovereign boss animations"
+ },
+ {
+  "hash": "897e7e9",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 7: DS cape rework, greatsword v2 and weapon grip IK"
+ },
+ {
+  "hash": "4e7335e",
+  "date": "2026-12-09",
+  "subject": "U09: interim handoff (sprint in progress)"
+ },
+ {
+  "hash": "3fd9bdc",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 6: Play Mode videos (HumanMale leg verified correct, DS combat reel)"
+ },
+ {
+  "hash": "493fd8d",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 5: Death Sovereign Humanoid rig, armed prefab, animated boss on the throne"
+ },
+ {
+  "hash": "2d7e865",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 4: atmosphere pass on the four GD scenes, ice-glass fix, same-camera before/after"
+ },
+ {
+  "hash": "8ca461a",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 3: Production Intelligence reporting standard and shared generator"
+ },
+ {
+  "hash": "b91da2e",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 2: nine TRELLIS monuments, Throne v2, Gate of Fallen Kings, Bridge of Mourners, Royal Ossuary Rotunda"
+ },
+ {
+  "hash": "dae784f",
+  "date": "2026-12-09",
+  "subject": "U09 checkpoint 1: Necropolis Kit, CC0 stone library, Throne of Eternal Winter first build, isolated monument references"
+ }
+]

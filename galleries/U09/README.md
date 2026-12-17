@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP055 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP056 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP055](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP055). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP056](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP056). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -702,7 +702,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (81)
+### unity (84)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -1027,3 +1027,15 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **Borin · szczęka 0–100 % PRZED / PO** — [Claude] v3 vs v3.1
 
 ![Borin · szczęka 0–100 % PRZED / PO](unity/cp055_BORIN_V31_JAW_STEPS.jpg)
+
+**Alda · skóra i różdżka PRZED / PO** — [Claude] v1 vs v1.1
+
+![Alda · skóra i różdżka PRZED / PO](unity/cp056_ALDA_V11_SKIN_WAND.jpg)
+
+**Kesh · sztylety w klipach gry** — [Claude] ClassLoadouts łotrzyka
+
+![Kesh · sztylety w klipach gry](unity/cp056_KESH_DAGGERS_GAME_CLIPS.jpg)
+
+**Kesh · twarz i włosy PRZED / PO** — [Claude] v1 vs v1.1
+
+![Kesh · twarz i włosy PRZED / PO](unity/cp056_KESH_V11_FACE_HAIR.jpg)
