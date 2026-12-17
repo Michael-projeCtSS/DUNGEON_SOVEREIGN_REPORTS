@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP053 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP054 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP053](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP053). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP054](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP054). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -153,6 +153,12 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/videos/cp053_SYLWEN_SHOT_1X.mp4`
 
 ![Sylwen · strzał z łuku 1×](video_sheets/cp053_SYLWEN_SHOT_1X.jpg)
+
+### Ilmar · laska w dłoni 1×
+
+`media/videos/cp054_ILMAR_STAFF_1X.mp4`
+
+![Ilmar · laska w dłoni 1×](video_sheets/cp054_ILMAR_STAFF_1X.jpg)
 
 ### DSM · reel przeglądu wybranych animacji
 
@@ -684,7 +690,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (77)
+### unity (79)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -993,3 +999,11 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **Sylwen · sylwetka PRZED / PO** — [Claude]
 
 ![Sylwen · sylwetka PRZED / PO](unity/cp053_SYLWEN_SILHOUETTE.jpg)
+
+**Ilmar · macierz póz z laską** — [Claude] klipy z gry
+
+![Ilmar · macierz póz z laską](unity/cp054_ILMAR_POSE_MATRIX.jpg)
+
+**Ilmar · laska PRZED / PO** — [Claude] gra vs kandydat, zbliżenia chwytu
+
+![Ilmar · laska PRZED / PO](unity/cp054_ILMAR_STAFF_BEFORE_AFTER.jpg)
