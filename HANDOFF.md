@@ -51,6 +51,16 @@
 - Właściciel: BUILD THE GAME FIRST; kinematyki i trailery wstrzymane.
 
 
+## KONIEC SESJI CLAUDE · 16.12.2026 (CHARACTER RECONSTRUCTION REV.3, CP047–CP050)
+- **Agent / HEAD:** Claude Code (Opus 5.5); po CP050 dane raportu `59eebd3` (produkcja `9ec4b3b`), origin/main zweryfikowany.
+- **Stan:** U09 otwarty; gameplay zamrożony. CP047 (standard jakości + Gold Standard + katalog Meshy), CP048 (Borin v3 + twardy limit portretów), CP049 (Alda RECON v1), CP050 (Kesh RECON v1) – wypchnięte i opublikowane (Release U09-CP047…CP050 PASS).
+- **Testy (ostatnie):** test-unity PASS, EditMode 193/193, PlayMode 7/7, konsola 0. Build Windows 1080p/1440p, nagranie walki 1× i test portretów na prawdziwych modelach: NOT RUN.
+- **Czeka na właściciela (ART REVIEW):** Borin v3 (włosy A/B, hełm A/B/C), Alda v1, Kesh v1; wzorce Gold Standard; ryzyko IP (DS_FROSTBLADE/DS_BODY, LDR-TROLL); Król Śmierci DSM vs DS v4; Pan Kości; wcześniejsze PD-003…PD-011.
+- **Meshy:** saldo 270 kredytów, wydano 0; w CP048 pobrano bez kredytów surowy GLB HERO-TANK-C-HAIR (lokalnie, nie publikowany).
+- **Następne zadanie:** Sylwen (łuk, kołczan, sekwencja strzału), potem Ilmar (laska w dłoni) – ten sam pipeline twarzy; szczegóły w `RESUME_CLAUDE.md`.
+- **Nie commitowane, nie moje:** AC_U09_QG_*, PF_U09_QG_*, Body/Race Dwarf, U09_ModularGate_C, zmodyfikowane materiały/ProjectSettings/URP, reports/U08 jsonl – pozostawione bez zmian.
+- **Lock:** zwolniony (`python tools/session.py end claude`).
+
 ## KONIEC SESJI CLAUDE · 16.12.2026 (OPERATION VISUAL OVERHAUL, CP043–CP045)
 - **Stan:** U09 otwarty; gameplay zamrożony. CP043 (HUD V2 A/B/C + zestaw UI), CP044 (podgląd wyposażenia klas F6), CP045 (żywe portrety) – wypchnięte i opublikowane (Release U09-CP043/044/045 PASS).
 - **Testy (ostatnie):** test-unity 191/7/0, konsola 0. Build HUD V2 i wideo Play Mode: NOT RUN.
@@ -58,6 +68,13 @@
 - **Następne zadanie:** nagranie Play Mode walki z Królem (HUD V2 A/B/C + F6 + portrety) i pomiar HUD V2 w buildzie 1080p/1440p; potem VIS-A7 ekrany. Szczegóły: `RESUME_CLAUDE.md`.
 - **Nie commitowane, nie moje:** AC_U09_QG_*, PF_U09_QG_*, Body/Race Dwarf, U09_ModularGate_C, zmodyfikowane materiały/ProjectSettings/URP – pozostawione bez zmian.
 - **Lock:** zwolniony (`python tools/session.py end claude`).
+
+## CP051 · Rejestr kanoniczny + Legacy Purge A (Claude, 17.12.2026)
+- Rejestr: sekcja `characters` w `reports/catalog/catalog_meta.json`; `python tools/production/canon.py build|check|gate <CHAR> --agent CLA|COD|reserve`. Rezerwacje `docs/production/reservations.json` (SYLWEN, ILMAR = CLA).
+- Purge: `docs/production/LEGACY_PURGE.md` (metoda, partie, zablokowane z powodami). Partia CP052-A usunięta (38 plików, 51,4 MB), kopia `../DS_LEGACY_ARCHIVE/CP052-A` verify PASS, odzysk `python tools/ops/legacy_archive.py restore CP052-A`.
+- Nowe: `tools/report/dep_audit.py`, `tools/unity/u09/U09DepClosure.cs`, `U09PurgePlan.cs`, `tools/ops/legacy_archive.py`, `tools/ops/guid_check.py` (linia bazowa: 2 pliki URP Settings z brakami sprzed partii).
+- Otwarte: niezgodność tożsamości Ilmara (model elfki vs człowiek w danych).
+- Testy: 193/193, 7/7. Commit 865bd77.
 
 ## CP050 · Kesh RECON v1 (Claude, 16.12.2026)
 - Kandydat `Prefabs/Reconstruction/PF_U09_KESH_RECON_v1.prefab` (lokalny, gitignore; GUID 96271dc6458e88741811330b84570c02). Odbudowa: `sh tools/blender/u09_kesh_v1_build.sh` → Unity `U09AldaRecon.Import("KESH")` + `U09AldaRecon.Build("original","KESH")`.

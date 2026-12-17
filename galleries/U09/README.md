@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP050 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP051 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP050](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP050). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP051](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP051). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -666,7 +666,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (69)
+### unity (70)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -943,3 +943,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP050 · Kesh – sylwetka PRZED / PO** — [Claude] strój CF bez zmian
 
 ![CP050 · Kesh – sylwetka PRZED / PO](unity/cp050_KESH_SILHOUETTE.jpg)
+
+**CP051 · Rejestr kanoniczny – model w grze i kandydat** — [Claude] rendery Unity katalogu
+
+![CP051 · Rejestr kanoniczny – model w grze i kandydat](unity/cp051_CP051_CANON_REGISTRY.jpg)
