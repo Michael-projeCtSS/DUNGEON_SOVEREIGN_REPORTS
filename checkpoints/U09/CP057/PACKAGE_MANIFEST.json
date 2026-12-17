@@ -1,0 +1,2430 @@
+{
+ "sprint": "U09",
+ "stage": "INTERIM / IN PROGRESS",
+ "generated_utc": "2026-12-17T22:51:18+00:00",
+ "generator": "tools/report_intel.py",
+ "git": {
+  "production_commit": "ae69a13bc0859e47e3ddea6fa5ada97cb53aa060",
+  "production_commit_date": "2026-12-17T23:51:07+01:00",
+  "production_commit_subject": "U09 checkpoint 57 (MODULAR WITHOUT HOLES): visible-hole test per outfit state, ModularOutfit border rings",
+  "uncommitted_files": 78,
+  "note": "raport zbudowany z tego commitu produkcyjnego; niezatwierdzone pliki to dane raportu albo cudze zmiany lokalne"
+ },
+ "tests_source": "reports/U09/data/test-unity.json",
+ "sections": [
+  {
+   "n": 1,
+   "id": "new",
+   "title": "Co nowego",
+   "entry": "sections/01_new.html"
+  },
+  {
+   "n": 2,
+   "id": "exec",
+   "title": "Aktualny stan projektu",
+   "entry": "sections/02_exec.html"
+  },
+  {
+   "n": 3,
+   "id": "sprint",
+   "title": "Sprint Progress",
+   "entry": "sections/03_sprint.html"
+  },
+  {
+   "n": 4,
+   "id": "global",
+   "title": "Global Project Status",
+   "entry": "sections/04_global.html"
+  },
+  {
+   "n": 5,
+   "id": "roadmap",
+   "title": "Roadmap",
+   "entry": "sections/05_roadmap.html"
+  },
+  {
+   "n": 6,
+   "id": "gallery",
+   "title": "Art Gallery",
+   "entry": "sections/06_gallery.html"
+  },
+  {
+   "n": 7,
+   "id": "env",
+   "title": "Environment Review",
+   "entry": "sections/07_env.html"
+  },
+  {
+   "n": 8,
+   "id": "atlas",
+   "title": "Character Atlas",
+   "entry": "sections/08_atlas.html"
+  },
+  {
+   "n": 9,
+   "id": "equip",
+   "title": "Equipment",
+   "entry": "sections/09_equip.html"
+  },
+  {
+   "n": 10,
+   "id": "anim",
+   "title": "Animation",
+   "entry": "sections/10_anim.html"
+  },
+  {
+   "n": 11,
+   "id": "audio",
+   "title": "Voice & Audio",
+   "entry": "sections/11_audio.html"
+  },
+  {
+   "n": 12,
+   "id": "gameplay",
+   "title": "Gameplay",
+   "entry": "sections/12_gameplay.html"
+  },
+  {
+   "n": 13,
+   "id": "perf",
+   "title": "Performance",
+   "entry": "sections/13_perf.html"
+  },
+  {
+   "n": 14,
+   "id": "prod",
+   "title": "Production Analytics",
+   "entry": "sections/14_prod.html"
+  },
+  {
+   "n": 15,
+   "id": "cost",
+   "title": "Cost Tracking",
+   "entry": "sections/15_cost.html"
+  },
+  {
+   "n": 16,
+   "id": "tech",
+   "title": "Technical Architecture",
+   "entry": "sections/16_tech.html"
+  },
+  {
+   "n": 17,
+   "id": "qa",
+   "title": "QA",
+   "entry": "sections/17_qa.html"
+  },
+  {
+   "n": 18,
+   "id": "risk",
+   "title": "Risk Register",
+   "entry": "sections/18_risk.html"
+  },
+  {
+   "n": 19,
+   "id": "lore",
+   "title": "Lore & World",
+   "entry": "sections/19_lore.html"
+  },
+  {
+   "n": 20,
+   "id": "dec",
+   "title": "Decisions",
+   "entry": "sections/20_dec.html"
+  },
+  {
+   "n": 21,
+   "id": "gd",
+   "title": "Game Director Review",
+   "entry": "sections/21_gd.html"
+  },
+  {
+   "n": 22,
+   "id": "next",
+   "title": "Next Sprint",
+   "entry": "sections/22_next.html"
+  }
+ ],
+ "files": [
+  {
+   "path": "00_EXECUTIVE_SUMMARY.md",
+   "bytes": 5940,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "00_WHATS_NEW.md",
+   "bytes": 1758,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "01_SPRINT_REPORT.md",
+   "bytes": 44988,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "02_GLOBAL_PROJECT_STATUS.md",
+   "bytes": 10742,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "03_ROADMAP.md",
+   "bytes": 2202,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "04_GAME_VISION_ALIGNMENT.md",
+   "bytes": 902,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "05_ART_REVIEW.md",
+   "bytes": 112069,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "06_GAMEPLAY_REPORT.md",
+   "bytes": 660,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "07_PERFORMANCE_REPORT.md",
+   "bytes": 225,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "08_COST_REPORT.md",
+   "bytes": 3243,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "09_TECHNICAL_REPORT.md",
+   "bytes": 1834,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "10_QA_REPORT.md",
+   "bytes": 6396,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "11_RISK_REGISTER.md",
+   "bytes": 3658,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "12_DECISIONS.md",
+   "bytes": 8060,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "13_NEXT_SPRINT_PROPOSAL.md",
+   "bytes": 1024,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "14_OPEN_TASKS.md",
+   "bytes": 5380,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/animations.json",
+   "bytes": 15458,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/assets.csv",
+   "bytes": 127579,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/assets.json",
+   "bytes": 179967,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/characters.json",
+   "bytes": 2517,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/code_stats.json",
+   "bytes": 1426,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/commits.json",
+   "bytes": 25719,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/consistency.json",
+   "bytes": 40,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/decisions.json",
+   "bytes": 12596,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/gpu_metrics.csv",
+   "bytes": 17032,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/media_legacy.json",
+   "bytes": 61794,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/night/ASSET_MANIFEST.csv",
+   "bytes": 20212,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/night/NIGHT_PRODUCTION_COSTS.json",
+   "bytes": 2143,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/night/NIGHT_PRODUCTION_QUEUE.json",
+   "bytes": 1163,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/night/NIGHT_PRODUCTION_RESULTS.json",
+   "bytes": 39062,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/open_tasks.csv",
+   "bytes": 4036,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/performance.csv",
+   "bytes": 63,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/production_jobs.csv",
+   "bytes": 16155,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/project_cumulative.csv",
+   "bytes": 1982,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/project_cumulative.json",
+   "bytes": 5472,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/project_status.json",
+   "bytes": 13370,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/race_heights.json",
+   "bytes": 23137,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/risks.json",
+   "bytes": 6086,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/roadmap.json",
+   "bytes": 2200,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/sprint_requirements.json",
+   "bytes": 37493,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/tests.json",
+   "bytes": 870,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/token_costs.csv",
+   "bytes": 3772,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/token_costs.json",
+   "bytes": 16649,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "data/voices.json",
+   "bytes": 814,
+   "purpose": "dane maszynowe",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/ART_snapshot.md",
+   "bytes": 30945,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/BACKLOG_snapshot.md",
+   "bytes": 28276,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/DECISIONS_snapshot.md",
+   "bytes": 66900,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/GDD_snapshot.md",
+   "bytes": 14392,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/PRODUCTION_PORTRAIT_CONTRACT.md",
+   "bytes": 5856,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/PRODUCTION_Production_Graph.html",
+   "bytes": 98663,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/PRODUCTION_STATUS.md",
+   "bytes": 7810,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/PRODUCTION_UI_DESIGN_SYSTEM.md",
+   "bytes": 4326,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/REPORTING_STANDARD_snapshot.md",
+   "bytes": 15880,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/TDD_snapshot.md",
+   "bytes": 22076,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "documentation/U09_PRODUCTION_PLAN_snapshot.md",
+   "bytes": 10162,
+   "purpose": "migawka dokumentacji",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "DUNGEON_SOVEREIGN_NIGHT_PRODUCTION_REPORT.html",
+   "bytes": 4256053,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "HANDOFF.md",
+   "bytes": 105256,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "media/animations/ds_pose_meshyrig_board.webp",
+   "bytes": 69632,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/pose_meshyrig_board.png"
+  },
+  {
+   "path": "media/armor/armory_armory_v1_closeups.webp",
+   "bytes": 148868,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/armory/armory_v1_closeups.jpg"
+  },
+  {
+   "path": "media/armor/armory_armory_v1_front.webp",
+   "bytes": 25760,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/armory/armory_v1_front.png"
+  },
+  {
+   "path": "media/audio/CINEMATIC_DS2_INTRO_01_EN_CINEMATIC.mp3",
+   "bytes": 187725,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/CINEMATIC/DS2_INTRO_01_EN_CINEMATIC.mp3"
+  },
+  {
+   "path": "media/audio/CINEMATIC_DS2_INTRO_01_PL_CINEMATIC.mp3",
+   "bytes": 192525,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/CINEMATIC/DS2_INTRO_01_PL_CINEMATIC.mp3"
+  },
+  {
+   "path": "media/audio/cp038_CP038_SFX_BATCH2_IN_GAME.webp",
+   "bytes": 51672,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp038/CP038_SFX_BATCH2_IN_GAME.jpg"
+  },
+  {
+   "path": "media/audio/DRY_DS2_INTRO_01_EN_DRY.mp3",
+   "bytes": 151725,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/DRY/DS2_INTRO_01_EN_DRY.mp3"
+  },
+  {
+   "path": "media/audio/DRY_DS2_INTRO_01_PL_DRY.mp3",
+   "bytes": 156525,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/DRY/DS2_INTRO_01_PL_DRY.mp3"
+  },
+  {
+   "path": "media/audio/ds_DS_DUB_REEL_EN.mp3",
+   "bytes": 975405,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/ds/DS_DUB_REEL_EN.mp3"
+  },
+  {
+   "path": "media/audio/ds_DS_DUB_REEL_PL.mp3",
+   "bytes": 1085325,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/ds/DS_DUB_REEL_PL.mp3"
+  },
+  {
+   "path": "media/audio/GAMEPLAY_DS2_INTRO_01_EN_GAMEPLAY.mp3",
+   "bytes": 163725,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/GAMEPLAY/DS2_INTRO_01_EN_GAMEPLAY.mp3"
+  },
+  {
+   "path": "media/audio/GAMEPLAY_DS2_INTRO_01_PL_GAMEPLAY.mp3",
+   "bytes": 168525,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/GAMEPLAY/DS2_INTRO_01_PL_GAMEPLAY.mp3"
+  },
+  {
+   "path": "media/audio/POWER_DS2_ABIL_01_EN_POWER.mp3",
+   "bytes": 82125,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/POWER/DS2_ABIL_01_EN_POWER.mp3"
+  },
+  {
+   "path": "media/audio/POWER_DS2_ABIL_01_PL_POWER.mp3",
+   "bytes": 94605,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/POWER/DS2_ABIL_01_PL_POWER.mp3"
+  },
+  {
+   "path": "media/audio/POWER_DS2_INTRO_01_EN_POWER.mp3",
+   "bytes": 197325,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/POWER/DS2_INTRO_01_EN_POWER.mp3"
+  },
+  {
+   "path": "media/audio/POWER_DS2_INTRO_01_PL_POWER.mp3",
+   "bytes": 202125,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/POWER/DS2_INTRO_01_PL_POWER.mp3"
+  },
+  {
+   "path": "media/audio/POWER_DS2_PHASE_01_EN_POWER.mp3",
+   "bytes": 144525,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/POWER/DS2_PHASE_01_EN_POWER.mp3"
+  },
+  {
+   "path": "media/audio/POWER_DS2_PHASE_01_PL_POWER.mp3",
+   "bytes": 193005,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/POWER/DS2_PHASE_01_PL_POWER.mp3"
+  },
+  {
+   "path": "media/audio/POWER_DS2_SUMMON_01_EN_POWER.mp3",
+   "bytes": 145965,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/POWER/DS2_SUMMON_01_EN_POWER.mp3"
+  },
+  {
+   "path": "media/audio/POWER_DS2_SUMMON_01_PL_POWER.mp3",
+   "bytes": 172365,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/post/DS_B/POWER/DS2_SUMMON_01_PL_POWER.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-ALLIANCE-KING_calm_EN.mp3",
+   "bytes": 163725,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-ALLIANCE-KING_calm_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-ALLIANCE-KING_calm_PL.mp3",
+   "bytes": 117165,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-ALLIANCE-KING_calm_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-ALLIANCE-KING_combat_EN.mp3",
+   "bytes": 97965,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-ALLIANCE-KING_combat_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-ALLIANCE-KING_combat_PL.mp3",
+   "bytes": 88365,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-ALLIANCE-KING_combat_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-EXILED-HUNTER_calm_EN.mp3",
+   "bytes": 106125,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-EXILED-HUNTER_calm_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-EXILED-HUNTER_calm_PL.mp3",
+   "bytes": 116205,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-EXILED-HUNTER_calm_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-EXILED-HUNTER_combat_EN.mp3",
+   "bytes": 89805,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-EXILED-HUNTER_combat_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-EXILED-HUNTER_combat_PL.mp3",
+   "bytes": 94125,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-EXILED-HUNTER_combat_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-HORDE-WARCHIEF_calm_EN.mp3",
+   "bytes": 141165,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-HORDE-WARCHIEF_calm_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-HORDE-WARCHIEF_calm_PL.mp3",
+   "bytes": 133965,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-HORDE-WARCHIEF_calm_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-HORDE-WARCHIEF_combat_EN.mp3",
+   "bytes": 89805,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-HORDE-WARCHIEF_combat_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-HORDE-WARCHIEF_combat_PL.mp3",
+   "bytes": 101805,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-HORDE-WARCHIEF_combat_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-WARLOCK-USURPER_calm_EN.mp3",
+   "bytes": 130125,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-WARLOCK-USURPER_calm_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-WARLOCK-USURPER_calm_PL.mp3",
+   "bytes": 148365,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-WARLOCK-USURPER_calm_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-WARLOCK-USURPER_combat_EN.mp3",
+   "bytes": 126765,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-WARLOCK-USURPER_combat_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_L-WARLOCK-USURPER_combat_PL.mp3",
+   "bytes": 120525,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/L-WARLOCK-USURPER_combat_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-DWARF-MALE_calm_EN.mp3",
+   "bytes": 83565,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-DWARF-MALE_calm_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-DWARF-MALE_calm_PL.mp3",
+   "bytes": 109965,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-DWARF-MALE_calm_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-DWARF-MALE_combat_EN.mp3",
+   "bytes": 69165,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-DWARF-MALE_combat_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-DWARF-MALE_combat_PL.mp3",
+   "bytes": 81165,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-DWARF-MALE_combat_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-ORC-FEMALE_calm_EN.mp3",
+   "bytes": 82125,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-ORC-FEMALE_calm_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-ORC-FEMALE_calm_PL.mp3",
+   "bytes": 118605,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-ORC-FEMALE_calm_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-ORC-FEMALE_combat_EN.mp3",
+   "bytes": 69165,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-ORC-FEMALE_combat_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-ORC-FEMALE_combat_PL.mp3",
+   "bytes": 65805,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-ORC-FEMALE_combat_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-TROLL-MALE_calm_EN.mp3",
+   "bytes": 86925,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-TROLL-MALE_calm_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-TROLL-MALE_calm_PL.mp3",
+   "bytes": 98925,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-TROLL-MALE_calm_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-TROLL-MALE_combat_EN.mp3",
+   "bytes": 72525,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-TROLL-MALE_combat_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-TROLL-MALE_combat_PL.mp3",
+   "bytes": 75405,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-TROLL-MALE_combat_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-UNDEAD-FEMALE_calm_EN.mp3",
+   "bytes": 89805,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-UNDEAD-FEMALE_calm_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-UNDEAD-FEMALE_calm_PL.mp3",
+   "bytes": 101325,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-UNDEAD-FEMALE_calm_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-UNDEAD-FEMALE_combat_EN.mp3",
+   "bytes": 67725,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-UNDEAD-FEMALE_combat_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_R-UNDEAD-FEMALE_combat_PL.mp3",
+   "bytes": 87405,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/R-UNDEAD-FEMALE_combat_PL.mp3"
+  },
+  {
+   "path": "media/audio/voices_REEL_VOICES_EN.mp3",
+   "bytes": 1740525,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/REEL_VOICES_EN.mp3"
+  },
+  {
+   "path": "media/audio/voices_REEL_VOICES_PL.mp3",
+   "bytes": 1834125,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/audio/voices/REEL_VOICES_PL.mp3"
+  },
+  {
+   "path": "media/characters/bridge_v2_bridge_party_close.webp",
+   "bytes": 87884,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_party_close.png"
+  },
+  {
+   "path": "media/characters/ds_DSM_beauty_seated_standing.webp",
+   "bytes": 169836,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/DSM_beauty_seated_standing.jpg"
+  },
+  {
+   "path": "media/characters/ds_DSM_cape_fit_closeups.webp",
+   "bytes": 73348,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/DSM_cape_fit_closeups.jpg"
+  },
+  {
+   "path": "media/characters/ds_DSM_throne_intro_board.webp",
+   "bytes": 151640,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/DSM_throne_intro_board.jpg"
+  },
+  {
+   "path": "media/characters/ds_DSM_v2_armed_contact.webp",
+   "bytes": 114372,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/DSM_v2_armed_contact.jpg"
+  },
+  {
+   "path": "media/characters/ds_DSM_v3_death_grounded.webp",
+   "bytes": 63572,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/DSM_v3_death_grounded.jpg"
+  },
+  {
+   "path": "media/characters/gate_v2_gate_party_close.webp",
+   "bytes": 50152,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_party_close.png"
+  },
+  {
+   "path": "media/characters/leaders_crypt_v2_neutral_06_PF_U09_CRYPT_007.webp",
+   "bytes": 49104,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/leaders/crypt_v2_neutral_06_PF_U09_CRYPT_007.png"
+  },
+  {
+   "path": "media/characters/leaders_crypt_v2_neutral_front.webp",
+   "bytes": 38766,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/leaders/crypt_v2_neutral_front.png"
+  },
+  {
+   "path": "media/characters/leaders_heroes_v2_neutral_front.webp",
+   "bytes": 30982,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/leaders/heroes_v2_neutral_front.png"
+  },
+  {
+   "path": "media/characters/media_L_back.webp",
+   "bytes": 22426,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/media/L_back.webp"
+  },
+  {
+   "path": "media/characters/media_L_front.webp",
+   "bytes": 31038,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/media/L_front.webp"
+  },
+  {
+   "path": "media/characters/media_L_q34.webp",
+   "bytes": 34104,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/media/L_q34.webp"
+  },
+  {
+   "path": "media/characters/media_L_vs_ds.webp",
+   "bytes": 47498,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U08/media/L_vs_ds.webp"
+  },
+  {
+   "path": "media/characters/rotunda_v2_rotunda_party_close.webp",
+   "bytes": 59782,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_party_close.png"
+  },
+  {
+   "path": "media/characters/throne_v3_throne_A_party_close.webp",
+   "bytes": 88668,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_party_close.png"
+  },
+  {
+   "path": "media/comparisons/cp029_CP029_AA_COMPARE_1080p.webp",
+   "bytes": 80316,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_AA_COMPARE_1080p.jpg"
+  },
+  {
+   "path": "media/comparisons/cp029_CP029_AA_COMPARE_1440p.webp",
+   "bytes": 87588,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_AA_COMPARE_1440p.jpg"
+  },
+  {
+   "path": "media/comparisons/cp030_CP030_HUD_COMPARE_SAME_FRAME_3840x2160.webp",
+   "bytes": 111794,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_HUD_COMPARE_SAME_FRAME_3840x2160.jpg"
+  },
+  {
+   "path": "media/comparisons/cp032_CP032_VS_CP031_DEATH_KING.webp",
+   "bytes": 287158,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp032/CP032_VS_CP031_DEATH_KING.jpg"
+  },
+  {
+   "path": "media/comparisons/cp040_CP040_RC_REVIEW.webp",
+   "bytes": 64356,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp040/CP040_RC_REVIEW.jpg"
+  },
+  {
+   "path": "media/comparisons/ds_hp_vs_r150k_close.webp",
+   "bytes": 59948,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/hp_vs_r150k_close.png"
+  },
+  {
+   "path": "media/comparisons/ds_hp_vs_r150k_tex.webp",
+   "bytes": 23902,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/hp_vs_r150k_tex.png"
+  },
+  {
+   "path": "media/comparisons/equipment_EQ_audit_head_board.webp",
+   "bytes": 344844,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/equipment/EQ_audit_head_board.jpg"
+  },
+  {
+   "path": "media/comparisons/equipment_EQ_HERO-TANK_ref_meshy_unity.webp",
+   "bytes": 41782,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/equipment/EQ_HERO-TANK_ref_meshy_unity.jpg"
+  },
+  {
+   "path": "media/comparisons/GD-ENV-001_comparison.webp",
+   "bytes": 342766,
+   "purpose": "materiały wizualne/audio",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "media/comparisons/GD-ENV-002_comparison.webp",
+   "bytes": 463660,
+   "purpose": "materiały wizualne/audio",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "media/comparisons/GD-ENV-003_comparison.webp",
+   "bytes": 384030,
+   "purpose": "materiały wizualne/audio",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "media/comparisons/GD-ENV-004_comparison.webp",
+   "bytes": 554498,
+   "purpose": "materiały wizualne/audio",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "media/comparisons/gd_compare_GD_COMPARE_CREATURES_A.webp",
+   "bytes": 183274,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/gd_compare/GD_COMPARE_CREATURES_A.png"
+  },
+  {
+   "path": "media/comparisons/gd_compare_GD_COMPARE_CREATURES_B.webp",
+   "bytes": 243254,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/gd_compare/GD_COMPARE_CREATURES_B.png"
+  },
+  {
+   "path": "media/comparisons/gd_compare_GD_COMPARE_HEROES.webp",
+   "bytes": 135276,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/gd_compare/GD_COMPARE_HEROES.png"
+  },
+  {
+   "path": "media/comparisons/gd_compare_GD_COMPARE_LEADERS_A.webp",
+   "bytes": 221966,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/gd_compare/GD_COMPARE_LEADERS_A.png"
+  },
+  {
+   "path": "media/comparisons/gd_compare_GD_COMPARE_LEADERS_B.webp",
+   "bytes": 198068,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/gd_compare/GD_COMPARE_LEADERS_B.png"
+  },
+  {
+   "path": "media/comparisons/modular_c_CP025_TANK_C_head_closeups.webp",
+   "bytes": 96656,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/modular_c/CP025_TANK_C_head_closeups.jpg"
+  },
+  {
+   "path": "media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_1of3.webp",
+   "bytes": 292790,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/rigrepair/CP023_RIG_GATE_V3_headturn_1of3.jpg"
+  },
+  {
+   "path": "media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_2of3.webp",
+   "bytes": 246358,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/rigrepair/CP023_RIG_GATE_V3_headturn_2of3.jpg"
+  },
+  {
+   "path": "media/comparisons/rigrepair_CP023_RIG_GATE_V3_headturn_3of3.webp",
+   "bytes": 238234,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/rigrepair/CP023_RIG_GATE_V3_headturn_3of3.jpg"
+  },
+  {
+   "path": "media/concepts/cp035_CP035_FAITH_WARD_VARIANTS_ABC.webp",
+   "bytes": 84550,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp035/CP035_FAITH_WARD_VARIANTS_ABC.jpg"
+  },
+  {
+   "path": "media/concepts/media_DS3-ARMOUR_s0.webp",
+   "bytes": 84006,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U07/media/DS3-ARMOUR_s0.webp"
+  },
+  {
+   "path": "media/concepts/media_DS3-FINAL_s2.webp",
+   "bytes": 148088,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U07/media/DS3-FINAL_s2.webp"
+  },
+  {
+   "path": "media/concepts/media_DS3-FRONT_s2.webp",
+   "bytes": 125202,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U07/media/DS3-FRONT_s2.webp"
+  },
+  {
+   "path": "media/concepts/media_DS3-HERO34_s0.webp",
+   "bytes": 154342,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U07/media/DS3-HERO34_s0.webp"
+  },
+  {
+   "path": "media/concepts/media_DS3-POWER_s0_RC.webp",
+   "bytes": 152980,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U07/media/DS3-POWER_s0_RC.webp"
+  },
+  {
+   "path": "media/concepts/media_DS3-SWORD_s2.webp",
+   "bytes": 22012,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U07/media/DS3-SWORD_s2.webp"
+  },
+  {
+   "path": "media/concepts/media_ENV_BOARD.webp",
+   "bytes": 319514,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U06/media/ENV_BOARD.webp"
+  },
+  {
+   "path": "media/creatures/leaders_creatures_v1_back.webp",
+   "bytes": 33600,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/leaders/creatures_v1_back.png"
+  },
+  {
+   "path": "media/creatures/leaders_creatures_v1_front.webp",
+   "bytes": 36124,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/leaders/creatures_v1_front.png"
+  },
+  {
+   "path": "media/creatures/leaders_creatures_v2_neutral_front.webp",
+   "bytes": 36110,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/leaders/creatures_v2_neutral_front.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_cine_colossus.webp",
+   "bytes": 76226,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_cine_colossus.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_cine_mourner.webp",
+   "bytes": 47270,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_cine_mourner.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_exterior_wide.webp",
+   "bytes": 21556,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_exterior_wide.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_far_gate.webp",
+   "bytes": 69390,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_far_gate.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_hero_arena.webp",
+   "bytes": 95404,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_hero_arena.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_hero_start.webp",
+   "bytes": 70238,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_hero_start.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_side_wide.webp",
+   "bytes": 28464,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_side_wide.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_strategy_130.webp",
+   "bytes": 48278,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_strategy_130.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_strategy_200.webp",
+   "bytes": 44072,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_strategy_200.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_strategy_70.webp",
+   "bytes": 78080,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_strategy_70.png"
+  },
+  {
+   "path": "media/environments/bridge_v2_bridge_top.webp",
+   "bytes": 26902,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/bridge_v2/bridge_top.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_approach_bridge.webp",
+   "bytes": 59946,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_approach_bridge.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_cine_statue.webp",
+   "bytes": 79166,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_cine_statue.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_exterior_wide.webp",
+   "bytes": 27630,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_exterior_wide.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_hero_plaza.webp",
+   "bytes": 99524,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_hero_plaza.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_portal_front.webp",
+   "bytes": 163250,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_portal_front.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_side_elevation.webp",
+   "bytes": 30222,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_side_elevation.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_stair.webp",
+   "bytes": 145002,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_stair.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_strategy_130.webp",
+   "bytes": 96952,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_strategy_130.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_strategy_200.webp",
+   "bytes": 63764,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_strategy_200.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_strategy_70.webp",
+   "bytes": 146080,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_strategy_70.png"
+  },
+  {
+   "path": "media/environments/gate_v2_gate_top.webp",
+   "bytes": 24246,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/gate_v2/gate_top.png"
+  },
+  {
+   "path": "media/environments/rotunda_v2_rotunda_cine_altar.webp",
+   "bytes": 175996,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_cine_altar.png"
+  },
+  {
+   "path": "media/environments/rotunda_v2_rotunda_cine_crystal.webp",
+   "bytes": 135854,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_cine_crystal.png"
+  },
+  {
+   "path": "media/environments/rotunda_v2_rotunda_dome_up.webp",
+   "bytes": 137512,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_dome_up.png"
+  },
+  {
+   "path": "media/environments/rotunda_v2_rotunda_gallery.webp",
+   "bytes": 113578,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_gallery.png"
+  },
+  {
+   "path": "media/environments/rotunda_v2_rotunda_hero_entrance.webp",
+   "bytes": 168750,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_hero_entrance.png"
+  },
+  {
+   "path": "media/environments/rotunda_v2_rotunda_hero_ring.webp",
+   "bytes": 176316,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_hero_ring.png"
+  },
+  {
+   "path": "media/environments/rotunda_v2_rotunda_sarcophagus_close.webp",
+   "bytes": 114568,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_sarcophagus_close.png"
+  },
+  {
+   "path": "media/environments/rotunda_v2_rotunda_strategy_130.webp",
+   "bytes": 53512,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_strategy_130.png"
+  },
+  {
+   "path": "media/environments/rotunda_v2_rotunda_strategy_70.webp",
+   "bytes": 143198,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_strategy_70.png"
+  },
+  {
+   "path": "media/environments/rotunda_v2_rotunda_top.webp",
+   "bytes": 23354,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/rotunda_v2/rotunda_top.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_cine_throne.webp",
+   "bytes": 134606,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_cine_throne.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_dais_back.webp",
+   "bytes": 117642,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_dais_back.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_exterior_roof.webp",
+   "bytes": 28352,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_exterior_roof.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_gallery.webp",
+   "bytes": 41994,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_gallery.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_hero_arena.webp",
+   "bytes": 89284,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_hero_arena.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_hero_nave.webp",
+   "bytes": 102620,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_hero_nave.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_strategy_130.webp",
+   "bytes": 82720,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_strategy_130.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_strategy_200.webp",
+   "bytes": 41406,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_strategy_200.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_strategy_70.webp",
+   "bytes": 115838,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_strategy_70.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_top.webp",
+   "bytes": 20292,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_top.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_A_transept.webp",
+   "bytes": 79476,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_A_transept.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_B_cine_throne.webp",
+   "bytes": 62992,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_B_cine_throne.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_B_hero_arena.webp",
+   "bytes": 84866,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_B_hero_arena.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_B_hero_nave.webp",
+   "bytes": 57200,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_B_hero_nave.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_C_cine_throne.webp",
+   "bytes": 97560,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_C_cine_throne.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_C_hero_arena.webp",
+   "bytes": 68996,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_C_hero_arena.png"
+  },
+  {
+   "path": "media/environments/throne_v3_throne_C_hero_nave.webp",
+   "bytes": 43640,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/unity/throne_v3/throne_C_hero_nave.png"
+  },
+  {
+   "path": "media/legendary/leaders_lineup_v1_portraits.webp",
+   "bytes": 67386,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/leaders/lineup_v1_portraits.jpg"
+  },
+  {
+   "path": "media/legendary/leaders_lineup_v3_back.webp",
+   "bytes": 26808,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/leaders/lineup_v3_back.png"
+  },
+  {
+   "path": "media/legendary/leaders_lineup_v3_front.webp",
+   "bytes": 28336,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/leaders/lineup_v3_front.png"
+  },
+  {
+   "path": "media/legendary/leaders_lineup_v4_neutral_front.webp",
+   "bytes": 29338,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/leaders/lineup_v4_neutral_front.png"
+  },
+  {
+   "path": "media/monuments/GD1KingStatue_sheet.webp",
+   "bytes": 53026,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/GD1KingStatue/sheet.png"
+  },
+  {
+   "path": "media/monuments/GD2Column_sheet.webp",
+   "bytes": 81162,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/GD2Column/sheet.png"
+  },
+  {
+   "path": "media/monuments/GD2Guardian_sheet.webp",
+   "bytes": 43634,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/GD2Guardian/sheet.png"
+  },
+  {
+   "path": "media/monuments/GD3Colossus_sheet.webp",
+   "bytes": 72044,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/GD3Colossus/sheet.png"
+  },
+  {
+   "path": "media/monuments/GD3Mourner_sheet.webp",
+   "bytes": 61130,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/GD3Mourner/sheet.png"
+  },
+  {
+   "path": "media/monuments/GD3SoulBrazier_sheet.webp",
+   "bytes": 102730,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/GD3SoulBrazier/sheet.png"
+  },
+  {
+   "path": "media/monuments/GD4Altar_sheet.webp",
+   "bytes": 102754,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/GD4Altar/sheet.png"
+  },
+  {
+   "path": "media/monuments/GD4Guardian_sheet.webp",
+   "bytes": 39486,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/GD4Guardian/sheet.png"
+  },
+  {
+   "path": "media/monuments/GD4Sarcophagus_sheet.webp",
+   "bytes": 88254,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/GD4Sarcophagus/sheet.png"
+  },
+  {
+   "path": "media/monuments/GD4SoulCrystal_sheet.webp",
+   "bytes": 75512,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/GD4SoulCrystal/sheet.png"
+  },
+  {
+   "path": "media/references/armory__ref_board.webp",
+   "bytes": 89962,
+   "purpose": "materiały wizualne/audio",
+   "source": ".local/meshy/refs/armory/_ref_board.jpg"
+  },
+  {
+   "path": "media/references/armory_REF_crypt_shield_v2.webp",
+   "bytes": 51406,
+   "purpose": "materiały wizualne/audio",
+   "source": ".local/meshy/refs/armory/REF_crypt_shield_v2.png"
+  },
+  {
+   "path": "media/references/gd_GD-ENV-001_GateOfFallenKings.webp",
+   "bytes": 233064,
+   "purpose": "materiały wizualne/audio",
+   "source": ".local/reference/gd/GD-ENV-001_GateOfFallenKings.png"
+  },
+  {
+   "path": "media/references/gd_GD-ENV-002_ThroneOfEternalWinter.webp",
+   "bytes": 276394,
+   "purpose": "materiały wizualne/audio",
+   "source": ".local/reference/gd/GD-ENV-002_ThroneOfEternalWinter.png"
+  },
+  {
+   "path": "media/references/gd_GD-ENV-003_BridgeOfMourners.webp",
+   "bytes": 249084,
+   "purpose": "materiały wizualne/audio",
+   "source": ".local/reference/gd/GD-ENV-003_BridgeOfMourners.png"
+  },
+  {
+   "path": "media/references/gd_GD-ENV-004_RoyalOssuaryRotunda.webp",
+   "bytes": 315944,
+   "purpose": "materiały wizualne/audio",
+   "source": ".local/reference/gd/GD-ENV-004_RoyalOssuaryRotunda.png"
+  },
+  {
+   "path": "media/unity/cp027_CP027_EXPEDITION_FRAMES.webp",
+   "bytes": 117076,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp027/CP027_EXPEDITION_FRAMES.jpg"
+  },
+  {
+   "path": "media/unity/cp027_CP027_LORD_STRATEGIES.webp",
+   "bytes": 41756,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp027/CP027_LORD_STRATEGIES.png"
+  },
+  {
+   "path": "media/unity/cp027_ossuarium_top.webp",
+   "bytes": 76852,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp027/ossuarium_top.jpg"
+  },
+  {
+   "path": "media/unity/cp027_overview_top.webp",
+   "bytes": 58826,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp027/overview_top.jpg"
+  },
+  {
+   "path": "media/unity/cp027_route_krypta_throne.webp",
+   "bytes": 93936,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp027/route_krypta_throne.jpg"
+  },
+  {
+   "path": "media/unity/cp027_sanktuarium_top.webp",
+   "bytes": 120156,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp027/sanktuarium_top.jpg"
+  },
+  {
+   "path": "media/unity/cp028_cp028_balance_matrix.webp",
+   "bytes": 80392,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp028/cp028_balance_matrix.png"
+  },
+  {
+   "path": "media/unity/cp028_cp028_lord_season.webp",
+   "bytes": 41298,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp028/cp028_lord_season.png"
+  },
+  {
+   "path": "media/unity/cp028_cp028_perf_build.webp",
+   "bytes": 27974,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp028/cp028_perf_build.png"
+  },
+  {
+   "path": "media/unity/cp029_CP029_FLOOR_CAMERA_1080p.mp4",
+   "bytes": 12364106,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_FLOOR_CAMERA_1080p.mp4"
+  },
+  {
+   "path": "media/unity/cp029_CP029_HALL_1_1440p.webp",
+   "bytes": 89876,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_HALL_1_1440p.jpg"
+  },
+  {
+   "path": "media/unity/cp029_CP029_HALL_2_1440p.webp",
+   "bytes": 84536,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_HALL_2_1440p.jpg"
+  },
+  {
+   "path": "media/unity/cp029_CP029_HALL_3_1440p.webp",
+   "bytes": 98770,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_HALL_3_1440p.jpg"
+  },
+  {
+   "path": "media/unity/cp029_CP029_HALL_4_1440p.webp",
+   "bytes": 54288,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_HALL_4_1440p.jpg"
+  },
+  {
+   "path": "media/unity/cp029_CP029_HALL_5_1440p.webp",
+   "bytes": 131292,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_HALL_5_1440p.jpg"
+  },
+  {
+   "path": "media/unity/cp029_CP029_HALL_FIGHT_1x_1080p.mp4",
+   "bytes": 15708233,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_HALL_FIGHT_1x_1080p.mp4"
+  },
+  {
+   "path": "media/unity/cp029_CP029_HALL_FIGHT_FRAMES.webp",
+   "bytes": 176202,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_HALL_FIGHT_FRAMES.jpg"
+  },
+  {
+   "path": "media/unity/cp029_CP029_STAIRS_UP_DOWN_1080p.mp4",
+   "bytes": 43453112,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp029/CP029_STAIRS_UP_DOWN_1080p.mp4"
+  },
+  {
+   "path": "media/unity/cp030_CP030_BOSS_VOICE_HUD_1x_1080p.mp4",
+   "bytes": 38387553,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_BOSS_VOICE_HUD_1x_1080p.mp4"
+  },
+  {
+   "path": "media/unity/cp030_CP030_HUD_A_1080p.webp",
+   "bytes": 93656,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_HUD_A_1080p.jpg"
+  },
+  {
+   "path": "media/unity/cp030_CP030_HUD_A_1440p.webp",
+   "bytes": 93710,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_HUD_A_1440p.jpg"
+  },
+  {
+   "path": "media/unity/cp030_CP030_HUD_B_1080p.webp",
+   "bytes": 102880,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_HUD_B_1080p.jpg"
+  },
+  {
+   "path": "media/unity/cp030_CP030_HUD_B_1440p.webp",
+   "bytes": 102332,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_HUD_B_1440p.jpg"
+  },
+  {
+   "path": "media/unity/cp030_CP030_HUD_C_1080p.webp",
+   "bytes": 88584,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_HUD_C_1080p.jpg"
+  },
+  {
+   "path": "media/unity/cp030_CP030_HUD_C_1440p.webp",
+   "bytes": 89300,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_HUD_C_1440p.jpg"
+  },
+  {
+   "path": "media/unity/cp030_CP030_HUD_FRAMES_PLACEHOLDER_SHEET.webp",
+   "bytes": 13152,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_HUD_FRAMES_PLACEHOLDER_SHEET.png"
+  },
+  {
+   "path": "media/unity/cp030_CP030_HUD_NONE_1440p.webp",
+   "bytes": 48242,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_HUD_NONE_1440p.jpg"
+  },
+  {
+   "path": "media/unity/cp030_CP030_PORTRAITS_TALKING_HEAD_ZOOM.webp",
+   "bytes": 72082,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_PORTRAITS_TALKING_HEAD_ZOOM.jpg"
+  },
+  {
+   "path": "media/unity/cp030_CP030_TALKING_HEAD_SEQUENCE.webp",
+   "bytes": 115644,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp030/CP030_TALKING_HEAD_SEQUENCE.jpg"
+  },
+  {
+   "path": "media/unity/cp031_CP031_COMBAT_AUDIT_BEFORE_AFTER.webp",
+   "bytes": 29518,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp031/CP031_COMBAT_AUDIT_BEFORE_AFTER.png"
+  },
+  {
+   "path": "media/unity/cp031_CP031_DEATH_KING_ROLES_1x_1080p.mp4",
+   "bytes": 43643300,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp031/CP031_DEATH_KING_ROLES_1x_1080p.mp4"
+  },
+  {
+   "path": "media/unity/cp031_CP031_DEATH_KING_ROLES_SEQUENCE.webp",
+   "bytes": 89032,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp031/CP031_DEATH_KING_ROLES_SEQUENCE.jpg"
+  },
+  {
+   "path": "media/unity/cp032_CP032_DEATH_KING_1x_1080p.mp4",
+   "bytes": 66787330,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp032/CP032_DEATH_KING_1x_1080p.mp4"
+  },
+  {
+   "path": "media/unity/cp032_CP032_THRONE_LIGHT_BEFORE_AFTER.webp",
+   "bytes": 56216,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp032/CP032_THRONE_LIGHT_BEFORE_AFTER.jpg"
+  },
+  {
+   "path": "media/unity/cp032_CP032_VFX_KIT_STAGED_1x_1080p.mp4",
+   "bytes": 9714037,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp032/CP032_VFX_KIT_STAGED_1x_1080p.mp4"
+  },
+  {
+   "path": "media/unity/cp032_CP032_VFX_KIT_STAGED_SEQUENCE.webp",
+   "bytes": 265410,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp032/CP032_VFX_KIT_STAGED_SEQUENCE.jpg"
+  },
+  {
+   "path": "media/unity/cp033_CP033_PARITY_DEATH_KING.webp",
+   "bytes": 55476,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp033/CP033_PARITY_DEATH_KING.jpg"
+  },
+  {
+   "path": "media/unity/cp034_CP034_DEATH_KING_1x_1080p.mp4",
+   "bytes": 191688207,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp034/CP034_DEATH_KING_1x_1080p.mp4"
+  },
+  {
+   "path": "media/unity/cp036_CP036_HUD_THEMES_ABC.webp",
+   "bytes": 194276,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp036/CP036_HUD_THEMES_ABC.jpg"
+  },
+  {
+   "path": "media/unity/cp039_CP039_PLAYTHROUGH_PERF.webp",
+   "bytes": 55928,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp039/CP039_PLAYTHROUGH_PERF.jpg"
+  },
+  {
+   "path": "media/unity/cp041_CP041_PARITY_WORLD_SIM.webp",
+   "bytes": 100638,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp041/CP041_PARITY_WORLD_SIM.jpg"
+  },
+  {
+   "path": "media/unity/cp042_CP042_HITCH_BEFORE_AFTER.webp",
+   "bytes": 140926,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp042/CP042_HITCH_BEFORE_AFTER.jpg"
+  },
+  {
+   "path": "media/unity/cp043_VIS_HUD_V2_ABC_1080.webp",
+   "bytes": 246258,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp043/VIS_HUD_V2_ABC_1080.jpg"
+  },
+  {
+   "path": "media/unity/cp043_VIS_HUD_V2_ABC_1440.webp",
+   "bytes": 211934,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp043/VIS_HUD_V2_ABC_1440.jpg"
+  },
+  {
+   "path": "media/unity/cp043_VIS_HUD_V2_FACTIONS.webp",
+   "bytes": 245580,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp043/VIS_HUD_V2_FACTIONS.jpg"
+  },
+  {
+   "path": "media/unity/cp043_VIS_UI_KIT.webp",
+   "bytes": 215154,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp043/VIS_UI_KIT.jpg"
+  },
+  {
+   "path": "media/unity/cp044_CP044_CLASS_LOADOUT_BEFORE_AFTER.webp",
+   "bytes": 416114,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp044/CP044_CLASS_LOADOUT_BEFORE_AFTER.jpg"
+  },
+  {
+   "path": "media/unity/cp045_CP045_LIVE_PORTRAITS_BEFORE_AFTER.webp",
+   "bytes": 172532,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp045/CP045_LIVE_PORTRAITS_BEFORE_AFTER.jpg"
+  },
+  {
+   "path": "media/unity/cp046_A2_BORIN_VARIANTS.webp",
+   "bytes": 160418,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp046/A2_BORIN_VARIANTS.jpg"
+  },
+  {
+   "path": "media/unity/cp046_A2_BOSSES_VARIANTS.webp",
+   "bytes": 120744,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp046/A2_BOSSES_VARIANTS.jpg"
+  },
+  {
+   "path": "media/unity/cp046_A2_DWARF_BASES.webp",
+   "bytes": 98290,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp046/A2_DWARF_BASES.jpg"
+  },
+  {
+   "path": "media/unity/cp046_A2_HEROES_VARIANTS.webp",
+   "bytes": 113418,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp046/A2_HEROES_VARIANTS.jpg"
+  },
+  {
+   "path": "media/unity/cp047_MESHY_CATALOG.webp",
+   "bytes": 241332,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp047/MESHY_CATALOG.jpg"
+  },
+  {
+   "path": "media/unity/cp047_VISUAL_GOLD_STANDARD.webp",
+   "bytes": 134188,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp047/VISUAL_GOLD_STANDARD.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_ARMOR_DIAG.webp",
+   "bytes": 109182,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_ARMOR_DIAG.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_BEFORE_AFTER_ARMOR.webp",
+   "bytes": 67148,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_BEFORE_AFTER_ARMOR.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_BEFORE_AFTER_FACE.webp",
+   "bytes": 88070,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_BEFORE_AFTER_FACE.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_BEFORE_AFTER_PROFILE.webp",
+   "bytes": 67958,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_BEFORE_AFTER_PROFILE.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_BLINK.mp4",
+   "bytes": 120073,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_BLINK.mp4"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_BLINK.webp",
+   "bytes": 86632,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_BLINK.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_COMBAT_IDLE.mp4",
+   "bytes": 1130522,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_COMBAT_IDLE.mp4"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_COMBAT_IDLE.webp",
+   "bytes": 157242,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_COMBAT_IDLE.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_GAME_CAMERA.webp",
+   "bytes": 17982,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_GAME_CAMERA.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_HEAD_TURN.mp4",
+   "bytes": 619462,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_HEAD_TURN.mp4"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_HEAD_TURN.webp",
+   "bytes": 86672,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_HEAD_TURN.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_JAW.mp4",
+   "bytes": 206177,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_JAW.mp4"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_JAW.webp",
+   "bytes": 106042,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_JAW.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_V3_BLINK_GAZE.webp",
+   "bytes": 45864,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_V3_BLINK_GAZE.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_V3_VARIANTS.webp",
+   "bytes": 97860,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_V3_VARIANTS.jpg"
+  },
+  {
+   "path": "media/unity/cp048_BORIN_V3_VS_GOLD.webp",
+   "bytes": 78194,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp048/BORIN_V3_VS_GOLD.jpg"
+  },
+  {
+   "path": "media/unity/cp049_ALDA_BEFORE_AFTER_FACE.webp",
+   "bytes": 56900,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp049/ALDA_BEFORE_AFTER_FACE.jpg"
+  },
+  {
+   "path": "media/unity/cp049_ALDA_BLINK_GAZE.webp",
+   "bytes": 49386,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp049/ALDA_BLINK_GAZE.jpg"
+  },
+  {
+   "path": "media/unity/cp049_ALDA_HAIR_SEPARATE.webp",
+   "bytes": 67188,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp049/ALDA_HAIR_SEPARATE.jpg"
+  },
+  {
+   "path": "media/unity/cp049_ALDA_HEAD_TURN.webp",
+   "bytes": 46962,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp049/ALDA_HEAD_TURN.jpg"
+  },
+  {
+   "path": "media/unity/cp049_ALDA_SILHOUETTE.webp",
+   "bytes": 31276,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp049/ALDA_SILHOUETTE.jpg"
+  },
+  {
+   "path": "media/unity/cp049_ALDA_WAND_DIAG.webp",
+   "bytes": 46912,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp049/ALDA_WAND_DIAG.jpg"
+  },
+  {
+   "path": "media/unity/cp050_KESH_BEFORE_AFTER_FACE.webp",
+   "bytes": 50992,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp050/KESH_BEFORE_AFTER_FACE.jpg"
+  },
+  {
+   "path": "media/unity/cp050_KESH_BLINK_GAZE.webp",
+   "bytes": 54128,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp050/KESH_BLINK_GAZE.jpg"
+  },
+  {
+   "path": "media/unity/cp050_KESH_DAGGER_DIAG.webp",
+   "bytes": 57184,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp050/KESH_DAGGER_DIAG.jpg"
+  },
+  {
+   "path": "media/unity/cp050_KESH_HEAD_TURN.webp",
+   "bytes": 49402,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp050/KESH_HEAD_TURN.jpg"
+  },
+  {
+   "path": "media/unity/cp050_KESH_SILHOUETTE.webp",
+   "bytes": 30216,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp050/KESH_SILHOUETTE.jpg"
+  },
+  {
+   "path": "media/unity/cp051_CP051_CANON_REGISTRY.webp",
+   "bytes": 23832,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp051/CP051_CANON_REGISTRY.jpg"
+  },
+  {
+   "path": "media/unity/cp052_CP052_LEGACY_PURGE.webp",
+   "bytes": 68016,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp052/CP052_LEGACY_PURGE.jpg"
+  },
+  {
+   "path": "media/unity/cp053_SYLWEN_BEFORE_AFTER_FACE.webp",
+   "bytes": 62538,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp053/SYLWEN_BEFORE_AFTER_FACE.jpg"
+  },
+  {
+   "path": "media/unity/cp053_SYLWEN_BLINK_GAZE.webp",
+   "bytes": 53666,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp053/SYLWEN_BLINK_GAZE.jpg"
+  },
+  {
+   "path": "media/unity/cp053_SYLWEN_BOW_DIAG.webp",
+   "bytes": 64202,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp053/SYLWEN_BOW_DIAG.jpg"
+  },
+  {
+   "path": "media/unity/cp053_SYLWEN_BOW_OPTIONS.webp",
+   "bytes": 65694,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp053/SYLWEN_BOW_OPTIONS.jpg"
+  },
+  {
+   "path": "media/unity/cp053_SYLWEN_SHOT_SEQUENCE.webp",
+   "bytes": 71156,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp053/SYLWEN_SHOT_SEQUENCE.jpg"
+  },
+  {
+   "path": "media/unity/cp053_SYLWEN_SILHOUETTE.webp",
+   "bytes": 31876,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp053/SYLWEN_SILHOUETTE.jpg"
+  },
+  {
+   "path": "media/unity/cp054_ILMAR_POSE_MATRIX.webp",
+   "bytes": 85816,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp054/ILMAR_POSE_MATRIX.jpg"
+  },
+  {
+   "path": "media/unity/cp054_ILMAR_STAFF_BEFORE_AFTER.webp",
+   "bytes": 56934,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp054/ILMAR_STAFF_BEFORE_AFTER.jpg"
+  },
+  {
+   "path": "media/unity/cp055_BORIN_V31_HEAD_TURN.webp",
+   "bytes": 60974,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp055/BORIN_V31_HEAD_TURN.jpg"
+  },
+  {
+   "path": "media/unity/cp055_BORIN_V31_JAW_STEPS.webp",
+   "bytes": 196712,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp055/BORIN_V31_JAW_STEPS.jpg"
+  },
+  {
+   "path": "media/unity/cp056_ALDA_V11_SKIN_WAND.webp",
+   "bytes": 63668,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp056/ALDA_V11_SKIN_WAND.jpg"
+  },
+  {
+   "path": "media/unity/cp056_KESH_DAGGERS_GAME_CLIPS.webp",
+   "bytes": 72698,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp056/KESH_DAGGERS_GAME_CLIPS.jpg"
+  },
+  {
+   "path": "media/unity/cp056_KESH_V11_FACE_HAIR.webp",
+   "bytes": 87954,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp056/KESH_V11_FACE_HAIR.jpg"
+  },
+  {
+   "path": "media/unity/cp057_MODULAR_HOLES_RINGS.webp",
+   "bytes": 126552,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp057/MODULAR_HOLES_RINGS.jpg"
+  },
+  {
+   "path": "media/videos/cp026_CP026_TANK_C_STATES.mp4",
+   "bytes": 8925119,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp026/CP026_TANK_C_STATES.mp4"
+  },
+  {
+   "path": "media/videos/cp027_CP027_NECROPOLIS_EXPEDITION_1080p.mp4",
+   "bytes": 54627467,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp027/CP027_NECROPOLIS_EXPEDITION_1080p.mp4"
+  },
+  {
+   "path": "media/videos/cp049_ALDA_BLINK.mp4",
+   "bytes": 69078,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp049/ALDA_BLINK.mp4"
+  },
+  {
+   "path": "media/videos/cp049_ALDA_HEAD_TURN.mp4",
+   "bytes": 438421,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp049/ALDA_HEAD_TURN.mp4"
+  },
+  {
+   "path": "media/videos/cp049_ALDA_IDLE.mp4",
+   "bytes": 183004,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp049/ALDA_IDLE.mp4"
+  },
+  {
+   "path": "media/videos/cp049_ALDA_JAW.mp4",
+   "bytes": 73905,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp049/ALDA_JAW.mp4"
+  },
+  {
+   "path": "media/videos/cp050_KESH_BLINK.mp4",
+   "bytes": 62493,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp050/KESH_BLINK.mp4"
+  },
+  {
+   "path": "media/videos/cp050_KESH_HEAD_TURN.mp4",
+   "bytes": 535021,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp050/KESH_HEAD_TURN.mp4"
+  },
+  {
+   "path": "media/videos/cp050_KESH_IDLE.mp4",
+   "bytes": 190414,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp050/KESH_IDLE.mp4"
+  },
+  {
+   "path": "media/videos/cp050_KESH_JAW.mp4",
+   "bytes": 90986,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp050/KESH_JAW.mp4"
+  },
+  {
+   "path": "media/videos/cp053_SYLWEN_BLINK.mp4",
+   "bytes": 60775,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp053/SYLWEN_BLINK.mp4"
+  },
+  {
+   "path": "media/videos/cp053_SYLWEN_HEAD_TURN.mp4",
+   "bytes": 605339,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp053/SYLWEN_HEAD_TURN.mp4"
+  },
+  {
+   "path": "media/videos/cp053_SYLWEN_SHOT_1X.mp4",
+   "bytes": 1096512,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp053/SYLWEN_SHOT_1X.mp4"
+  },
+  {
+   "path": "media/videos/cp054_ILMAR_STAFF_1X.mp4",
+   "bytes": 2687448,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp054/ILMAR_STAFF_1X.mp4"
+  },
+  {
+   "path": "media/videos/cp055_BORIN_V31_HEAD_TURN.mp4",
+   "bytes": 232802,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp055/BORIN_V31_HEAD_TURN.mp4"
+  },
+  {
+   "path": "media/videos/cp055_BORIN_V31_JAW.mp4",
+   "bytes": 109679,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/cp055/BORIN_V31_JAW.mp4"
+  },
+  {
+   "path": "media/videos/ds_DSM_anim_review_reel.mp4",
+   "bytes": 21357947,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/DSM_anim_review_reel.mp4"
+  },
+  {
+   "path": "media/videos/ds_DSM_throne_intro_v5_EN.mp4",
+   "bytes": 20460610,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/DSM_throne_intro_v5_EN.mp4"
+  },
+  {
+   "path": "media/videos/ds_DSM_throne_intro_v5_PL.mp4",
+   "bytes": 20460710,
+   "purpose": "materiały wizualne/audio",
+   "source": "reports/U09/review/meshy/ds/DSM_throne_intro_v5_PL.mp4"
+  },
+  {
+   "path": "REPORT.html",
+   "bytes": 960744,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/01_new.html",
+   "bytes": 314,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/02_exec.html",
+   "bytes": 342,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/03_sprint.html",
+   "bytes": 332,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/04_global.html",
+   "bytes": 344,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/05_roadmap.html",
+   "bytes": 318,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/06_gallery.html",
+   "bytes": 326,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/07_env.html",
+   "bytes": 332,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/08_atlas.html",
+   "bytes": 330,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/09_equip.html",
+   "bytes": 318,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/10_anim.html",
+   "bytes": 317,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/11_audio.html",
+   "bytes": 335,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/12_gameplay.html",
+   "bytes": 323,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/13_perf.html",
+   "bytes": 321,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/14_prod.html",
+   "bytes": 339,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/15_cost.html",
+   "bytes": 325,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/16_tech.html",
+   "bytes": 343,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/17_qa.html",
+   "bytes": 299,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/18_risk.html",
+   "bytes": 325,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/19_lore.html",
+   "bytes": 331,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/20_dec.html",
+   "bytes": 315,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/21_gd.html",
+   "bytes": 335,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "sections/22_next.html",
+   "bytes": 321,
+   "purpose": "wejście do sekcji (karta Mr. Mak)",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "SESSION_BOOTSTRAP.md",
+   "bytes": 3828,
+   "purpose": "raport / dokument",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profiling/perf_build_cp028.json",
+   "bytes": 69020,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profiling/perf_build_cp029.json",
+   "bytes": 86345,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profiling/perf_build_cp039.json",
+   "bytes": 43481,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profiling/perf_build_cp042_after.json",
+   "bytes": 319603,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profiling/perf_build_cp042_after2.json",
+   "bytes": 117117,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profiling/perf_build_cp042_before.json",
+   "bytes": 286244,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profiling/perf_build_cp042_diag.json",
+   "bytes": 115539,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profiling/perf_build_cp042_nosample_full.json",
+   "bytes": 116529,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profiling/perf_build_cp042_nosample_win.json",
+   "bytes": 114497,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/profiling/perf_build_cp042_profile.json",
+   "bytes": 116178,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  },
+  {
+   "path": "tests/test-unity.json",
+   "bytes": 1298,
+   "purpose": "surowe wyniki testów",
+   "source": "tools/report_intel.py"
+  }
+ ]
+}

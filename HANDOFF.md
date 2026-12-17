@@ -51,6 +51,15 @@
 - Właściciel: BUILD THE GAME FIRST; kinematyki i trailery wstrzymane.
 
 
+## STAN SESJI CLAUDE · 17.12.2026 (CHARACTER FACTORY CONSOLIDATION, CP051–CP056) — punkt kontrolny
+- **Agent / HEAD:** Claude Code (Opus 5.5); po CP056 dane raportu `a4039d3` (produkcja `ff352b3`), origin/main zweryfikowany; Release U09-CP051…CP056 PASS.
+- **Wykonane:** CP051 rejestr kanoniczny + bramka 7 kroków; CP052 Legacy Purge (kopia poza repo: `../DS_LEGACY_ARCHIVE`); CP053 Sylwen v1 (łuk z żywą cięciwą, kołczan, sekwencja strzału 1×); CP054 Ilmar – laska w lewej pięści (HandGrip, StaffHandIK, StaffBalance); CP055 Borin v3.1 (wagi brody 0–100 % szczęki, obrót głowy bez rozdarcia); CP056 Kesh v1.1 (smuga, włosy osobną siatką, sztylety w klipach gry) + Alda v1.1 (ciepła skóra, dłoń na różdżce, ArmClearance – różdżka poza torbą).
+- **Testy (ostatnie, CP056):** test-unity PASS – EditMode 200/200, PlayMode 5/5, konsola 0. Build Windows i portrety 5/20/40: NOT RUN w tej serii.
+- **Otwarte:** Alda – łaty po warkoczach przy kołnierzu i postawa (NOT DONE); Kesh – lekki cień pod prawym okiem; tożsamość Ilmara (elfka w HERO-MAGE vs „Ilmar, Człowiek” w danych).
+- **Czeka na właściciela:** ACCEPT_ART kandydatów (Sylwen v1 + łuk A/B, Ilmar laska, Borin v3.1 + hełm A/B/C + włosy A/B, Alda v1.1, Kesh v1.1); Król Śmierci / DSM v4; Pan Kości; IP (CP061).
+- **Kandydaci są lokalni** (`Art/Reconstruction`, `Prefabs/Reconstruction` – gitignore) i NIE są w grze; ClassLoadouts.asset, czasy walki i postaci w świecie bez zmian.
+- **Następne:** CP057 modularność bez dziur (kontrakty ModularOutfit), potem CP058–CP065 wg dyrektywy; szczegóły w `RESUME_CLAUDE.md`.
+
 ## KONIEC SESJI CLAUDE · 16.12.2026 (CHARACTER RECONSTRUCTION REV.3, CP047–CP050)
 - **Agent / HEAD:** Claude Code (Opus 5.5); po CP050 dane raportu `59eebd3` (produkcja `9ec4b3b`), origin/main zweryfikowany.
 - **Stan:** U09 otwarty; gameplay zamrożony. CP047 (standard jakości + Gold Standard + katalog Meshy), CP048 (Borin v3 + twardy limit portretów), CP049 (Alda RECON v1), CP050 (Kesh RECON v1) – wypchnięte i opublikowane (Release U09-CP047…CP050 PASS).
@@ -68,6 +77,9 @@
 - **Następne zadanie:** nagranie Play Mode walki z Królem (HUD V2 A/B/C + F6 + portrety) i pomiar HUD V2 w buildzie 1080p/1440p; potem VIS-A7 ekrany. Szczegóły: `RESUME_CLAUDE.md`.
 - **Nie commitowane, nie moje:** AC_U09_QG_*, PF_U09_QG_*, Body/Race Dwarf, U09_ModularGate_C, zmodyfikowane materiały/ProjectSettings/URP – pozostawione bez zmian.
 - **Lock:** zwolniony (`python tools/session.py end claude`).
+
+## CP057 · Modularność bez dziur (Claude, 17.12.2026)
+- `U09ModHoles.Run(prefab, outDir, 512, rings)` (rings -1 = wartość z prefabu) i `U09ModAudit.Run(prefab, json)`; `ModularOutfit.borderRings` (0 w grze, 2 w kandydacie Borin v3.1).
 
 ## CP056 · Kesh v1.1 + Alda v1.1 (Claude, 17.12.2026)
 - Kesh: `u09_hero_face_normals.py -- .local/kesh/r1/KESH_RECON_v1.blend .local/kesh/r0/KESH_RECON_v0.blend .local/kesh/r1_1 tools/blender/face_cfg/kesh.json`, potem `u09_hero_hair_hue.py` (… r1_1/KESH_RECON_v1_1.blend → KESH_RECON_v1_1h.blend), eksport FBX z v1_1h → `U09AldaRecon.Import/Build("KESH","v1_1")`.
