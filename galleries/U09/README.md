@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP054 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP055 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP054](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP054). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP055](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP055). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -159,6 +159,18 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/videos/cp054_ILMAR_STAFF_1X.mp4`
 
 ![Ilmar · laska w dłoni 1×](video_sheets/cp054_ILMAR_STAFF_1X.jpg)
+
+### Borin · obrót głowy 1×
+
+`media/videos/cp055_BORIN_V31_HEAD_TURN.mp4`
+
+![Borin · obrót głowy 1×](video_sheets/cp055_BORIN_V31_HEAD_TURN.jpg)
+
+### Borin · szczęka do 16° 1×
+
+`media/videos/cp055_BORIN_V31_JAW.mp4`
+
+![Borin · szczęka do 16° 1×](video_sheets/cp055_BORIN_V31_JAW.jpg)
 
 ### DSM · reel przeglądu wybranych animacji
 
@@ -690,7 +702,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (79)
+### unity (81)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -1007,3 +1019,11 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **Ilmar · laska PRZED / PO** — [Claude] gra vs kandydat, zbliżenia chwytu
 
 ![Ilmar · laska PRZED / PO](unity/cp054_ILMAR_STAFF_BEFORE_AFTER.jpg)
+
+**Borin · obrót głowy PRZED / PO** — [Claude] ±35°
+
+![Borin · obrót głowy PRZED / PO](unity/cp055_BORIN_V31_HEAD_TURN.jpg)
+
+**Borin · szczęka 0–100 % PRZED / PO** — [Claude] v3 vs v3.1
+
+![Borin · szczęka 0–100 % PRZED / PO](unity/cp055_BORIN_V31_JAW_STEPS.jpg)
