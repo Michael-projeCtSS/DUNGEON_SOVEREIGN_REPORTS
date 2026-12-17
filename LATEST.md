@@ -2,7 +2,7 @@
 
 _Stan bieżący (LATEST ONLY): najpierw „Co nowego”, potem aktualny stan. Historia: [checkpoints/U09](checkpoints/U09) i Releases._
 
-- **Opublikowano:** 2026-12-17T17:55:52+00:00
+- **Opublikowano:** 2026-12-17T17:58:01+00:00
 - **Commit produkcyjny:** `865bd77607abf651c1624af9aac4be2d0fe1f7ea` — U09 checkpoint 51 (CHARACTER FACTORY CONSOLIDATION): canonical character registry, pre-work gate, Legacy Purge batch A
 - **Testy Unity:** 2026-12-16T19:08:27.3870733Z — editor PASS, csharp-compile PASS, tests-editmode PASS, tests-playmode PASS, console PASS
 - **Spójność:** intel 0 ERROR / 0 WARN; archiwa 0 ERROR / 0 WARN
