@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP057 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP058 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP057](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP057). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP058](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP058). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -702,7 +702,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (85)
+### unity (86)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -1043,3 +1043,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **Modularność · widoczne dziury A/B/C** — [Claude] borderRings 0/2/3
 
 ![Modularność · widoczne dziury A/B/C](unity/cp057_MODULAR_HOLES_RINGS.jpg)
+
+**Odzysk CP058 i struktura studia** — [Claude] odzyskane / utracone / do odtworzenia
+
+![Odzysk CP058 i struktura studia](unity/cp058_RECOVERY_AND_STUDIO.jpg)
