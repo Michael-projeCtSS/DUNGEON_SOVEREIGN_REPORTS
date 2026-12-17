@@ -1,0 +1,35 @@
+{
+ "steps": [
+  {
+   "name": "editor",
+   "status": "PASS",
+   "evidence": "playMode: stopped\r; unityVersion: 6000.6.12f1",
+   "utc": "2026-12-17T19:14:19.5891497Z"
+  },
+  {
+   "name": "csharp-compile",
+   "status": "PASS",
+   "evidence": "recompile_status completed, failed=false",
+   "utc": "2026-12-17T19:14:19.5891497Z"
+  },
+  {
+   "name": "tests-editmode",
+   "status": "PASS",
+   "evidence": "total 192, passed 192, failed 0 (unity command test run --mode editor --timeout 1500); pierwszy przebieg test-unity.ps1 przekroczył limit 600 s",
+   "utc": "2026-12-17T19:14:19.5891497Z"
+  },
+  {
+   "name": "tests-playmode",
+   "status": "PASS",
+   "evidence": "summary: {\"total\":5,\"passed\":5,\"failed\":0,\"skipped\":0,\"inconclusive\":0}",
+   "utc": "2026-12-17T19:14:19.5891497Z"
+  },
+  {
+   "name": "console",
+   "status": "PASS",
+   "evidence": "consoleErrors=0, compilationFailed=false",
+   "utc": "2026-12-17T19:14:19.5891497Z"
+  }
+ ],
+ "raw": {}
+}

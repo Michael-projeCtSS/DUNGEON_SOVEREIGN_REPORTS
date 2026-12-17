@@ -1,6 +1,6 @@
-# Galeria U09 · stan aktualny po CP052 (LATEST ONLY)
+# Galeria U09 · stan aktualny po CP053 (LATEST ONLY)
 
-Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP052](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP052). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
+Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 1280 px z paczki REVIEW. Pełne pliki i filmy: [Release U09-CP053](https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CP053). Wcześniejsze galerie: historia Git i Releases poprzednich checkpointów.
 
 ## Filmy: plansze klatek (6 klatek równo rozłożonych)
 
@@ -135,6 +135,24 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 `media/videos/cp050_KESH_JAW.mp4`
 
 ![CP050 · Kesh – szczęka (MP4)](video_sheets/cp050_KESH_JAW.jpg)
+
+### Sylwen · mrugnięcie PRZED / PO 1×
+
+`media/videos/cp053_SYLWEN_BLINK.mp4`
+
+![Sylwen · mrugnięcie PRZED / PO 1×](video_sheets/cp053_SYLWEN_BLINK.jpg)
+
+### Sylwen · obrót głowy PRZED / PO 1×
+
+`media/videos/cp053_SYLWEN_HEAD_TURN.mp4`
+
+![Sylwen · obrót głowy PRZED / PO 1×](video_sheets/cp053_SYLWEN_HEAD_TURN.jpg)
+
+### Sylwen · strzał z łuku 1×
+
+`media/videos/cp053_SYLWEN_SHOT_1X.mp4`
+
+![Sylwen · strzał z łuku 1×](video_sheets/cp053_SYLWEN_SHOT_1X.jpg)
 
 ### DSM · reel przeglądu wybranych animacji
 
@@ -666,7 +684,7 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 
 ![Referencja GD · GD-ENV-004 Królewskie Ossuarium Dusz](references/gd_GD-ENV-004_RoyalOssuaryRotunda.jpg)
 
-### unity (71)
+### unity (77)
 
 **CP027 · Kadry wyprawy** — [Claude] Brama, Hala, Ossuarium, Most, Krypta, Sala Tronowa
 
@@ -951,3 +969,27 @@ Tylko aktualne wersje i porównania z bieżącego checkpointu. Podglądy JPEG 12
 **CP052 · Legacy Purge – partie i przed/po** — [Claude] 674 pliki, 181,1 MB poza projektem
 
 ![CP052 · Legacy Purge – partie i przed/po](unity/cp052_CP052_LEGACY_PURGE.jpg)
+
+**Sylwen · twarz PRZED / PO** — [Claude]
+
+![Sylwen · twarz PRZED / PO](unity/cp053_SYLWEN_BEFORE_AFTER_FACE.jpg)
+
+**Sylwen · powieki i spojrzenie** — [Claude]
+
+![Sylwen · powieki i spojrzenie](unity/cp053_SYLWEN_BLINK_GAZE.jpg)
+
+**Sylwen · chwyt łuku PRZED / PO** — [Claude]
+
+![Sylwen · chwyt łuku PRZED / PO](unity/cp053_SYLWEN_BOW_DIAG.jpg)
+
+**Sylwen · łuk A/B do decyzji** — [Claude]
+
+![Sylwen · łuk A/B do decyzji](unity/cp053_SYLWEN_BOW_OPTIONS.jpg)
+
+**Sylwen · sekwencja strzału (kluczowe klatki)** — [Claude] kandydat RECON v1, 1×
+
+![Sylwen · sekwencja strzału (kluczowe klatki)](unity/cp053_SYLWEN_SHOT_SEQUENCE.jpg)
+
+**Sylwen · sylwetka PRZED / PO** — [Claude]
+
+![Sylwen · sylwetka PRZED / PO](unity/cp053_SYLWEN_SILHOUETTE.jpg)
