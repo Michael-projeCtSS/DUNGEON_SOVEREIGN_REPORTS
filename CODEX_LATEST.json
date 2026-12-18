@@ -1,208 +1,57 @@
 {
+  "schema": "ds-agent-report/1",
+  "agent": "CODEX",
+  "id": "U09-CP062",
   "sprint": "U09-CF",
-  "checkpoint": "CP004",
-  "stage": "INTERIM / IN PROGRESS",
-  "published_utc": "2026-12-15T15:08:07+00:00",
-  "package_generated_utc": "2026-12-15T15:07:03+00:00",
-  "production_commit": "dae190f908ec41723982a3751337db3d94e18e30",
-  "production_commit_subject": "U09-CF CP004 CODEX - fit eyelids and fingers, replay hero appearance on stripped portrait clones",
-  "game_repo": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN",
-  "tests": {
-    "utc": "2026-12-15T15:01:38.6201499Z",
-    "steps": {
-      "editor": {
-        "status": "PASS",
-        "evidence": "playMode: stopped\r; unityVersion: 6000.6.12f1"
-      },
-      "csharp-compile": {
-        "status": "PASS",
-        "evidence": "recompile_status completed, failed=false"
-      },
-      "tests-editmode": {
-        "status": "PASS",
-        "evidence": "150 passed, 0 failed"
-      },
-      "tests-playmode": {
-        "status": "PASS",
-        "evidence": "summary: {\"total\":7,\"passed\":7,\"failed\":0,\"skipped\":0,\"inconclusive\":0}"
-      },
-      "console": {
-        "status": "PASS",
-        "evidence": "consoleErrors=0, compilationFailed=false"
-      }
-    }
-  },
-  "consistency": {
-    "intel_errors": 0,
-    "intel_warn": 0,
-    "package_errors": 0,
-    "package_warn": 0
-  },
-  "whats_new": {
-    "checkpoint": "CP004",
-    "previous": "CP003",
-    "title": "CODEX • Spojrzenie i dłonie",
-    "date": "2026-12-15",
-    "isolated": true,
-    "native_media": true,
-    "evidence_subdir": "cp004",
+  "checkpoint": "CP062",
+  "date": "2026-12-18",
+  "updated_utc": "2026-12-18T22:55:42.310440+00:00",
+  "title": "Sanktuarium • pętla rytuału i alokacje miksera",
+  "goal": "Rozgrywka w nekropolii i jakość postaci",
+  "branch": "codex/u09-engineering-060",
+  "commits": [
+    "0e44cf1"
+  ],
+  "current_task": {
+    "title": "Sanktuarium • pętla rytuału i alokacje miksera",
+    "state": "PARTIAL",
     "nodes": [
-      "CF-01",
-      "CF-02"
-    ],
-    "production_commit": "dae190f908ec41723982a3751337db3d94e18e30",
-    "goal": "Sprawdź brzegi powiek w ruchu i oddzielną pracę palców. Obie bazy pozostają w naprawie.",
-    "highlights": [
-      "Dwie poprawione postacie z CP003, bez generowania nowych baz. Trollka ma 46 zamiast 34 mapowań Humanoid. Ork zachował 52.",
-      "CF-01 • Poprawiono kształt i materiał powiek, tęczówki i ruch oczu. Obie postacie domykają oczy.",
-      "CF-02 • Zapis wyglądu zachowuje tożsamość bohatera i karwasze na niezależnych kopiach. Portret może mrugać po usunięciu skryptów gry."
-    ],
-    "done": [
-      "Dwie poprawione postacie z CP003, bez generowania nowych baz. Trollka ma 46 zamiast 34 mapowań Humanoid. Ork zachował 52.",
-      "CF-01 • Poprawiono kształt i materiał powiek, tęczówki i ruch oczu. Obie postacie domykają oczy.",
-      "CF-02 • Zapis wyglądu zachowuje tożsamość bohatera i karwasze na niezależnych kopiach. Portret może mrugać po usunięciu skryptów gry."
-    ],
-    "meshy": "270 • zużycie 0",
-    "content": [
-      {
-        "title": "Trollka • powieki i spojrzenie",
-        "images": [
-          "reports/U09-CF/review/cp004/TrollAfter0.png",
-          "reports/U09-CF/review/cp004/TrollAfter55.png",
-          "reports/U09-CF/review/cp004/TrollAfter100.png",
-          "reports/U09-CF/review/cp004/TrollAfterSide.png"
-        ],
-        "desc": "Nowy obrys powiek i mniejsza tęczówka. Środek oka przy zamknięciu nie ma już jasnej wachlarzowej plamy.",
-        "issues": "Wciąż widoczny jasny brzeg pod okiem i zbyt równa dolna powieka.",
-        "status": "NEEDS REPAIR"
-      },
-      {
-        "title": "Ork • powieki i spojrzenie",
-        "images": [
-          "reports/U09-CF/review/cp004/OrcAfter0.png",
-          "reports/U09-CF/review/cp004/OrcAfter55.png",
-          "reports/U09-CF/review/cp004/OrcAfter100.png",
-          "reports/U09-CF/review/cp004/OrcAfterSide.png"
-        ],
-        "desc": "Przy zamknięciu powiek zniknęły jasne kliny w kącikach. Spojrzenie jest węższe.",
-        "issues": "Cienka linia styku powiek przy silnym zbliżeniu. Sprawdź symetrię i wyraz twarzy.",
-        "status": "NEEDS REPAIR"
-      },
-      {
-        "title": "Trollka • niezależne palce",
-        "images": [
-          "reports/U09-CF/review/cp004/LeftCurl0.png",
-          "reports/U09-CF/review/cp004/LeftCurl36.png",
-          "reports/U09-CF/review/cp004/RightCurl84.png"
-        ],
-        "desc": "Wolne zgięcie trzech długich palców na obu dłoniach. Kciuk ma osobny łańcuch.",
-        "issues": "Próba nie obejmuje kontaktu dłoni z przedmiotem.",
-        "status": "ART REVIEW REQUIRED"
-      },
-      {
-        "title": "Odrzucona próba",
-        "images": [
-          "reports/U09-CF/review/cp004/LidRejected.png"
-        ],
-        "desc": "Rozciągnięcie koloru z krawędzi tworzyło smugi. Ten wariant nie trafił do prefabów.",
-        "issues": "Zastąpiono osobnym fragmentem UV.",
-        "status": "REJECTED"
-      }
-    ],
-    "improvements": [
-      {
-        "title": "Trollka • otwarte oczy",
-        "before": "reports/U09-CF/review/cp004/TrollBefore0.png",
-        "after": "reports/U09-CF/review/cp004/TrollAfter0.png",
-        "desc": "Ta sama kamera i światło. Wciąż widoczny jasny brzeg pod okiem i zbyt równa dolna powieka.",
-        "status": "ART REVIEW REQUIRED"
-      },
-      {
-        "title": "Trollka • zamknięte oczy",
-        "before": "reports/U09-CF/review/cp004/TrollBefore100.png",
-        "after": "reports/U09-CF/review/cp004/TrollAfter100.png",
-        "desc": "Ta sama kamera i światło. Wciąż widoczny jasny brzeg pod okiem i zbyt równa dolna powieka.",
-        "status": "ART REVIEW REQUIRED"
-      },
-      {
-        "title": "Ork • otwarte oczy",
-        "before": "reports/U09-CF/review/cp004/OrcBefore0.png",
-        "after": "reports/U09-CF/review/cp004/OrcAfter0.png",
-        "desc": "Ta sama kamera i światło. Cienka linia styku powiek przy silnym zbliżeniu. Sprawdź symetrię i wyraz twarzy.",
-        "status": "ART REVIEW REQUIRED"
-      },
-      {
-        "title": "Ork • zamknięte oczy",
-        "before": "reports/U09-CF/review/cp004/OrcBefore100.png",
-        "after": "reports/U09-CF/review/cp004/OrcAfter100.png",
-        "desc": "Ta sama kamera i światło. Cienka linia styku powiek przy silnym zbliżeniu. Sprawdź symetrię i wyraz twarzy.",
-        "status": "ART REVIEW REQUIRED"
-      }
-    ],
-    "gameplay": [
-      {
-        "video": "reports/U09-CF/review/cp004/Portrait.mp4",
-        "title": "Twarze i zmiana karwaszy",
-        "video_title": "Twarze i zmiana karwaszy",
-        "desc": "14 s • ork, od 7 s trollka. Zbliżenie, mruganie i odczyt wyposażenia podczas ruchu. Widok kontrolny, klient portretów czeka na test.",
-        "status": "ART REVIEW REQUIRED"
-      },
-      {
-        "video": "reports/U09-CF/review/cp004/Fingers.mp4",
-        "title": "Palce obu dłoni",
-        "video_title": "Palce obu dłoni",
-        "desc": "8 s • najpierw lewa, potem prawa. Kolejno trzy palce i wspólne zgięcie. Próba sterowania szkieletem bez rekwizytu.",
-        "status": "ART REVIEW REQUIRED"
-      }
-    ],
-    "fixed": [
-      "Rozdzielono łańcuchy i wagi palców trollki. Dodano 12 mapowań.",
-      "Usunięto smugi na powiekach. Kontroler mrugania działa także na pozbawionej skryptów kopii."
-    ],
-    "new_problems": [
-      "Ubranie jest częścią obu siatek. Pod nim nie potwierdzono kompletności anatomii. Pozostał jasny brzeg pod okiem trollki i ciemny styk powiek orka.",
-      "Chwyt, IK i test chodu z wyposażeniem na mapie pozostają otwarte. Brak gestów ust, dopasowanych włosów i wariantów głowy.",
-      "Integracja z UI Claude’a, mapa główna, build, wydajność i niezależna ocena SAVITAR • NOT RUN."
-    ],
-    "temporary": [
-      "Ruch bez obciążenia. Karwasze testowe z CP003. Stały wariant głowy i skóry."
-    ],
-    "owner_decisions": [
-      "Ocena spojrzenia i dłoni pozostaje po stronie właściciela. Bez ACCEPT_ART."
-    ],
-    "next": [
-      "Odtworzyć anatomię pod ubiorem na kopii. Oddzielić materiał bez uszkodzenia skóry i skontrolować dolną powiekę trollki.",
-      "Zweryfikować odczyt wyglądu w kliencie portretowym. CF-03 czeka na CF-01. CF-04, CF-05 i CF-07 czekają na CF-03."
-    ],
-    "tests_note": "Unity 6000.6.12f1 • kompilacja PASS, 150 EditMode i 7 PlayMode, zero błędów konsoli. URP zmniejszył rozdzielczość cieni dodatkowych świateł w teście. Bez zmiany ustawień.",
-    "cost_note": "0 nowych zadań Meshy, 0 kredytów. Odczyt salda 270. Dodatkowe API 0 zł. Migawka całego U09-CF obejmowała 122 606 426 tokenów. Stawka Astra NOT AVAILABLE. Suma znanych wycen projektu przy odczycie 2 867,31 zł, bez Astry.",
-    "tech": [
-      "CF-01 i CF-02 są częściowe. Gotowy kontrakt pilota CF-02. Dostępny tylko wariant bazowy, para karwaszy lub brak i maska None. Mowa przechodzi w neutralny Idle bez ruchu ust. Przy braku głowy lub śmierci pozostaje stan nieruchomy.",
-      "Blender • ork 294 196 / 117 922 / 45 806 trójkątów ciała, trollka 240 118 / 96 224 / 37 484. Brak wag ponad cztery na wierzchołek i UV poza zakresem w kontrolowanych siatkach. Nie wyklucza to nakładania wysp ani przenikania.",
-      "URP • kolor 4096 BC7 sRGB, normalne 4096 BC5 liniowe, metaliczność i gładkość 2048 BC7 liniowe, tęczówki 1024 BC7. Poza poprawkami powiek 76 × 76 i 38 × 38 pikseli mapy skóry identyczne z CP003 przed kompresją.",
-      "Play Mode • 336 i 192 klatki w stałym kroku 1/24 s. Analiza sekwencji i zapisu ruchu. W próbie pojedynczego palca początek kości dalszego paliczka przemieścił się o 104,365 mm, sąsiednie o 0,000 mm z dokładnością zapisu. Brak pomiaru kontaktu siatki z przedmiotem.",
-      "Wspólna blokada odroczyła powtórkę przy 0,47 GB wolnego RAM. Obie próby ukończono po zwolnieniu pamięci. Skille • 8 porównanych, rozszerzony ds-visual-review w obu klientach projektu. Nie instalowano drugiego zestawu.",
-      "Kod dae190f908ec41723982a3751337db3d94e18e30 • codex/u09-cf-cp004. Lokalny pakiet różnicowy CODEX_CF004_INTEGRATION_LOCAL.zip • CRC i SHA-256 PASS. Wymaga CP003. Źródła objęte ograniczeniami pozostają lokalne. Stan do scalenia per węzeł w tests/CODEX_CF_CP004.json."
-    ],
-    "checkpoint_cost_pln": null
+      "AUD-07"
+    ]
   },
-  "costs_pln": {
-    "hypothetical_api_value_sprint": 0.0,
-    "hypothetical_api_value_total": 2867.31,
-    "actual_extra_api_cost": 0.0,
-    "note": "wartość hipotetyczna wg publicznego cennika API; faktyczny koszt: abonament, 0 PLN dodatkowo"
+  "done": [
+    "Audio • zgodnie z AUDIO-CP058 użyto AMB_RITUAL_PROC_P01. Źródło 44,1 kHz i RMS −23,4 dBFS. Wersja lokalna 48 kHz, stereo 24-bit, RMS −25,4 dBFS, 18 s, współczynnik szwu 3,4. Osiem identyfikatorów banku wskazuje właściwe pliki.",
+    "QA • dla 10 000 wywołań Step w tym samym pomieszczeniu po rozgrzewce alokacje Mono spadły z 2 000 000 B do 0 B. Nie mierzono FPS.",
+    "Rozgrywka • testy końca wyprawy i rezerwy nadal przechodzą.",
+    "3D i animacja • bez podmiany modeli. Pozostają ostrzeżenia CP060."
+  ],
+  "tests": [
+    {
+      "name": "Roslyn Runtime, oba zestawy testów i narzędzie banku",
+      "result": "PASS"
+    },
+    {
+      "name": "Mono, logika wyprawy 10/10 i ambient 4/4",
+      "result": "PASS"
+    },
+    {
+      "name": "Import zasobów, Play Mode, odsłuch, build",
+      "result": "NOT RUN"
+    }
+  ],
+  "issues": [
+    "Oryginał Groka wymaga decyzji właściciela. WAV lokalnie. Unity w głównym drzewie należy do Claude."
+  ],
+  "next": [
+    "Po zwolnieniu edytora sprawdzić miks, oba HUD i zachowanie drużyny w grze."
+  ],
+  "status": {
+    "technical": "PARTIAL",
+    "art": "NOT APPLICABLE"
   },
-  "meshy": {
-    "balance_credits": 270,
-    "assets": null
-  },
-  "links": {
-    "latest_md": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/CODEX_LATEST.md",
-    "checkpoint": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/tree/main/checkpoints/U09-CF/CP004",
-    "gallery": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/blob/main/galleries/U09-CF/README.md",
-    "release": "https://github.com/Michael-projeCtSS/DUNGEON_SOVEREIGN_REPORTS/releases/tag/U09-CF-CP004"
-  },
-  "files_text": 74,
-  "gallery_images": 16,
-  "video_sheets": 2
+  "coordination": "Osobny worktree. CP059 Claude pozostaje w main. Integracja wstrzymana do testów w edytorze.",
+  "cost": "0 PLN dodatkowych API. Tokeny NOT AVAILABLE. Meshy 0 kredytów, saldo NOT AVAILABLE.",
+  "stage": "INTERIM / IN PROGRESS",
+  "production_commit": "0e44cf18260d60b6429dd6ef646562ee2fdaf7a2",
+  "published_utc": "2026-12-18T22:56:46.348983+00:00"
 }
